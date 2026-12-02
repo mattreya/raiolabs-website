@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-02T08:15:03.297514+00:00",
+  "synced_at": "2026-12-02T13:00:11.453568+00:00",
   "source_database": "praetorian_multi_source_intel.db (SQLite3 STIX/MITRE Normalizer)",
   "cost_posture": "$0.00 (Same-Origin Static Snapshot + Local SQLite Aggregator)",
   "cloud_health": {
@@ -14,11 +14,11 @@
     "soul_sha256_enforced": "ad866445f67a56c9f8d8f14e43d8098fd5a83dc10d680bbb671a0f4d57bae08c",
     "daily_requests_used": 9,
     "daily_request_hard_cap": 5000,
-    "indexed_threat_docs": 192,
+    "indexed_threat_docs": 194,
     "submitted_tools_count": 2,
     "submitted_reports_count": 0,
     "recorded_sessions_count": 0,
-    "threatmap_unique_profiles_count": 183,
+    "threatmap_unique_profiles_count": 185,
     "threatmap_deduplicated_repeats": 1524,
     "mcp_tools_available": [
       "query_blackhat_intel",
@@ -63,8 +63,8 @@
         "name": "CISA Known Exploited Vulnerabilities Catalog",
         "category": "Public US Gov / CVE Advisories",
         "license_tier": "Public Domain (CC0 / US Gov)",
-        "vectors_contributed": 530,
-        "last_polled_at": "2026-12-02T08:15:01Z"
+        "vectors_contributed": 533,
+        "last_polled_at": "2026-12-02T13:00:02Z"
       },
       {
         "feed_id": "GREYNOISE-COMMUNITY",
@@ -95,8 +95,8 @@
         "name": "SANS Internet Storm Center DShield Sensor Grid",
         "category": "Global Honeypot Port & Protocol Telemetry",
         "license_tier": "Open Community Telemetry",
-        "vectors_contributed": 374,
-        "last_polled_at": "2026-12-02T08:15:02Z"
+        "vectors_contributed": 379,
+        "last_polled_at": "2026-12-02T13:00:03Z"
       },
       {
         "feed_id": "SURICATA-ET-OPEN",
@@ -109,10 +109,10 @@
     ]
   },
   "stack_vulnerability_audit": {
-    "last_scan_timestamp": "2026-12-02T01:00:01.656965+00:00",
+    "last_scan_timestamp": "2026-12-02T13:00:04.809390+00:00",
     "alpine_release": "3.22.7",
     "alpine_packages_scanned": 10,
-    "alpine_unpatched_cves": 11,
+    "alpine_unpatched_cves": 13,
     "sshhole_shadow_status": "HARDENED_IMMUNE",
     "usb_flash_in_sync": false,
     "website_npm_packages_scanned": 111,
@@ -126,7 +126,7 @@
     }
   },
   "direct_enclave_intrusion_audit": {
-    "checked_at": "2026-12-02T08:15:03.170169+00:00",
+    "checked_at": "2026-12-02T13:00:11.375755+00:00",
     "direct_attacks_total": 0,
     "new_attacks_detected_this_run": 0,
     "enclave_status": "SECURE_ZERO_DIRECT_ATTACKS",
@@ -146,13 +146,15 @@
     "track_b_verified_cve_queue": {
       "category_name": "Track B: Verified Bug Bounty & CVE Remediation Queue",
       "status": "COORDINATED_BOUNTY_TRACK",
-      "total_verified_cves_tracked": 46,
+      "total_verified_cves_tracked": 50,
       "confirmed_new_cves": [
         "ALPINE-CVE-2026-107493",
         "ALPINE-CVE-2026-107494",
         "ALPINE-CVE-2026-107496",
+        "ALPINE-CVE-2026-120666",
         "ALPINE-CVE-2026-121482",
         "ALPINE-CVE-2026-124709",
+        "ALPINE-CVE-2026-140044",
         "ALPINE-CVE-2026-84785",
         "ALPINE-CVE-2026-84786",
         "ALPINE-CVE-2026-88822",
@@ -169,8 +171,10 @@
         "CVE-2026-107493",
         "CVE-2026-107494",
         "CVE-2026-107496",
+        "CVE-2026-120666",
         "CVE-2026-121482",
         "CVE-2026-124709",
+        "CVE-2026-140044",
         "CVE-2026-4738",
         "CVE-2026-84785",
         "CVE-2026-84786",
@@ -204,7 +208,7 @@
     }
   },
   "threatmap_observations": {
-    "unique_count": 183,
+    "unique_count": 185,
     "deduplicated_repeat_count": 1524,
     "observations": [
       {
@@ -4596,32 +4600,6 @@
         "last_seen_at": "2026-12-02T01:00:05Z"
       },
       {
-        "observation_id": "obs-883301726e",
-        "signature_name": "KEV-ACTIVE: OSGeo GeoServer \u2014 OSGeo GeoServer XML Injection Vulnerability (CVE-2026-120705)",
-        "attack_type": "exploit",
-        "signature_hash": "883301726ef4d230fb73b8374cda0fa2635f44fc47a4dda1f6826509741b903f",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (OSGeo GeoServer)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-osgeo-geoserver-cve-2026-120705-883301",
-        "synthesized_tool_sha256": "883301726ef4d230fb73b8374cda0fa2635f44fc47a4dda1f6826509741b903f",
-        "rag_profile_id": "praetorian-rag-883301726e",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-11-27T20:15:02Z",
-        "last_seen_at": "2026-12-02T08:15:01Z"
-      },
-      {
         "observation_id": "obs-f7557254ea",
         "signature_name": "KEV-ACTIVE: OSGeo GeoServer \u2014 OSGeo GeoServer Incorrect Authorization Vulnerability (CVE-2026-129243)",
         "attack_type": "exploit",
@@ -4674,6 +4652,32 @@
         "last_seen_at": "2026-12-02T08:15:01Z"
       },
       {
+        "observation_id": "obs-883301726e",
+        "signature_name": "KEV-ACTIVE: OSGeo GeoServer \u2014 OSGeo GeoServer XML Injection Vulnerability (CVE-2026-120705)",
+        "attack_type": "exploit",
+        "signature_hash": "883301726ef4d230fb73b8374cda0fa2635f44fc47a4dda1f6826509741b903f",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (OSGeo GeoServer)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-osgeo-geoserver-cve-2026-120705-883301",
+        "synthesized_tool_sha256": "883301726ef4d230fb73b8374cda0fa2635f44fc47a4dda1f6826509741b903f",
+        "rag_profile_id": "praetorian-rag-883301726e",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-11-27T20:15:02Z",
+        "last_seen_at": "2026-12-02T13:00:02Z"
+      },
+      {
         "observation_id": "obs-6e07d13263",
         "signature_name": "KEV-ACTIVE: TYPO3 TYPO3 CMS \u2014 TYPO3 CMS Information Disclosure Vulnerability (CVE-2026-125160)",
         "attack_type": "exploit",
@@ -4697,7 +4701,7 @@
         "rag_profile_id": "praetorian-rag-6e07d13263",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-01T01:00:06Z",
-        "last_seen_at": "2026-12-02T08:15:01Z"
+        "last_seen_at": "2026-12-02T13:00:02Z"
       },
       {
         "observation_id": "obs-67082427d3",
@@ -4723,7 +4727,7 @@
         "rag_profile_id": "praetorian-rag-67082427d3",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-01T01:00:06Z",
-        "last_seen_at": "2026-12-02T08:15:01Z"
+        "last_seen_at": "2026-12-02T13:00:02Z"
       },
       {
         "observation_id": "obs-84a9c2ba75",
@@ -4751,7 +4755,7 @@
         "rag_profile_id": "praetorian-rag-84a9c2ba75",
         "repeat_hits": 15,
         "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-02T08:15:02Z"
+        "last_seen_at": "2026-12-02T13:00:03Z"
       },
       {
         "observation_id": "obs-5dfdefa8d0",
@@ -4776,7 +4780,7 @@
         "rag_profile_id": "praetorian-rag-5dfdefa8d0",
         "repeat_hits": 15,
         "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-02T08:15:02Z"
+        "last_seen_at": "2026-12-02T13:00:03Z"
       },
       {
         "observation_id": "obs-e7ef4755dd",
@@ -4801,7 +4805,7 @@
         "rag_profile_id": "praetorian-rag-e7ef4755dd",
         "repeat_hits": 15,
         "first_seen_at": "2026-12-02T08:15:02Z",
-        "last_seen_at": "2026-12-02T08:15:02Z"
+        "last_seen_at": "2026-12-02T13:00:03Z"
       },
       {
         "observation_id": "obs-b23a24a1d7",
@@ -4826,7 +4830,7 @@
         "rag_profile_id": "praetorian-rag-b23a24a1d7",
         "repeat_hits": 15,
         "first_seen_at": "2026-12-02T08:15:02Z",
-        "last_seen_at": "2026-12-02T08:15:02Z"
+        "last_seen_at": "2026-12-02T13:00:03Z"
       },
       {
         "observation_id": "obs-ebde1b858b",
@@ -4851,12 +4855,62 @@
         "rag_profile_id": "praetorian-rag-ebde1b858b",
         "repeat_hits": 15,
         "first_seen_at": "2026-12-02T08:15:02Z",
-        "last_seen_at": "2026-12-02T08:15:02Z"
+        "last_seen_at": "2026-12-02T13:00:03Z"
+      },
+      {
+        "observation_id": "obs-fa33bde945",
+        "signature_name": "Stack SBOM Advisory: busybox@1.37.0-r20 (Alpine:v3.22 / ALPINE-CVE-2026-140044)",
+        "attack_type": "exploit",
+        "signature_hash": "fa33bde945f9397cf8dd42a5bf8ad8df0ea9900c08af3643e6de392cd81875f1",
+        "source_country": "SBOM-ALPINE:V3.22",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "guard_stack_busybox_verifier",
+        "synthesized_tool_sha256": "fa33bde945f9397cf8dd42a5bf8ad8df0ea9900c08af3643e6de392cd81875f1",
+        "rag_profile_id": "praetorian-rag-fa33bde945",
+        "repeat_hits": 1,
+        "first_seen_at": "2026-12-02T13:00:10Z",
+        "last_seen_at": "2026-12-02T13:00:10Z"
+      },
+      {
+        "observation_id": "obs-da51115d78",
+        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-120666)",
+        "attack_type": "exploit",
+        "signature_hash": "da51115d789a29d9c9ef6b23a149ccfca03f582fcee68662cee6016ce5a41f27",
+        "source_country": "SBOM-ALPINE:V3.22",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "guard_stack_openssl_verifier",
+        "synthesized_tool_sha256": "da51115d789a29d9c9ef6b23a149ccfca03f582fcee68662cee6016ce5a41f27",
+        "rag_profile_id": "praetorian-rag-da51115d78",
+        "repeat_hits": 1,
+        "first_seen_at": "2026-12-02T13:00:10Z",
+        "last_seen_at": "2026-12-02T13:00:10Z"
       }
     ]
   },
   "synthesized_tools": {
-    "count": 73,
+    "count": 74,
     "tools": [
       {
         "tool_id": "sentinel-auto-http-directory-traversal-etc-shadow-probe-ab190a",
@@ -6127,22 +6181,39 @@
         "synthesized_at": "2026-12-02T08:15:02Z",
         "description": "Autonomously synthesized by Praetorian Swarm across multi-source feeds to neutralize: DSHIELD-SENSOR: Global Volumetric Probe on Port 6881/TCP-UDP (242429 hits / 1690 sources)",
         "script_preview": "#!/bin/sh\n# Praetorian Autonomous MCP Guard: sentinel-auto-dshield-port-6881-guard\n# Target Vector: DSHIELD-SENSOR: Global Volumetric Probe on Port 6881/TCP-UDP (242429 hits / 1690 sources)\n# Attestation SHA-256: e7ef4755dd63eb46c396e45ba0c00645\nlogger -t praetorian-mcp 'Enforcing deterministic guard sentinel-auto-dshield-port-6881-guard'\n"
+      },
+      {
+        "tool_id": "guard_stack_busybox_verifier",
+        "target_attack": "Stack SBOM Advisory: busybox@1.37.0-r20 (Alpine:v3.22 / ALPINE-CVE-2026-140044)",
+        "attack_type": "exploit",
+        "severity": "HIGH",
+        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
+        "sha256_receipt": "fa33bde945f9397cf8dd42a5bf8ad8df0ea9900c08af3643e6de392cd81875f1",
+        "rag_profile_id": "praetorian-rag-fa33bde945",
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "SURICATA-ET-OPEN"
+        ],
+        "synthesized_at": "2026-12-02T13:00:10Z",
+        "description": "Autonomously synthesized by Praetorian Swarm across multi-source feeds to neutralize: Stack SBOM Advisory: busybox@1.37.0-r20 (Alpine:v3.22 / ALPINE-CVE-2026-140044)",
+        "script_preview": "#!/bin/sh\n# Praetorian Autonomous MCP Guard: guard_stack_busybox_verifier\n# Target Vector: Stack SBOM Advisory: busybox@1.37.0-r20 (Alpine:v3.22 / ALPINE-CVE-2026-140044)\n# Attestation SHA-256: fa33bde945f9397cf8dd42a5bf8ad8df\nlogger -t praetorian-mcp 'Enforcing deterministic guard guard_stack_busybox_verifier'\n"
       }
     ]
   },
   "artex_attribution_analytics": {
     "fbi_flash_bulletin": "FLASH-20261113-001 (Threat Overview of ARTEX Autonomous Penetration Testing Framework)",
-    "evaluated_threat_vectors_count": 183,
+    "evaluated_threat_vectors_count": 185,
     "breakdown": {
-      "AUTONOMOUS_SWARM_ARTEX": 170,
+      "AUTONOMOUS_SWARM_ARTEX": 172,
       "HUMAN_NATION_STATE_APT": 1,
       "COMMODITY_BOTNET_AUTOMATION": 9,
       "HYBRID_AGENTIC_PIPELINE": 0,
       "UNCLASSIFIED_HEURISTIC": 3
     },
-    "autonomous_swarm_prevalence_pct": 92.9,
-    "machine_vs_human_ratio": "170:1",
-    "last_classified_at": "2026-12-02T08:15:03.256694+00:00",
+    "autonomous_swarm_prevalence_pct": 93.0,
+    "machine_vs_human_ratio": "172:1",
+    "last_classified_at": "2026-12-02T13:00:11.423308+00:00",
     "top_artex_fingerprints": [
       {
         "signature_hash": "ab190a5f1d8e2762dd50014df880ecd8077f9cb7527ff353a8837626ba04983b",
@@ -9026,14 +9097,14 @@
         "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 6881/TCP-UDP (242429 hits / 1690 sources)",
         "attack_type": "exploit",
         "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
-        "confidence_score": 93.3,
-        "artex_swarm_prob": 0.9333,
-        "human_apt_prob": 0.0333,
-        "commodity_botnet_prob": 0.0333,
-        "machine_velocity_index": 1.0,
+        "confidence_score": 52.6,
+        "artex_swarm_prob": 0.5263,
+        "human_apt_prob": 0.4211,
+        "commodity_botnet_prob": 0.0526,
+        "machine_velocity_index": 0.0,
         "swarm_collision_metric": 0.0,
         "key_indicators": [
-          "High-frequency execution burst (54000.0 hits/hr)"
+          "Low-cadence cognitive pacing"
         ]
       },
       {
@@ -9041,14 +9112,14 @@
         "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 80/TCP-UDP (241583 hits / 3146 sources)",
         "attack_type": "exploit",
         "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
-        "confidence_score": 93.3,
-        "artex_swarm_prob": 0.9333,
-        "human_apt_prob": 0.0333,
-        "commodity_botnet_prob": 0.0333,
-        "machine_velocity_index": 1.0,
+        "confidence_score": 52.6,
+        "artex_swarm_prob": 0.5263,
+        "human_apt_prob": 0.4211,
+        "commodity_botnet_prob": 0.0526,
+        "machine_velocity_index": 0.0,
         "swarm_collision_metric": 0.0,
         "key_indicators": [
-          "High-frequency execution burst (54000.0 hits/hr)"
+          "Low-cadence cognitive pacing"
         ]
       },
       {
@@ -9056,14 +9127,46 @@
         "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 8000/TCP-UDP (120698 hits / 1524 sources)",
         "attack_type": "exploit",
         "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
-        "confidence_score": 93.3,
-        "artex_swarm_prob": 0.9333,
-        "human_apt_prob": 0.0333,
-        "commodity_botnet_prob": 0.0333,
+        "confidence_score": 52.6,
+        "artex_swarm_prob": 0.5263,
+        "human_apt_prob": 0.4211,
+        "commodity_botnet_prob": 0.0526,
+        "machine_velocity_index": 0.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "Low-cadence cognitive pacing"
+        ]
+      },
+      {
+        "signature_hash": "fa33bde945f9397cf8dd42a5bf8ad8df0ea9900c08af3643e6de392cd81875f1",
+        "canonical_name": "Stack SBOM Advisory: busybox@1.37.0-r20 (Alpine:v3.22 / ALPINE-CVE-2026-140044)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 94.7,
+        "artex_swarm_prob": 0.9474,
+        "human_apt_prob": 0.0263,
+        "commodity_botnet_prob": 0.0263,
         "machine_velocity_index": 1.0,
         "swarm_collision_metric": 0.0,
         "key_indicators": [
-          "High-frequency execution burst (54000.0 hits/hr)"
+          "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
+          "High-frequency execution burst (3600.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "da51115d789a29d9c9ef6b23a149ccfca03f582fcee68662cee6016ce5a41f27",
+        "canonical_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-120666)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 94.7,
+        "artex_swarm_prob": 0.9474,
+        "human_apt_prob": 0.0263,
+        "commodity_botnet_prob": 0.0263,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
+          "High-frequency execution burst (3600.0 hits/hr)"
         ]
       }
     ]
