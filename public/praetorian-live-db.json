@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-02T20:15:04.289043+00:00",
+  "synced_at": "2026-12-03T02:15:03.894837+00:00",
   "source_database": "praetorian_multi_source_intel.db (SQLite3 STIX/MITRE Normalizer)",
   "cost_posture": "$0.00 (Same-Origin Static Snapshot + Local SQLite Aggregator)",
   "cloud_health": {
@@ -63,8 +63,8 @@
         "name": "CISA Known Exploited Vulnerabilities Catalog",
         "category": "Public US Gov / CVE Advisories",
         "license_tier": "Public Domain (CC0 / US Gov)",
-        "vectors_contributed": 543,
-        "last_polled_at": "2026-12-02T20:15:02Z"
+        "vectors_contributed": 551,
+        "last_polled_at": "2026-12-03T02:15:02Z"
       },
       {
         "feed_id": "GREYNOISE-COMMUNITY",
@@ -109,7 +109,7 @@
     ]
   },
   "stack_vulnerability_audit": {
-    "last_scan_timestamp": "2026-12-02T13:00:04.809390+00:00",
+    "last_scan_timestamp": "2026-12-03T01:00:01.517126+00:00",
     "alpine_release": "3.22.7",
     "alpine_packages_scanned": 10,
     "alpine_unpatched_cves": 13,
@@ -126,7 +126,7 @@
     }
   },
   "direct_enclave_intrusion_audit": {
-    "checked_at": "2026-12-02T20:15:04.206624+00:00",
+    "checked_at": "2026-12-03T02:15:03.784193+00:00",
     "direct_attacks_total": 0,
     "new_attacks_detected_this_run": 0,
     "enclave_status": "SECURE_ZERO_DIRECT_ATTACKS",
@@ -4298,331 +4298,6 @@
         "last_seen_at": "2026-12-01T02:59:07Z"
       },
       {
-        "observation_id": "obs-a49db661a1",
-        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-107496)",
-        "attack_type": "exploit",
-        "signature_hash": "a49db661a145ba7a42dfb850ba7b44a3aa3697d816e4bb9c4e0fd443a50de387",
-        "source_country": "SBOM-ALPINE:V3.22",
-        "dest_country": "TENTACLE-I",
-        "severity": "HIGH",
-        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 3,
-        "synthesized_tool_id": "guard_stack_openssl_verifier",
-        "synthesized_tool_sha256": "a49db661a145ba7a42dfb850ba7b44a3aa3697d816e4bb9c4e0fd443a50de387",
-        "rag_profile_id": "praetorian-rag-a49db661a1",
-        "repeat_hits": 1,
-        "first_seen_at": "2026-11-24T01:00:20Z",
-        "last_seen_at": "2026-12-02T01:00:05Z"
-      },
-      {
-        "observation_id": "obs-811938ea10",
-        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-88822)",
-        "attack_type": "exploit",
-        "signature_hash": "811938ea104846658d56b316713511fa2551c33682dcbe0387025b1ea549250c",
-        "source_country": "SBOM-ALPINE:V3.22",
-        "dest_country": "TENTACLE-I",
-        "severity": "HIGH",
-        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 3,
-        "synthesized_tool_id": "guard_stack_openssl_verifier",
-        "synthesized_tool_sha256": "811938ea104846658d56b316713511fa2551c33682dcbe0387025b1ea549250c",
-        "rag_profile_id": "praetorian-rag-811938ea10",
-        "repeat_hits": 1,
-        "first_seen_at": "2026-11-24T01:00:20Z",
-        "last_seen_at": "2026-12-02T01:00:05Z"
-      },
-      {
-        "observation_id": "obs-387f9ed433",
-        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-88823)",
-        "attack_type": "exploit",
-        "signature_hash": "387f9ed4335b888caace7721e61af0c9e2b98548aebce1404c755b841b79b507",
-        "source_country": "SBOM-ALPINE:V3.22",
-        "dest_country": "TENTACLE-I",
-        "severity": "HIGH",
-        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 3,
-        "synthesized_tool_id": "guard_stack_openssl_verifier",
-        "synthesized_tool_sha256": "387f9ed4335b888caace7721e61af0c9e2b98548aebce1404c755b841b79b507",
-        "rag_profile_id": "praetorian-rag-387f9ed433",
-        "repeat_hits": 1,
-        "first_seen_at": "2026-11-24T01:00:20Z",
-        "last_seen_at": "2026-12-02T01:00:05Z"
-      },
-      {
-        "observation_id": "obs-3866f75142",
-        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-95691)",
-        "attack_type": "exploit",
-        "signature_hash": "3866f75142f6ff68f98ba529e2a009f5d99392cdc7f51fa9f3dfa92faa870b51",
-        "source_country": "SBOM-ALPINE:V3.22",
-        "dest_country": "TENTACLE-I",
-        "severity": "HIGH",
-        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 3,
-        "synthesized_tool_id": "guard_stack_openssl_verifier",
-        "synthesized_tool_sha256": "3866f75142f6ff68f98ba529e2a009f5d99392cdc7f51fa9f3dfa92faa870b51",
-        "rag_profile_id": "praetorian-rag-3866f75142",
-        "repeat_hits": 1,
-        "first_seen_at": "2026-11-24T01:00:20Z",
-        "last_seen_at": "2026-12-02T01:00:05Z"
-      },
-      {
-        "observation_id": "obs-63b19df5f2",
-        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-95692)",
-        "attack_type": "exploit",
-        "signature_hash": "63b19df5f2466e3ff6da3a7086fc1994a5c6bbbfed4139847a4bcda66b50b030",
-        "source_country": "SBOM-ALPINE:V3.22",
-        "dest_country": "TENTACLE-I",
-        "severity": "HIGH",
-        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 3,
-        "synthesized_tool_id": "guard_stack_openssl_verifier",
-        "synthesized_tool_sha256": "63b19df5f2466e3ff6da3a7086fc1994a5c6bbbfed4139847a4bcda66b50b030",
-        "rag_profile_id": "praetorian-rag-63b19df5f2",
-        "repeat_hits": 1,
-        "first_seen_at": "2026-11-24T01:00:20Z",
-        "last_seen_at": "2026-12-02T01:00:05Z"
-      },
-      {
-        "observation_id": "obs-8fd5bab2e0",
-        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-107493)",
-        "attack_type": "exploit",
-        "signature_hash": "8fd5bab2e02386b5d37e75e76ca11684c87680407466e319eb6f5190272f73dc",
-        "source_country": "SBOM-ALPINE:V3.22",
-        "dest_country": "TENTACLE-I",
-        "severity": "HIGH",
-        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 3,
-        "synthesized_tool_id": "guard_stack_openssl_verifier",
-        "synthesized_tool_sha256": "8fd5bab2e02386b5d37e75e76ca11684c87680407466e319eb6f5190272f73dc",
-        "rag_profile_id": "praetorian-rag-8fd5bab2e0",
-        "repeat_hits": 1,
-        "first_seen_at": "2026-11-25T13:00:19Z",
-        "last_seen_at": "2026-12-02T01:00:05Z"
-      },
-      {
-        "observation_id": "obs-579eb8fa04",
-        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-124709)",
-        "attack_type": "exploit",
-        "signature_hash": "579eb8fa0402e6d5e708dd9828a41400e72c06f53dcee2f97cd7c7a45f182cbe",
-        "source_country": "SBOM-ALPINE:V3.22",
-        "dest_country": "TENTACLE-I",
-        "severity": "HIGH",
-        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 3,
-        "synthesized_tool_id": "guard_stack_openssl_verifier",
-        "synthesized_tool_sha256": "579eb8fa0402e6d5e708dd9828a41400e72c06f53dcee2f97cd7c7a45f182cbe",
-        "rag_profile_id": "praetorian-rag-579eb8fa04",
-        "repeat_hits": 1,
-        "first_seen_at": "2026-11-25T13:00:19Z",
-        "last_seen_at": "2026-12-02T01:00:05Z"
-      },
-      {
-        "observation_id": "obs-2c49ea7568",
-        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-107494)",
-        "attack_type": "exploit",
-        "signature_hash": "2c49ea75685683a64404c34baf220352f48fa262d54da82bf2d842a9723bf145",
-        "source_country": "SBOM-ALPINE:V3.22",
-        "dest_country": "TENTACLE-I",
-        "severity": "HIGH",
-        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 3,
-        "synthesized_tool_id": "guard_stack_openssl_verifier",
-        "synthesized_tool_sha256": "2c49ea75685683a64404c34baf220352f48fa262d54da82bf2d842a9723bf145",
-        "rag_profile_id": "praetorian-rag-2c49ea7568",
-        "repeat_hits": 1,
-        "first_seen_at": "2026-12-02T01:00:05Z",
-        "last_seen_at": "2026-12-02T01:00:05Z"
-      },
-      {
-        "observation_id": "obs-564daea8e6",
-        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-121482)",
-        "attack_type": "exploit",
-        "signature_hash": "564daea8e6f5d387206f93436fce599ba825d06602b82afd04041076277788ed",
-        "source_country": "SBOM-ALPINE:V3.22",
-        "dest_country": "TENTACLE-I",
-        "severity": "HIGH",
-        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 3,
-        "synthesized_tool_id": "guard_stack_openssl_verifier",
-        "synthesized_tool_sha256": "564daea8e6f5d387206f93436fce599ba825d06602b82afd04041076277788ed",
-        "rag_profile_id": "praetorian-rag-564daea8e6",
-        "repeat_hits": 1,
-        "first_seen_at": "2026-12-02T01:00:05Z",
-        "last_seen_at": "2026-12-02T01:00:05Z"
-      },
-      {
-        "observation_id": "obs-18f76d79a9",
-        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-84785)",
-        "attack_type": "exploit",
-        "signature_hash": "18f76d79a96050d12234c47ed2f0cdd02008cd503bd0df3c9855c3a03027ac80",
-        "source_country": "SBOM-ALPINE:V3.22",
-        "dest_country": "TENTACLE-I",
-        "severity": "HIGH",
-        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 3,
-        "synthesized_tool_id": "guard_stack_openssl_verifier",
-        "synthesized_tool_sha256": "18f76d79a96050d12234c47ed2f0cdd02008cd503bd0df3c9855c3a03027ac80",
-        "rag_profile_id": "praetorian-rag-18f76d79a9",
-        "repeat_hits": 1,
-        "first_seen_at": "2026-12-02T01:00:05Z",
-        "last_seen_at": "2026-12-02T01:00:05Z"
-      },
-      {
-        "observation_id": "obs-86980ee57a",
-        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-84786)",
-        "attack_type": "exploit",
-        "signature_hash": "86980ee57a650d6daee39d52243c85d729d94e54da6b42d6170bf278818aacf9",
-        "source_country": "SBOM-ALPINE:V3.22",
-        "dest_country": "TENTACLE-I",
-        "severity": "HIGH",
-        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 3,
-        "synthesized_tool_id": "guard_stack_openssl_verifier",
-        "synthesized_tool_sha256": "86980ee57a650d6daee39d52243c85d729d94e54da6b42d6170bf278818aacf9",
-        "rag_profile_id": "praetorian-rag-86980ee57a",
-        "repeat_hits": 1,
-        "first_seen_at": "2026-12-02T01:00:05Z",
-        "last_seen_at": "2026-12-02T01:00:05Z"
-      },
-      {
-        "observation_id": "obs-fa33bde945",
-        "signature_name": "Stack SBOM Advisory: busybox@1.37.0-r20 (Alpine:v3.22 / ALPINE-CVE-2026-140044)",
-        "attack_type": "exploit",
-        "signature_hash": "fa33bde945f9397cf8dd42a5bf8ad8df0ea9900c08af3643e6de392cd81875f1",
-        "source_country": "SBOM-ALPINE:V3.22",
-        "dest_country": "TENTACLE-I",
-        "severity": "HIGH",
-        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 3,
-        "synthesized_tool_id": "guard_stack_busybox_verifier",
-        "synthesized_tool_sha256": "fa33bde945f9397cf8dd42a5bf8ad8df0ea9900c08af3643e6de392cd81875f1",
-        "rag_profile_id": "praetorian-rag-fa33bde945",
-        "repeat_hits": 1,
-        "first_seen_at": "2026-12-02T13:00:10Z",
-        "last_seen_at": "2026-12-02T13:00:10Z"
-      },
-      {
-        "observation_id": "obs-da51115d78",
-        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-120666)",
-        "attack_type": "exploit",
-        "signature_hash": "da51115d789a29d9c9ef6b23a149ccfca03f582fcee68662cee6016ce5a41f27",
-        "source_country": "SBOM-ALPINE:V3.22",
-        "dest_country": "TENTACLE-I",
-        "severity": "HIGH",
-        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 3,
-        "synthesized_tool_id": "guard_stack_openssl_verifier",
-        "synthesized_tool_sha256": "da51115d789a29d9c9ef6b23a149ccfca03f582fcee68662cee6016ce5a41f27",
-        "rag_profile_id": "praetorian-rag-da51115d78",
-        "repeat_hits": 1,
-        "first_seen_at": "2026-12-02T13:00:10Z",
-        "last_seen_at": "2026-12-02T13:00:10Z"
-      },
-      {
         "observation_id": "obs-5dfdefa8d0",
         "signature_name": "BOTNET-PROPAGATION: Automated Telnet/IoT Credential Stuffing Sweep (T1110.001)",
         "attack_type": "botnet",
@@ -4721,136 +4396,6 @@
         "repeat_hits": 15,
         "first_seen_at": "2026-12-02T08:15:02Z",
         "last_seen_at": "2026-12-02T14:15:02Z"
-      },
-      {
-        "observation_id": "obs-883301726e",
-        "signature_name": "KEV-ACTIVE: OSGeo GeoServer \u2014 OSGeo GeoServer XML Injection Vulnerability (CVE-2026-120705)",
-        "attack_type": "exploit",
-        "signature_hash": "883301726ef4d230fb73b8374cda0fa2635f44fc47a4dda1f6826509741b903f",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (OSGeo GeoServer)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-osgeo-geoserver-cve-2026-120705-883301",
-        "synthesized_tool_sha256": "883301726ef4d230fb73b8374cda0fa2635f44fc47a4dda1f6826509741b903f",
-        "rag_profile_id": "praetorian-rag-883301726e",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-11-27T20:15:02Z",
-        "last_seen_at": "2026-12-02T20:15:02Z"
-      },
-      {
-        "observation_id": "obs-f7557254ea",
-        "signature_name": "KEV-ACTIVE: OSGeo GeoServer \u2014 OSGeo GeoServer Incorrect Authorization Vulnerability (CVE-2026-129243)",
-        "attack_type": "exploit",
-        "signature_hash": "f7557254ea06de2615282b4b7ef25a0676304f8bff875f8ecaac0c42d5fd41a3",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (OSGeo GeoServer)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-osgeo-geoserver-cve-2026-129243-f75572",
-        "synthesized_tool_sha256": "f7557254ea06de2615282b4b7ef25a0676304f8bff875f8ecaac0c42d5fd41a3",
-        "rag_profile_id": "praetorian-rag-f7557254ea",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-11-27T20:15:02Z",
-        "last_seen_at": "2026-12-02T20:15:02Z"
-      },
-      {
-        "observation_id": "obs-5827ca98a8",
-        "signature_name": "KEV-ACTIVE: Drupal Core \u2014 Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability (CVE-2026-136716)",
-        "attack_type": "exploit",
-        "signature_hash": "5827ca98a83c4bcee7200d768b49338783f354e142ebf006935f057eeac136c8",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Drupal Core)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-drupal-core-cve-2026-136716-5827ca",
-        "synthesized_tool_sha256": "5827ca98a83c4bcee7200d768b49338783f354e142ebf006935f057eeac136c8",
-        "rag_profile_id": "praetorian-rag-5827ca98a8",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-11-27T20:15:02Z",
-        "last_seen_at": "2026-12-02T20:15:02Z"
-      },
-      {
-        "observation_id": "obs-6e07d13263",
-        "signature_name": "KEV-ACTIVE: TYPO3 TYPO3 CMS \u2014 TYPO3 CMS Information Disclosure Vulnerability (CVE-2026-125160)",
-        "attack_type": "exploit",
-        "signature_hash": "6e07d13263a5a97aa28db0e35f2f37dbb3c42f51ba80aab5f010bdc235892e48",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (TYPO3 TYPO3 CMS)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-typo3-typo3-cms-cve-2026-125160-6e07d1",
-        "synthesized_tool_sha256": "6e07d13263a5a97aa28db0e35f2f37dbb3c42f51ba80aab5f010bdc235892e48",
-        "rag_profile_id": "praetorian-rag-6e07d13263",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-01T01:00:06Z",
-        "last_seen_at": "2026-12-02T20:15:02Z"
-      },
-      {
-        "observation_id": "obs-67082427d3",
-        "signature_name": "KEV-ACTIVE: Rejetto HTTP File Server (HFS) \u2014 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability (CVE-2026-61500)",
-        "attack_type": "exploit",
-        "signature_hash": "67082427d3a27ffef2c8974d546e4fa462f9a50333d7afb66d614b64728501a7",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Rejetto HTTP File Server (HFS))",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-rejetto-http-file-server-hfs-cve-2026--670824",
-        "synthesized_tool_sha256": "67082427d3a27ffef2c8974d546e4fa462f9a50333d7afb66d614b64728501a7",
-        "rag_profile_id": "praetorian-rag-67082427d3",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-01T01:00:06Z",
-        "last_seen_at": "2026-12-02T20:15:02Z"
       },
       {
         "observation_id": "obs-84a9c2ba75",
@@ -4981,6 +4526,461 @@
         "repeat_hits": 15,
         "first_seen_at": "2026-12-02T20:15:03Z",
         "last_seen_at": "2026-12-02T20:15:03Z"
+      },
+      {
+        "observation_id": "obs-a49db661a1",
+        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-107496)",
+        "attack_type": "exploit",
+        "signature_hash": "a49db661a145ba7a42dfb850ba7b44a3aa3697d816e4bb9c4e0fd443a50de387",
+        "source_country": "SBOM-ALPINE:V3.22",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "guard_stack_openssl_verifier",
+        "synthesized_tool_sha256": "a49db661a145ba7a42dfb850ba7b44a3aa3697d816e4bb9c4e0fd443a50de387",
+        "rag_profile_id": "praetorian-rag-a49db661a1",
+        "repeat_hits": 1,
+        "first_seen_at": "2026-11-24T01:00:20Z",
+        "last_seen_at": "2026-12-03T01:00:05Z"
+      },
+      {
+        "observation_id": "obs-811938ea10",
+        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-88822)",
+        "attack_type": "exploit",
+        "signature_hash": "811938ea104846658d56b316713511fa2551c33682dcbe0387025b1ea549250c",
+        "source_country": "SBOM-ALPINE:V3.22",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "guard_stack_openssl_verifier",
+        "synthesized_tool_sha256": "811938ea104846658d56b316713511fa2551c33682dcbe0387025b1ea549250c",
+        "rag_profile_id": "praetorian-rag-811938ea10",
+        "repeat_hits": 1,
+        "first_seen_at": "2026-11-24T01:00:20Z",
+        "last_seen_at": "2026-12-03T01:00:05Z"
+      },
+      {
+        "observation_id": "obs-387f9ed433",
+        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-88823)",
+        "attack_type": "exploit",
+        "signature_hash": "387f9ed4335b888caace7721e61af0c9e2b98548aebce1404c755b841b79b507",
+        "source_country": "SBOM-ALPINE:V3.22",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "guard_stack_openssl_verifier",
+        "synthesized_tool_sha256": "387f9ed4335b888caace7721e61af0c9e2b98548aebce1404c755b841b79b507",
+        "rag_profile_id": "praetorian-rag-387f9ed433",
+        "repeat_hits": 1,
+        "first_seen_at": "2026-11-24T01:00:20Z",
+        "last_seen_at": "2026-12-03T01:00:05Z"
+      },
+      {
+        "observation_id": "obs-3866f75142",
+        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-95691)",
+        "attack_type": "exploit",
+        "signature_hash": "3866f75142f6ff68f98ba529e2a009f5d99392cdc7f51fa9f3dfa92faa870b51",
+        "source_country": "SBOM-ALPINE:V3.22",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "guard_stack_openssl_verifier",
+        "synthesized_tool_sha256": "3866f75142f6ff68f98ba529e2a009f5d99392cdc7f51fa9f3dfa92faa870b51",
+        "rag_profile_id": "praetorian-rag-3866f75142",
+        "repeat_hits": 1,
+        "first_seen_at": "2026-11-24T01:00:20Z",
+        "last_seen_at": "2026-12-03T01:00:05Z"
+      },
+      {
+        "observation_id": "obs-63b19df5f2",
+        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-95692)",
+        "attack_type": "exploit",
+        "signature_hash": "63b19df5f2466e3ff6da3a7086fc1994a5c6bbbfed4139847a4bcda66b50b030",
+        "source_country": "SBOM-ALPINE:V3.22",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "guard_stack_openssl_verifier",
+        "synthesized_tool_sha256": "63b19df5f2466e3ff6da3a7086fc1994a5c6bbbfed4139847a4bcda66b50b030",
+        "rag_profile_id": "praetorian-rag-63b19df5f2",
+        "repeat_hits": 1,
+        "first_seen_at": "2026-11-24T01:00:20Z",
+        "last_seen_at": "2026-12-03T01:00:05Z"
+      },
+      {
+        "observation_id": "obs-8fd5bab2e0",
+        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-107493)",
+        "attack_type": "exploit",
+        "signature_hash": "8fd5bab2e02386b5d37e75e76ca11684c87680407466e319eb6f5190272f73dc",
+        "source_country": "SBOM-ALPINE:V3.22",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "guard_stack_openssl_verifier",
+        "synthesized_tool_sha256": "8fd5bab2e02386b5d37e75e76ca11684c87680407466e319eb6f5190272f73dc",
+        "rag_profile_id": "praetorian-rag-8fd5bab2e0",
+        "repeat_hits": 1,
+        "first_seen_at": "2026-11-25T13:00:19Z",
+        "last_seen_at": "2026-12-03T01:00:05Z"
+      },
+      {
+        "observation_id": "obs-579eb8fa04",
+        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-124709)",
+        "attack_type": "exploit",
+        "signature_hash": "579eb8fa0402e6d5e708dd9828a41400e72c06f53dcee2f97cd7c7a45f182cbe",
+        "source_country": "SBOM-ALPINE:V3.22",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "guard_stack_openssl_verifier",
+        "synthesized_tool_sha256": "579eb8fa0402e6d5e708dd9828a41400e72c06f53dcee2f97cd7c7a45f182cbe",
+        "rag_profile_id": "praetorian-rag-579eb8fa04",
+        "repeat_hits": 1,
+        "first_seen_at": "2026-11-25T13:00:19Z",
+        "last_seen_at": "2026-12-03T01:00:05Z"
+      },
+      {
+        "observation_id": "obs-2c49ea7568",
+        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-107494)",
+        "attack_type": "exploit",
+        "signature_hash": "2c49ea75685683a64404c34baf220352f48fa262d54da82bf2d842a9723bf145",
+        "source_country": "SBOM-ALPINE:V3.22",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "guard_stack_openssl_verifier",
+        "synthesized_tool_sha256": "2c49ea75685683a64404c34baf220352f48fa262d54da82bf2d842a9723bf145",
+        "rag_profile_id": "praetorian-rag-2c49ea7568",
+        "repeat_hits": 1,
+        "first_seen_at": "2026-12-02T01:00:05Z",
+        "last_seen_at": "2026-12-03T01:00:05Z"
+      },
+      {
+        "observation_id": "obs-564daea8e6",
+        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-121482)",
+        "attack_type": "exploit",
+        "signature_hash": "564daea8e6f5d387206f93436fce599ba825d06602b82afd04041076277788ed",
+        "source_country": "SBOM-ALPINE:V3.22",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "guard_stack_openssl_verifier",
+        "synthesized_tool_sha256": "564daea8e6f5d387206f93436fce599ba825d06602b82afd04041076277788ed",
+        "rag_profile_id": "praetorian-rag-564daea8e6",
+        "repeat_hits": 1,
+        "first_seen_at": "2026-12-02T01:00:05Z",
+        "last_seen_at": "2026-12-03T01:00:05Z"
+      },
+      {
+        "observation_id": "obs-18f76d79a9",
+        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-84785)",
+        "attack_type": "exploit",
+        "signature_hash": "18f76d79a96050d12234c47ed2f0cdd02008cd503bd0df3c9855c3a03027ac80",
+        "source_country": "SBOM-ALPINE:V3.22",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "guard_stack_openssl_verifier",
+        "synthesized_tool_sha256": "18f76d79a96050d12234c47ed2f0cdd02008cd503bd0df3c9855c3a03027ac80",
+        "rag_profile_id": "praetorian-rag-18f76d79a9",
+        "repeat_hits": 1,
+        "first_seen_at": "2026-12-02T01:00:05Z",
+        "last_seen_at": "2026-12-03T01:00:05Z"
+      },
+      {
+        "observation_id": "obs-86980ee57a",
+        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-84786)",
+        "attack_type": "exploit",
+        "signature_hash": "86980ee57a650d6daee39d52243c85d729d94e54da6b42d6170bf278818aacf9",
+        "source_country": "SBOM-ALPINE:V3.22",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "guard_stack_openssl_verifier",
+        "synthesized_tool_sha256": "86980ee57a650d6daee39d52243c85d729d94e54da6b42d6170bf278818aacf9",
+        "rag_profile_id": "praetorian-rag-86980ee57a",
+        "repeat_hits": 1,
+        "first_seen_at": "2026-12-02T01:00:05Z",
+        "last_seen_at": "2026-12-03T01:00:05Z"
+      },
+      {
+        "observation_id": "obs-fa33bde945",
+        "signature_name": "Stack SBOM Advisory: busybox@1.37.0-r20 (Alpine:v3.22 / ALPINE-CVE-2026-140044)",
+        "attack_type": "exploit",
+        "signature_hash": "fa33bde945f9397cf8dd42a5bf8ad8df0ea9900c08af3643e6de392cd81875f1",
+        "source_country": "SBOM-ALPINE:V3.22",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "guard_stack_busybox_verifier",
+        "synthesized_tool_sha256": "fa33bde945f9397cf8dd42a5bf8ad8df0ea9900c08af3643e6de392cd81875f1",
+        "rag_profile_id": "praetorian-rag-fa33bde945",
+        "repeat_hits": 1,
+        "first_seen_at": "2026-12-02T13:00:10Z",
+        "last_seen_at": "2026-12-03T01:00:05Z"
+      },
+      {
+        "observation_id": "obs-da51115d78",
+        "signature_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-120666)",
+        "attack_type": "exploit",
+        "signature_hash": "da51115d789a29d9c9ef6b23a149ccfca03f582fcee68662cee6016ce5a41f27",
+        "source_country": "SBOM-ALPINE:V3.22",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Rai-OS & RaioLabs Stack (Alpine:v3.22)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "guard_stack_openssl_verifier",
+        "synthesized_tool_sha256": "da51115d789a29d9c9ef6b23a149ccfca03f582fcee68662cee6016ce5a41f27",
+        "rag_profile_id": "praetorian-rag-da51115d78",
+        "repeat_hits": 1,
+        "first_seen_at": "2026-12-02T13:00:10Z",
+        "last_seen_at": "2026-12-03T01:00:05Z"
+      },
+      {
+        "observation_id": "obs-883301726e",
+        "signature_name": "KEV-ACTIVE: OSGeo GeoServer \u2014 OSGeo GeoServer XML Injection Vulnerability (CVE-2026-120705)",
+        "attack_type": "exploit",
+        "signature_hash": "883301726ef4d230fb73b8374cda0fa2635f44fc47a4dda1f6826509741b903f",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (OSGeo GeoServer)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-osgeo-geoserver-cve-2026-120705-883301",
+        "synthesized_tool_sha256": "883301726ef4d230fb73b8374cda0fa2635f44fc47a4dda1f6826509741b903f",
+        "rag_profile_id": "praetorian-rag-883301726e",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-11-27T20:15:02Z",
+        "last_seen_at": "2026-12-03T02:15:02Z"
+      },
+      {
+        "observation_id": "obs-f7557254ea",
+        "signature_name": "KEV-ACTIVE: OSGeo GeoServer \u2014 OSGeo GeoServer Incorrect Authorization Vulnerability (CVE-2026-129243)",
+        "attack_type": "exploit",
+        "signature_hash": "f7557254ea06de2615282b4b7ef25a0676304f8bff875f8ecaac0c42d5fd41a3",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (OSGeo GeoServer)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-osgeo-geoserver-cve-2026-129243-f75572",
+        "synthesized_tool_sha256": "f7557254ea06de2615282b4b7ef25a0676304f8bff875f8ecaac0c42d5fd41a3",
+        "rag_profile_id": "praetorian-rag-f7557254ea",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-11-27T20:15:02Z",
+        "last_seen_at": "2026-12-03T02:15:02Z"
+      },
+      {
+        "observation_id": "obs-5827ca98a8",
+        "signature_name": "KEV-ACTIVE: Drupal Core \u2014 Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability (CVE-2026-136716)",
+        "attack_type": "exploit",
+        "signature_hash": "5827ca98a83c4bcee7200d768b49338783f354e142ebf006935f057eeac136c8",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Drupal Core)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-drupal-core-cve-2026-136716-5827ca",
+        "synthesized_tool_sha256": "5827ca98a83c4bcee7200d768b49338783f354e142ebf006935f057eeac136c8",
+        "rag_profile_id": "praetorian-rag-5827ca98a8",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-11-27T20:15:02Z",
+        "last_seen_at": "2026-12-03T02:15:02Z"
+      },
+      {
+        "observation_id": "obs-6e07d13263",
+        "signature_name": "KEV-ACTIVE: TYPO3 TYPO3 CMS \u2014 TYPO3 CMS Information Disclosure Vulnerability (CVE-2026-125160)",
+        "attack_type": "exploit",
+        "signature_hash": "6e07d13263a5a97aa28db0e35f2f37dbb3c42f51ba80aab5f010bdc235892e48",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (TYPO3 TYPO3 CMS)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-typo3-typo3-cms-cve-2026-125160-6e07d1",
+        "synthesized_tool_sha256": "6e07d13263a5a97aa28db0e35f2f37dbb3c42f51ba80aab5f010bdc235892e48",
+        "rag_profile_id": "praetorian-rag-6e07d13263",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-01T01:00:06Z",
+        "last_seen_at": "2026-12-03T02:15:02Z"
+      },
+      {
+        "observation_id": "obs-67082427d3",
+        "signature_name": "KEV-ACTIVE: Rejetto HTTP File Server (HFS) \u2014 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability (CVE-2026-61500)",
+        "attack_type": "exploit",
+        "signature_hash": "67082427d3a27ffef2c8974d546e4fa462f9a50333d7afb66d614b64728501a7",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Rejetto HTTP File Server (HFS))",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-rejetto-http-file-server-hfs-cve-2026--670824",
+        "synthesized_tool_sha256": "67082427d3a27ffef2c8974d546e4fa462f9a50333d7afb66d614b64728501a7",
+        "rag_profile_id": "praetorian-rag-67082427d3",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-01T01:00:06Z",
+        "last_seen_at": "2026-12-03T02:15:02Z"
       }
     ]
   },
@@ -6288,7 +6288,7 @@
     },
     "autonomous_swarm_prevalence_pct": 93.1,
     "machine_vs_human_ratio": "175:1",
-    "last_classified_at": "2026-12-02T20:15:04.260863+00:00",
+    "last_classified_at": "2026-12-03T02:15:03.850436+00:00",
     "top_artex_fingerprints": [
       {
         "signature_hash": "ab190a5f1d8e2762dd50014df880ecd8077f9cb7527ff353a8837626ba04983b",
@@ -9108,15 +9108,15 @@
         "canonical_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-107494)",
         "attack_type": "exploit",
         "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
-        "confidence_score": 94.7,
-        "artex_swarm_prob": 0.9474,
-        "human_apt_prob": 0.0263,
-        "commodity_botnet_prob": 0.0263,
-        "machine_velocity_index": 1.0,
+        "confidence_score": 66.7,
+        "artex_swarm_prob": 0.6667,
+        "human_apt_prob": 0.2963,
+        "commodity_botnet_prob": 0.037,
+        "machine_velocity_index": 0.0,
         "swarm_collision_metric": 0.0,
         "key_indicators": [
           "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
-          "High-frequency execution burst (3600.0 hits/hr)"
+          "Low-cadence cognitive pacing"
         ]
       },
       {
@@ -9124,15 +9124,15 @@
         "canonical_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-121482)",
         "attack_type": "exploit",
         "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
-        "confidence_score": 94.7,
-        "artex_swarm_prob": 0.9474,
-        "human_apt_prob": 0.0263,
-        "commodity_botnet_prob": 0.0263,
-        "machine_velocity_index": 1.0,
+        "confidence_score": 66.7,
+        "artex_swarm_prob": 0.6667,
+        "human_apt_prob": 0.2963,
+        "commodity_botnet_prob": 0.037,
+        "machine_velocity_index": 0.0,
         "swarm_collision_metric": 0.0,
         "key_indicators": [
           "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
-          "High-frequency execution burst (3600.0 hits/hr)"
+          "Low-cadence cognitive pacing"
         ]
       },
       {
@@ -9140,15 +9140,15 @@
         "canonical_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-84785)",
         "attack_type": "exploit",
         "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
-        "confidence_score": 94.7,
-        "artex_swarm_prob": 0.9474,
-        "human_apt_prob": 0.0263,
-        "commodity_botnet_prob": 0.0263,
-        "machine_velocity_index": 1.0,
+        "confidence_score": 66.7,
+        "artex_swarm_prob": 0.6667,
+        "human_apt_prob": 0.2963,
+        "commodity_botnet_prob": 0.037,
+        "machine_velocity_index": 0.0,
         "swarm_collision_metric": 0.0,
         "key_indicators": [
           "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
-          "High-frequency execution burst (3600.0 hits/hr)"
+          "Low-cadence cognitive pacing"
         ]
       },
       {
@@ -9156,15 +9156,15 @@
         "canonical_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-84786)",
         "attack_type": "exploit",
         "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
-        "confidence_score": 94.7,
-        "artex_swarm_prob": 0.9474,
-        "human_apt_prob": 0.0263,
-        "commodity_botnet_prob": 0.0263,
-        "machine_velocity_index": 1.0,
+        "confidence_score": 66.7,
+        "artex_swarm_prob": 0.6667,
+        "human_apt_prob": 0.2963,
+        "commodity_botnet_prob": 0.037,
+        "machine_velocity_index": 0.0,
         "swarm_collision_metric": 0.0,
         "key_indicators": [
           "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
-          "High-frequency execution burst (3600.0 hits/hr)"
+          "Low-cadence cognitive pacing"
         ]
       },
       {
@@ -9217,15 +9217,15 @@
         "canonical_name": "Stack SBOM Advisory: busybox@1.37.0-r20 (Alpine:v3.22 / ALPINE-CVE-2026-140044)",
         "attack_type": "exploit",
         "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
-        "confidence_score": 94.7,
-        "artex_swarm_prob": 0.9474,
-        "human_apt_prob": 0.0263,
-        "commodity_botnet_prob": 0.0263,
-        "machine_velocity_index": 1.0,
+        "confidence_score": 66.7,
+        "artex_swarm_prob": 0.6667,
+        "human_apt_prob": 0.2963,
+        "commodity_botnet_prob": 0.037,
+        "machine_velocity_index": 0.0,
         "swarm_collision_metric": 0.0,
         "key_indicators": [
           "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
-          "High-frequency execution burst (3600.0 hits/hr)"
+          "Low-cadence cognitive pacing"
         ]
       },
       {
@@ -9233,15 +9233,15 @@
         "canonical_name": "Stack SBOM Advisory: openssl@3.5.9-r0 (Alpine:v3.22 / ALPINE-CVE-2026-120666)",
         "attack_type": "exploit",
         "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
-        "confidence_score": 94.7,
-        "artex_swarm_prob": 0.9474,
-        "human_apt_prob": 0.0263,
-        "commodity_botnet_prob": 0.0263,
-        "machine_velocity_index": 1.0,
+        "confidence_score": 66.7,
+        "artex_swarm_prob": 0.6667,
+        "human_apt_prob": 0.2963,
+        "commodity_botnet_prob": 0.037,
+        "machine_velocity_index": 0.0,
         "swarm_collision_metric": 0.0,
         "key_indicators": [
           "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
-          "High-frequency execution burst (3600.0 hits/hr)"
+          "Low-cadence cognitive pacing"
         ]
       },
       {
