@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-08T14:15:03.624983+00:00",
+  "synced_at": "2026-12-08T20:15:03.846090+00:00",
   "source_database": "praetorian_multi_source_intel.db (SQLite3 STIX/MITRE Normalizer)",
   "cost_posture": "$0.00 (Same-Origin Static Snapshot + Local SQLite Aggregator)",
   "cloud_health": {
@@ -63,8 +63,8 @@
         "name": "CISA Known Exploited Vulnerabilities Catalog",
         "category": "Public US Gov / CVE Advisories",
         "license_tier": "Public Domain (CC0 / US Gov)",
-        "vectors_contributed": 694,
-        "last_polled_at": "2026-12-08T14:15:02Z"
+        "vectors_contributed": 699,
+        "last_polled_at": "2026-12-08T20:15:02Z"
       },
       {
         "feed_id": "GREYNOISE-COMMUNITY",
@@ -95,8 +95,8 @@
         "name": "SANS Internet Storm Center DShield Sensor Grid",
         "category": "Global Honeypot Port & Protocol Telemetry",
         "license_tier": "Open Community Telemetry",
-        "vectors_contributed": 504,
-        "last_polled_at": "2026-12-08T14:15:02Z"
+        "vectors_contributed": 509,
+        "last_polled_at": "2026-12-08T20:15:02Z"
       },
       {
         "feed_id": "SURICATA-ET-OPEN",
@@ -126,7 +126,7 @@
     }
   },
   "direct_enclave_intrusion_audit": {
-    "checked_at": "2026-12-08T14:15:03.543274+00:00",
+    "checked_at": "2026-12-08T20:15:03.683657+00:00",
     "direct_attacks_total": 0,
     "new_attacks_detected_this_run": 0,
     "enclave_status": "SECURE_ZERO_DIRECT_ATTACKS",
@@ -5691,6 +5691,136 @@
         "last_seen_at": "2026-12-08T08:15:02Z"
       },
       {
+        "observation_id": "obs-d1e09b4797",
+        "signature_name": "KEV-ACTIVE: Acronis Acronis Backup \u2014 Acronis Acronis Backup Incorrect Authorization Vulnerability (CVE-2026-87887)",
+        "attack_type": "exploit",
+        "signature_hash": "d1e09b4797d10f13fc4e2aac7bcd76ab835bbbe02e1372dc9d0e7c0ec8384c64",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Acronis Acronis Backup)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-acronis-acronis-backup-cve-2026-87887-d1e09b",
+        "synthesized_tool_sha256": "d1e09b4797d10f13fc4e2aac7bcd76ab835bbbe02e1372dc9d0e7c0ec8384c64",
+        "rag_profile_id": "praetorian-rag-d1e09b4797",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-03T20:15:02Z",
+        "last_seen_at": "2026-12-08T20:15:01Z"
+      },
+      {
+        "observation_id": "obs-9cda80c5a7",
+        "signature_name": "KEV-ACTIVE: Microsoft Azure API Management (APIM) \u2014 Microsoft Azure API Management Incorrect Authorization Vulnerability (CVE-2026-139934)",
+        "attack_type": "exploit",
+        "signature_hash": "9cda80c5a741b6c7b81378ab97db4a7f276fa14a6ae408e11956b45f247206bd",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Microsoft Azure API Management (APIM))",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-microsoft-azure-api-management-apim-cv-9cda80",
+        "synthesized_tool_sha256": "9cda80c5a741b6c7b81378ab97db4a7f276fa14a6ae408e11956b45f247206bd",
+        "rag_profile_id": "praetorian-rag-9cda80c5a7",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-04T20:15:02Z",
+        "last_seen_at": "2026-12-08T20:15:01Z"
+      },
+      {
+        "observation_id": "obs-0ea9c7bd99",
+        "signature_name": "KEV-ACTIVE: Ping Identity PingIDM \u2014 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability (CVE-2026-80325)",
+        "attack_type": "exploit",
+        "signature_hash": "0ea9c7bd99d2738309853706ec8042ffa1aab5d51e9bc54599c063f14e1bcfae",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Ping Identity PingIDM)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-ping-identity-pingidm-cve-2026-80325-0ea9c7",
+        "synthesized_tool_sha256": "0ea9c7bd99d2738309853706ec8042ffa1aab5d51e9bc54599c063f14e1bcfae",
+        "rag_profile_id": "praetorian-rag-0ea9c7bd99",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-04T20:15:02Z",
+        "last_seen_at": "2026-12-08T20:15:01Z"
+      },
+      {
+        "observation_id": "obs-0e6ae850a3",
+        "signature_name": "KEV-ACTIVE: Ping Identity PingIDM \u2014 Ping Identity PingIDM Improper Preservation of Permissions Vulnerability (CVE-2026-80326)",
+        "attack_type": "exploit",
+        "signature_hash": "0e6ae850a3aa3df091e70bdb9e1835bb5d12ef4f8aad447639c11595c165bf10",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Ping Identity PingIDM)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-ping-identity-pingidm-cve-2026-80326-0e6ae8",
+        "synthesized_tool_sha256": "0e6ae850a3aa3df091e70bdb9e1835bb5d12ef4f8aad447639c11595c165bf10",
+        "rag_profile_id": "praetorian-rag-0e6ae850a3",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-04T20:15:02Z",
+        "last_seen_at": "2026-12-08T20:15:01Z"
+      },
+      {
+        "observation_id": "obs-daac82dea7",
+        "signature_name": "KEV-ACTIVE: Microsoft Exchange Server \u2014 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability (CVE-2026-145693)",
+        "attack_type": "exploit",
+        "signature_hash": "daac82dea7f5bc18b89e8d27875dbbeeba3562392e880e47268872d6b639f424",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Microsoft Exchange Server)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-microsoft-exchange-server-cve-2026-145-daac82",
+        "synthesized_tool_sha256": "daac82dea7f5bc18b89e8d27875dbbeeba3562392e880e47268872d6b639f424",
+        "rag_profile_id": "praetorian-rag-daac82dea7",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-07T20:15:02Z",
+        "last_seen_at": "2026-12-08T20:15:01Z"
+      },
+      {
         "observation_id": "obs-84a9c2ba75",
         "signature_name": "AUTH-BYPASS: Alpine musl libc crypt() >256-Byte Asterisk Collision (*sshole / CWE-287)",
         "attack_type": "exploit",
@@ -5716,7 +5846,7 @@
         "rag_profile_id": "praetorian-rag-84a9c2ba75",
         "repeat_hits": 15,
         "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-08T14:15:02Z"
+        "last_seen_at": "2026-12-08T20:15:02Z"
       },
       {
         "observation_id": "obs-5dfdefa8d0",
@@ -5741,7 +5871,7 @@
         "rag_profile_id": "praetorian-rag-5dfdefa8d0",
         "repeat_hits": 15,
         "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-08T14:15:02Z"
+        "last_seen_at": "2026-12-08T20:15:02Z"
       },
       {
         "observation_id": "obs-b0022e1ef2",
@@ -5768,137 +5898,7 @@
         "rag_profile_id": "praetorian-rag-b0022e1ef2",
         "repeat_hits": 15,
         "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-08T14:15:02Z"
-      },
-      {
-        "observation_id": "obs-d1e09b4797",
-        "signature_name": "KEV-ACTIVE: Acronis Acronis Backup \u2014 Acronis Acronis Backup Incorrect Authorization Vulnerability (CVE-2026-87887)",
-        "attack_type": "exploit",
-        "signature_hash": "d1e09b4797d10f13fc4e2aac7bcd76ab835bbbe02e1372dc9d0e7c0ec8384c64",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Acronis Acronis Backup)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-acronis-acronis-backup-cve-2026-87887-d1e09b",
-        "synthesized_tool_sha256": "d1e09b4797d10f13fc4e2aac7bcd76ab835bbbe02e1372dc9d0e7c0ec8384c64",
-        "rag_profile_id": "praetorian-rag-d1e09b4797",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-03T20:15:02Z",
-        "last_seen_at": "2026-12-08T14:15:02Z"
-      },
-      {
-        "observation_id": "obs-9cda80c5a7",
-        "signature_name": "KEV-ACTIVE: Microsoft Azure API Management (APIM) \u2014 Microsoft Azure API Management Incorrect Authorization Vulnerability (CVE-2026-139934)",
-        "attack_type": "exploit",
-        "signature_hash": "9cda80c5a741b6c7b81378ab97db4a7f276fa14a6ae408e11956b45f247206bd",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Microsoft Azure API Management (APIM))",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-microsoft-azure-api-management-apim-cv-9cda80",
-        "synthesized_tool_sha256": "9cda80c5a741b6c7b81378ab97db4a7f276fa14a6ae408e11956b45f247206bd",
-        "rag_profile_id": "praetorian-rag-9cda80c5a7",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-04T20:15:02Z",
-        "last_seen_at": "2026-12-08T14:15:02Z"
-      },
-      {
-        "observation_id": "obs-0ea9c7bd99",
-        "signature_name": "KEV-ACTIVE: Ping Identity PingIDM \u2014 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability (CVE-2026-80325)",
-        "attack_type": "exploit",
-        "signature_hash": "0ea9c7bd99d2738309853706ec8042ffa1aab5d51e9bc54599c063f14e1bcfae",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Ping Identity PingIDM)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-ping-identity-pingidm-cve-2026-80325-0ea9c7",
-        "synthesized_tool_sha256": "0ea9c7bd99d2738309853706ec8042ffa1aab5d51e9bc54599c063f14e1bcfae",
-        "rag_profile_id": "praetorian-rag-0ea9c7bd99",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-04T20:15:02Z",
-        "last_seen_at": "2026-12-08T14:15:02Z"
-      },
-      {
-        "observation_id": "obs-0e6ae850a3",
-        "signature_name": "KEV-ACTIVE: Ping Identity PingIDM \u2014 Ping Identity PingIDM Improper Preservation of Permissions Vulnerability (CVE-2026-80326)",
-        "attack_type": "exploit",
-        "signature_hash": "0e6ae850a3aa3df091e70bdb9e1835bb5d12ef4f8aad447639c11595c165bf10",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Ping Identity PingIDM)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-ping-identity-pingidm-cve-2026-80326-0e6ae8",
-        "synthesized_tool_sha256": "0e6ae850a3aa3df091e70bdb9e1835bb5d12ef4f8aad447639c11595c165bf10",
-        "rag_profile_id": "praetorian-rag-0e6ae850a3",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-04T20:15:02Z",
-        "last_seen_at": "2026-12-08T14:15:02Z"
-      },
-      {
-        "observation_id": "obs-daac82dea7",
-        "signature_name": "KEV-ACTIVE: Microsoft Exchange Server \u2014 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability (CVE-2026-145693)",
-        "attack_type": "exploit",
-        "signature_hash": "daac82dea7f5bc18b89e8d27875dbbeeba3562392e880e47268872d6b639f424",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Microsoft Exchange Server)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-microsoft-exchange-server-cve-2026-145-daac82",
-        "synthesized_tool_sha256": "daac82dea7f5bc18b89e8d27875dbbeeba3562392e880e47268872d6b639f424",
-        "rag_profile_id": "praetorian-rag-daac82dea7",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-07T20:15:02Z",
-        "last_seen_at": "2026-12-08T14:15:02Z"
+        "last_seen_at": "2026-12-08T20:15:02Z"
       },
       {
         "observation_id": "obs-17b22f7350",
@@ -5923,7 +5923,7 @@
         "rag_profile_id": "praetorian-rag-17b22f7350",
         "repeat_hits": 3,
         "first_seen_at": "2026-12-08T13:00:02Z",
-        "last_seen_at": "2026-12-08T14:15:02Z"
+        "last_seen_at": "2026-12-08T20:15:02Z"
       },
       {
         "observation_id": "obs-03027cea72",
@@ -5948,7 +5948,7 @@
         "rag_profile_id": "praetorian-rag-03027cea72",
         "repeat_hits": 3,
         "first_seen_at": "2026-12-08T13:00:02Z",
-        "last_seen_at": "2026-12-08T14:15:02Z"
+        "last_seen_at": "2026-12-08T20:15:02Z"
       }
     ]
   },
@@ -7397,7 +7397,7 @@
     },
     "autonomous_swarm_prevalence_pct": 94.3,
     "machine_vs_human_ratio": "214:1",
-    "last_classified_at": "2026-12-08T14:15:03.596672+00:00",
+    "last_classified_at": "2026-12-08T20:15:03.778878+00:00",
     "top_artex_fingerprints": [
       {
         "signature_hash": "ab190a5f1d8e2762dd50014df880ecd8077f9cb7527ff353a8837626ba04983b",
