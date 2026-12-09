@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-09T14:15:03.621255+00:00",
+  "synced_at": "2026-12-09T20:15:05.159354+00:00",
   "source_database": "praetorian_multi_source_intel.db (SQLite3 STIX/MITRE Normalizer)",
   "cost_posture": "$0.00 (Same-Origin Static Snapshot + Local SQLite Aggregator)",
   "cloud_health": {
@@ -14,12 +14,12 @@
     "soul_sha256_enforced": "ad866445f67a56c9f8d8f14e43d8098fd5a83dc10d680bbb671a0f4d57bae08c",
     "daily_requests_used": 9,
     "daily_request_hard_cap": 5000,
-    "indexed_threat_docs": 241,
+    "indexed_threat_docs": 247,
     "submitted_tools_count": 2,
     "submitted_reports_count": 0,
     "recorded_sessions_count": 0,
-    "threatmap_unique_profiles_count": 232,
-    "threatmap_deduplicated_repeats": 1950,
+    "threatmap_unique_profiles_count": 238,
+    "threatmap_deduplicated_repeats": 1990,
     "mcp_tools_available": [
       "query_blackhat_intel",
       "get_countermeasure_playbook",
@@ -63,8 +63,8 @@
         "name": "CISA Known Exploited Vulnerabilities Catalog",
         "category": "Public US Gov / CVE Advisories",
         "license_tier": "Public Domain (CC0 / US Gov)",
-        "vectors_contributed": 720,
-        "last_polled_at": "2026-12-09T14:15:01Z"
+        "vectors_contributed": 725,
+        "last_polled_at": "2026-12-09T20:15:02Z"
       },
       {
         "feed_id": "GREYNOISE-COMMUNITY",
@@ -95,8 +95,8 @@
         "name": "SANS Internet Storm Center DShield Sensor Grid",
         "category": "Global Honeypot Port & Protocol Telemetry",
         "license_tier": "Open Community Telemetry",
-        "vectors_contributed": 524,
-        "last_polled_at": "2026-12-09T14:15:02Z"
+        "vectors_contributed": 529,
+        "last_polled_at": "2026-12-09T20:15:02Z"
       },
       {
         "feed_id": "SURICATA-ET-OPEN",
@@ -126,7 +126,7 @@
     }
   },
   "direct_enclave_intrusion_audit": {
-    "checked_at": "2026-12-09T14:15:03.496248+00:00",
+    "checked_at": "2026-12-09T20:15:04.968523+00:00",
     "direct_attacks_total": 0,
     "new_attacks_detected_this_run": 0,
     "enclave_status": "SECURE_ZERO_DIRECT_ATTACKS",
@@ -138,7 +138,7 @@
     "track_a_zero_day_enclave": {
       "category_name": "Track A: Pre-KEV Triage & Safe Harbor CVD Enclave",
       "status": "ACTIVE_SAFE_HARBOR_EMBARGO",
-      "total_zero_day_vectors_intercepted_today": 196,
+      "total_zero_day_vectors_intercepted_today": 202,
       "disclosure_policy": "STRICT NON-DISCLOSURE EMBARGO (RFC 9116 / DoD Directive 20-01) \u2014 Zero sensitive vulnerability disclosures, PoCs, or payloads publicly disclosed",
       "designated_intake": "Authorized Coordinated Vulnerability Disclosure (CVD) & Vendor Bug Bounty Portals",
       "mitigation_guard_status": "Auto-Synthesized Virtual Patch Deployed (eBPF / NetFilter Wire Filters)"
@@ -196,8 +196,8 @@
     }
   },
   "threatmap_observations": {
-    "unique_count": 232,
-    "deduplicated_repeat_count": 1950,
+    "unique_count": 238,
+    "deduplicated_repeat_count": 1990,
     "observations": [
       {
         "observation_id": "obs-59212b1009",
@@ -5920,112 +5920,6 @@
         "last_seen_at": "2026-12-09T14:15:01Z"
       },
       {
-        "observation_id": "obs-daac82dea7",
-        "signature_name": "KEV-ACTIVE: Microsoft Exchange Server \u2014 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability (CVE-2026-145693)",
-        "attack_type": "exploit",
-        "signature_hash": "daac82dea7f5bc18b89e8d27875dbbeeba3562392e880e47268872d6b639f424",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Microsoft Exchange Server)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-microsoft-exchange-server-cve-2026-145-daac82",
-        "synthesized_tool_sha256": "daac82dea7f5bc18b89e8d27875dbbeeba3562392e880e47268872d6b639f424",
-        "rag_profile_id": "praetorian-rag-daac82dea7",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-07T20:15:02Z",
-        "last_seen_at": "2026-12-09T14:15:01Z"
-      },
-      {
-        "observation_id": "obs-84a9c2ba75",
-        "signature_name": "AUTH-BYPASS: Alpine musl libc crypt() >256-Byte Asterisk Collision (*sshole / CWE-287)",
-        "attack_type": "exploit",
-        "signature_hash": "84a9c2ba7523663f6fc473040df82aab797e3bb28d693e237308c4635d52e4ac",
-        "source_country": "SECTOR-ENCLAVE",
-        "dest_country": "TENTACLE-VI",
-        "severity": "CRITICAL",
-        "domain": "Zero-Trust Enclave SSH & Shadow Authentication",
-        "mitre_ttps": [
-          "T1078 - Valid Accounts",
-          "T1110 - Brute Force"
-        ],
-        "corroborated_feeds": [
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN",
-          "CISA-KEV",
-          "ALIENVAULT-OTX"
-        ],
-        "corroboration_count": 5,
-        "synthesized_tool_id": "sentinel-auto-alpine-musl-crypt-sshhole-guard-a23e70",
-        "synthesized_tool_sha256": "84a9c2ba7523663f6fc473040df82aab797e3bb28d693e237308c4635d52e4ac",
-        "rag_profile_id": "praetorian-rag-84a9c2ba75",
-        "repeat_hits": 15,
-        "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-09T14:15:02Z"
-      },
-      {
-        "observation_id": "obs-5dfdefa8d0",
-        "signature_name": "BOTNET-PROPAGATION: Automated Telnet/IoT Credential Stuffing Sweep (T1110.001)",
-        "attack_type": "botnet",
-        "signature_hash": "5dfdefa8d0047faf433b5cecd5ed87ace6a7eddb4ebde3a919b7bab0bafd178e",
-        "source_country": "SECTOR-C2/BOTNET",
-        "dest_country": "TENTACLE-III",
-        "severity": "CRITICAL",
-        "domain": "Edge IoT & Embedded Perimeter Isolation",
-        "mitre_ttps": [
-          "T1110.001 - Password Guessing"
-        ],
-        "corroborated_feeds": [
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 3,
-        "synthesized_tool_id": "sentinel-auto-mirai-iot-botnet-telnet-credential-brute-f-b92866",
-        "synthesized_tool_sha256": "5dfdefa8d0047faf433b5cecd5ed87ace6a7eddb4ebde3a919b7bab0bafd178e",
-        "rag_profile_id": "praetorian-rag-5dfdefa8d0",
-        "repeat_hits": 15,
-        "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-09T14:15:02Z"
-      },
-      {
-        "observation_id": "obs-b0022e1ef2",
-        "signature_name": "INGRESS-RCE: JNDI Lookup Deserialization Injection (CVE-2021-44228)",
-        "attack_type": "exploit",
-        "signature_hash": "b0022e1ef20f2cfbb0bd1d256dd1db66c5703ce7f7fa04e9eebd48cc24710d34",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "Zero-Trust TLS Application Ingress",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN",
-          "CISA-KEV",
-          "ALIENVAULT-OTX"
-        ],
-        "corroboration_count": 5,
-        "synthesized_tool_id": "sentinel-auto-apache-log4j-jndi-remote-code-execution-cv-fc549e",
-        "synthesized_tool_sha256": "b0022e1ef20f2cfbb0bd1d256dd1db66c5703ce7f7fa04e9eebd48cc24710d34",
-        "rag_profile_id": "praetorian-rag-b0022e1ef2",
-        "repeat_hits": 15,
-        "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-09T14:15:02Z"
-      },
-      {
         "observation_id": "obs-2a1a09e370",
         "signature_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 2222/TCP-UDP (75622 hits / 3647 sources)",
         "attack_type": "exploit",
@@ -6074,11 +5968,271 @@
         "repeat_hits": 11,
         "first_seen_at": "2026-12-09T13:00:03Z",
         "last_seen_at": "2026-12-09T14:15:02Z"
+      },
+      {
+        "observation_id": "obs-84a9c2ba75",
+        "signature_name": "AUTH-BYPASS: Alpine musl libc crypt() >256-Byte Asterisk Collision (*sshole / CWE-287)",
+        "attack_type": "exploit",
+        "signature_hash": "84a9c2ba7523663f6fc473040df82aab797e3bb28d693e237308c4635d52e4ac",
+        "source_country": "SECTOR-ENCLAVE",
+        "dest_country": "TENTACLE-VI",
+        "severity": "CRITICAL",
+        "domain": "Zero-Trust Enclave SSH & Shadow Authentication",
+        "mitre_ttps": [
+          "T1078 - Valid Accounts",
+          "T1110 - Brute Force"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN",
+          "CISA-KEV",
+          "ALIENVAULT-OTX"
+        ],
+        "corroboration_count": 5,
+        "synthesized_tool_id": "sentinel-auto-alpine-musl-crypt-sshhole-guard-a23e70",
+        "synthesized_tool_sha256": "84a9c2ba7523663f6fc473040df82aab797e3bb28d693e237308c4635d52e4ac",
+        "rag_profile_id": "praetorian-rag-84a9c2ba75",
+        "repeat_hits": 15,
+        "first_seen_at": "2026-11-08T04:05:23Z",
+        "last_seen_at": "2026-12-09T20:15:02Z"
+      },
+      {
+        "observation_id": "obs-5dfdefa8d0",
+        "signature_name": "BOTNET-PROPAGATION: Automated Telnet/IoT Credential Stuffing Sweep (T1110.001)",
+        "attack_type": "botnet",
+        "signature_hash": "5dfdefa8d0047faf433b5cecd5ed87ace6a7eddb4ebde3a919b7bab0bafd178e",
+        "source_country": "SECTOR-C2/BOTNET",
+        "dest_country": "TENTACLE-III",
+        "severity": "CRITICAL",
+        "domain": "Edge IoT & Embedded Perimeter Isolation",
+        "mitre_ttps": [
+          "T1110.001 - Password Guessing"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "sentinel-auto-mirai-iot-botnet-telnet-credential-brute-f-b92866",
+        "synthesized_tool_sha256": "5dfdefa8d0047faf433b5cecd5ed87ace6a7eddb4ebde3a919b7bab0bafd178e",
+        "rag_profile_id": "praetorian-rag-5dfdefa8d0",
+        "repeat_hits": 15,
+        "first_seen_at": "2026-11-08T04:05:23Z",
+        "last_seen_at": "2026-12-09T20:15:02Z"
+      },
+      {
+        "observation_id": "obs-b0022e1ef2",
+        "signature_name": "INGRESS-RCE: JNDI Lookup Deserialization Injection (CVE-2021-44228)",
+        "attack_type": "exploit",
+        "signature_hash": "b0022e1ef20f2cfbb0bd1d256dd1db66c5703ce7f7fa04e9eebd48cc24710d34",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "Zero-Trust TLS Application Ingress",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN",
+          "CISA-KEV",
+          "ALIENVAULT-OTX"
+        ],
+        "corroboration_count": 5,
+        "synthesized_tool_id": "sentinel-auto-apache-log4j-jndi-remote-code-execution-cv-fc549e",
+        "synthesized_tool_sha256": "b0022e1ef20f2cfbb0bd1d256dd1db66c5703ce7f7fa04e9eebd48cc24710d34",
+        "rag_profile_id": "praetorian-rag-b0022e1ef2",
+        "repeat_hits": 15,
+        "first_seen_at": "2026-11-08T04:05:23Z",
+        "last_seen_at": "2026-12-09T20:15:02Z"
+      },
+      {
+        "observation_id": "obs-daac82dea7",
+        "signature_name": "KEV-ACTIVE: Microsoft Exchange Server \u2014 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability (CVE-2026-145693)",
+        "attack_type": "exploit",
+        "signature_hash": "daac82dea7f5bc18b89e8d27875dbbeeba3562392e880e47268872d6b639f424",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Microsoft Exchange Server)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-microsoft-exchange-server-cve-2026-145-daac82",
+        "synthesized_tool_sha256": "daac82dea7f5bc18b89e8d27875dbbeeba3562392e880e47268872d6b639f424",
+        "rag_profile_id": "praetorian-rag-daac82dea7",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-07T20:15:02Z",
+        "last_seen_at": "2026-12-09T20:15:02Z"
+      },
+      {
+        "observation_id": "obs-ee89498eec",
+        "signature_name": "KEV-ACTIVE: Microsoft .NET Framework \u2014 Microsoft .NET Framework Code Injection Vulnerability (CVE-2026-142748)",
+        "attack_type": "exploit",
+        "signature_hash": "ee89498eec2a89e71ba42e5157c2842b7714272195d6616bc56bfbf367aee0d9",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Microsoft .NET Framework)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-microsoft-net-framework-cve-2026-14274-ee8949",
+        "synthesized_tool_sha256": "ee89498eec2a89e71ba42e5157c2842b7714272195d6616bc56bfbf367aee0d9",
+        "rag_profile_id": "praetorian-rag-ee89498eec",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-09T20:15:02Z",
+        "last_seen_at": "2026-12-09T20:15:02Z"
+      },
+      {
+        "observation_id": "obs-c6630e5603",
+        "signature_name": "KEV-ACTIVE: F5 BIG-IP APM \u2014 F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability (CVE-2026-145717)",
+        "attack_type": "exploit",
+        "signature_hash": "c6630e5603d0924352cd84e0d0f8c9534cc0ae42ad55d89a29f6708de420eb71",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (F5 BIG-IP APM)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-f5-big-ip-apm-cve-2026-145717-c6630e",
+        "synthesized_tool_sha256": "c6630e5603d0924352cd84e0d0f8c9534cc0ae42ad55d89a29f6708de420eb71",
+        "rag_profile_id": "praetorian-rag-c6630e5603",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-09T20:15:02Z",
+        "last_seen_at": "2026-12-09T20:15:02Z"
+      },
+      {
+        "observation_id": "obs-9c94101e5e",
+        "signature_name": "KEV-ACTIVE: F5 AI Guardrails and Red Team \u2014 F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability (CVE-2026-144435)",
+        "attack_type": "exploit",
+        "signature_hash": "9c94101e5ea6e47ec0f5d08847fc78e4cabd3b77307f9526ae733e60395f48c1",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (F5 AI Guardrails and Red Team)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-f5-ai-guardrails-and-red-team-cve-2026-9c9410",
+        "synthesized_tool_sha256": "9c94101e5ea6e47ec0f5d08847fc78e4cabd3b77307f9526ae733e60395f48c1",
+        "rag_profile_id": "praetorian-rag-9c94101e5e",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-09T20:15:02Z",
+        "last_seen_at": "2026-12-09T20:15:02Z"
+      },
+      {
+        "observation_id": "obs-e5bc13d5d7",
+        "signature_name": "KEV-ACTIVE: Cisco Secure Email Gateway \u2014 Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability (CVE-2026-131530)",
+        "attack_type": "exploit",
+        "signature_hash": "e5bc13d5d79f4ca6bd2570340981a670e70378de18c2b29a9988194f7297676f",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Cisco Secure Email Gateway)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-cisco-secure-email-gateway-cve-2026-13-e5bc13",
+        "synthesized_tool_sha256": "e5bc13d5d79f4ca6bd2570340981a670e70378de18c2b29a9988194f7297676f",
+        "rag_profile_id": "praetorian-rag-e5bc13d5d7",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-09T20:15:02Z",
+        "last_seen_at": "2026-12-09T20:15:02Z"
+      },
+      {
+        "observation_id": "obs-45e9912261",
+        "signature_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 8080/TCP-UDP (182844 hits / 5713 sources)",
+        "attack_type": "exploit",
+        "signature_hash": "45e99122617ae5b80a4cebef28cdeee5b668e9dbd6104ab32573b792555177f5",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Zero-Trust Port 8080 Perimeter Filter",
+        "mitre_ttps": [
+          "T1046 - Network Service Discovery"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "sentinel-auto-dshield-port-8080-guard",
+        "synthesized_tool_sha256": "45e99122617ae5b80a4cebef28cdeee5b668e9dbd6104ab32573b792555177f5",
+        "rag_profile_id": "praetorian-rag-45e9912261",
+        "repeat_hits": 15,
+        "first_seen_at": "2026-12-09T20:15:02Z",
+        "last_seen_at": "2026-12-09T20:15:02Z"
+      },
+      {
+        "observation_id": "obs-51e8139f78",
+        "signature_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 2222/TCP-UDP (181600 hits / 5795 sources)",
+        "attack_type": "exploit",
+        "signature_hash": "51e8139f78f3bb41949a54970b092c2b867ea86ab0c04134544010eb580880d2",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Zero-Trust Port 2222 Perimeter Filter",
+        "mitre_ttps": [
+          "T1046 - Network Service Discovery"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "sentinel-auto-dshield-port-2222-guard",
+        "synthesized_tool_sha256": "51e8139f78f3bb41949a54970b092c2b867ea86ab0c04134544010eb580880d2",
+        "rag_profile_id": "praetorian-rag-51e8139f78",
+        "repeat_hits": 15,
+        "first_seen_at": "2026-12-09T20:15:02Z",
+        "last_seen_at": "2026-12-09T20:15:02Z"
       }
     ]
   },
   "synthesized_tools": {
-    "count": 83,
+    "count": 87,
     "tools": [
       {
         "tool_id": "sentinel-auto-http-directory-traversal-etc-shadow-probe-ab190a",
@@ -7524,22 +7678,94 @@
         "synthesized_at": "2026-12-09T08:15:02Z",
         "description": "Autonomously synthesized by Praetorian Swarm across multi-source feeds to neutralize: DSHIELD-SENSOR: Global Volumetric Probe on Port 9000/TCP-UDP (3312 hits / 266 sources)",
         "script_preview": "#!/bin/sh\n# Praetorian Autonomous MCP Guard: sentinel-auto-dshield-port-9000-guard\n# Target Vector: DSHIELD-SENSOR: Global Volumetric Probe on Port 9000/TCP-UDP (3312 hits / 266 sources)\n# Attestation SHA-256: c9f497a7dfe0eeea7ded687d7c892ec4\nlogger -t praetorian-mcp 'Enforcing deterministic guard sentinel-auto-dshield-port-9000-guard'\n"
+      },
+      {
+        "tool_id": "sentinel-auto-kev-microsoft-net-framework-cve-2026-14274-ee8949",
+        "target_attack": "KEV-ACTIVE: Microsoft .NET Framework \u2014 Microsoft .NET Framework Code Injection Vulnerability (CVE-2026-142748)",
+        "attack_type": "exploit",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Microsoft .NET Framework)",
+        "sha256_receipt": "ee89498eec2a89e71ba42e5157c2842b7714272195d6616bc56bfbf367aee0d9",
+        "rag_profile_id": "praetorian-rag-ee89498eec",
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "synthesized_at": "2026-12-09T20:15:02Z",
+        "description": "Autonomously synthesized by Praetorian Swarm across multi-source feeds to neutralize: KEV-ACTIVE: Microsoft .NET Framework \u2014 Microsoft .NET Framework Code Injection Vulnerability (CVE-2026-142748)",
+        "script_preview": "#!/bin/sh\n# Praetorian Autonomous MCP Guard: sentinel-auto-kev-microsoft-net-framework-cve-2026-14274-ee8949\n# Target Vector: KEV-ACTIVE: Microsoft .NET Framework \u2014 Microsoft .NET Framework Code Injection Vulnerability (CVE-2026-142748)\n# Attestation SHA-256: ee89498eec2a89e71ba42e5157c2842b\nlogger -t praetorian-mcp 'Enforcing deterministic guard sentinel-auto-kev-microsoft-net-framework-cve-2026-14274-ee8949'\n"
+      },
+      {
+        "tool_id": "sentinel-auto-kev-f5-big-ip-apm-cve-2026-145717-c6630e",
+        "target_attack": "KEV-ACTIVE: F5 BIG-IP APM \u2014 F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability (CVE-2026-145717)",
+        "attack_type": "exploit",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (F5 BIG-IP APM)",
+        "sha256_receipt": "c6630e5603d0924352cd84e0d0f8c9534cc0ae42ad55d89a29f6708de420eb71",
+        "rag_profile_id": "praetorian-rag-c6630e5603",
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "synthesized_at": "2026-12-09T20:15:02Z",
+        "description": "Autonomously synthesized by Praetorian Swarm across multi-source feeds to neutralize: KEV-ACTIVE: F5 BIG-IP APM \u2014 F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability (CVE-2026-145717)",
+        "script_preview": "#!/bin/sh\n# Praetorian Autonomous MCP Guard: sentinel-auto-kev-f5-big-ip-apm-cve-2026-145717-c6630e\n# Target Vector: KEV-ACTIVE: F5 BIG-IP APM \u2014 F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability (CVE-2026-145717)\n# Attestation SHA-256: c6630e5603d0924352cd84e0d0f8c953\nlogger -t praetorian-mcp 'Enforcing deterministic guard sentinel-auto-kev-f5-big-ip-apm-cve-2026-145717-c6630e'\n"
+      },
+      {
+        "tool_id": "sentinel-auto-kev-f5-ai-guardrails-and-red-team-cve-2026-9c9410",
+        "target_attack": "KEV-ACTIVE: F5 AI Guardrails and Red Team \u2014 F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability (CVE-2026-144435)",
+        "attack_type": "exploit",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (F5 AI Guardrails and Red Team)",
+        "sha256_receipt": "9c94101e5ea6e47ec0f5d08847fc78e4cabd3b77307f9526ae733e60395f48c1",
+        "rag_profile_id": "praetorian-rag-9c94101e5e",
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "synthesized_at": "2026-12-09T20:15:02Z",
+        "description": "Autonomously synthesized by Praetorian Swarm across multi-source feeds to neutralize: KEV-ACTIVE: F5 AI Guardrails and Red Team \u2014 F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability (CVE-2026-144435)",
+        "script_preview": "#!/bin/sh\n# Praetorian Autonomous MCP Guard: sentinel-auto-kev-f5-ai-guardrails-and-red-team-cve-2026-9c9410\n# Target Vector: KEV-ACTIVE: F5 AI Guardrails and Red Team \u2014 F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability (CVE-2026-144435)\n# Attestation SHA-256: 9c94101e5ea6e47ec0f5d08847fc78e4\nlogger -t praetorian-mcp 'Enforcing deterministic guard sentinel-auto-kev-f5-ai-guardrails-and-red-team-cve-2026-9c9410'\n"
+      },
+      {
+        "tool_id": "sentinel-auto-kev-cisco-secure-email-gateway-cve-2026-13-e5bc13",
+        "target_attack": "KEV-ACTIVE: Cisco Secure Email Gateway \u2014 Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability (CVE-2026-131530)",
+        "attack_type": "exploit",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Cisco Secure Email Gateway)",
+        "sha256_receipt": "e5bc13d5d79f4ca6bd2570340981a670e70378de18c2b29a9988194f7297676f",
+        "rag_profile_id": "praetorian-rag-e5bc13d5d7",
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "synthesized_at": "2026-12-09T20:15:02Z",
+        "description": "Autonomously synthesized by Praetorian Swarm across multi-source feeds to neutralize: KEV-ACTIVE: Cisco Secure Email Gateway \u2014 Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability (CVE-2026-131530)",
+        "script_preview": "#!/bin/sh\n# Praetorian Autonomous MCP Guard: sentinel-auto-kev-cisco-secure-email-gateway-cve-2026-13-e5bc13\n# Target Vector: KEV-ACTIVE: Cisco Secure Email Gateway \u2014 Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability (CVE-2026-131530)\n# Attestation SHA-256: e5bc13d5d79f4ca6bd2570340981a670\nlogger -t praetorian-mcp 'Enforcing deterministic guard sentinel-auto-kev-cisco-secure-email-gateway-cve-2026-13-e5bc13'\n"
       }
     ]
   },
   "artex_attribution_analytics": {
     "fbi_flash_bulletin": "FLASH-20261113-001 (Threat Overview of ARTEX Autonomous Penetration Testing Framework)",
-    "evaluated_threat_vectors_count": 232,
+    "evaluated_threat_vectors_count": 238,
     "breakdown": {
-      "AUTONOMOUS_SWARM_ARTEX": 219,
+      "AUTONOMOUS_SWARM_ARTEX": 225,
       "HUMAN_NATION_STATE_APT": 1,
       "COMMODITY_BOTNET_AUTOMATION": 9,
       "HYBRID_AGENTIC_PIPELINE": 0,
       "UNCLASSIFIED_HEURISTIC": 3
     },
-    "autonomous_swarm_prevalence_pct": 94.4,
-    "machine_vs_human_ratio": "219:1",
-    "last_classified_at": "2026-12-09T14:15:03.590291+00:00",
+    "autonomous_swarm_prevalence_pct": 94.5,
+    "machine_vs_human_ratio": "225:1",
+    "last_classified_at": "2026-12-09T20:15:05.087711+00:00",
     "top_artex_fingerprints": [
       {
         "signature_hash": "ab190a5f1d8e2762dd50014df880ecd8077f9cb7527ff353a8837626ba04983b",
@@ -11203,6 +11429,100 @@
         "swarm_collision_metric": 0.0,
         "key_indicators": [
           "Low-cadence cognitive pacing"
+        ]
+      },
+      {
+        "signature_hash": "ee89498eec2a89e71ba42e5157c2842b7714272195d6616bc56bfbf367aee0d9",
+        "canonical_name": "KEV-ACTIVE: Microsoft .NET Framework \u2014 Microsoft .NET Framework Code Injection Vulnerability (CVE-2026-142748)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 95.8,
+        "artex_swarm_prob": 0.9583,
+        "human_apt_prob": 0.0208,
+        "commodity_botnet_prob": 0.0208,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
+          "High-frequency execution burst (14400.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "c6630e5603d0924352cd84e0d0f8c9534cc0ae42ad55d89a29f6708de420eb71",
+        "canonical_name": "KEV-ACTIVE: F5 BIG-IP APM \u2014 F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability (CVE-2026-145717)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 95.8,
+        "artex_swarm_prob": 0.9583,
+        "human_apt_prob": 0.0208,
+        "commodity_botnet_prob": 0.0208,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
+          "High-frequency execution burst (14400.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "9c94101e5ea6e47ec0f5d08847fc78e4cabd3b77307f9526ae733e60395f48c1",
+        "canonical_name": "KEV-ACTIVE: F5 AI Guardrails and Red Team \u2014 F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability (CVE-2026-144435)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 95.8,
+        "artex_swarm_prob": 0.9583,
+        "human_apt_prob": 0.0208,
+        "commodity_botnet_prob": 0.0208,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
+          "High-frequency execution burst (14400.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "e5bc13d5d79f4ca6bd2570340981a670e70378de18c2b29a9988194f7297676f",
+        "canonical_name": "KEV-ACTIVE: Cisco Secure Email Gateway \u2014 Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability (CVE-2026-131530)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 95.8,
+        "artex_swarm_prob": 0.9583,
+        "human_apt_prob": 0.0208,
+        "commodity_botnet_prob": 0.0208,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
+          "High-frequency execution burst (14400.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "45e99122617ae5b80a4cebef28cdeee5b668e9dbd6104ab32573b792555177f5",
+        "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 8080/TCP-UDP (182844 hits / 5713 sources)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 93.3,
+        "artex_swarm_prob": 0.9333,
+        "human_apt_prob": 0.0333,
+        "commodity_botnet_prob": 0.0333,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "High-frequency execution burst (54000.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "51e8139f78f3bb41949a54970b092c2b867ea86ab0c04134544010eb580880d2",
+        "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 2222/TCP-UDP (181600 hits / 5795 sources)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 93.3,
+        "artex_swarm_prob": 0.9333,
+        "human_apt_prob": 0.0333,
+        "commodity_botnet_prob": 0.0333,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "High-frequency execution burst (54000.0 hits/hr)"
         ]
       }
     ]
