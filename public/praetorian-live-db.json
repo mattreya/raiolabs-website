@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-09T02:15:03.980728+00:00",
+  "synced_at": "2026-12-09T08:15:03.727052+00:00",
   "source_database": "praetorian_multi_source_intel.db (SQLite3 STIX/MITRE Normalizer)",
   "cost_posture": "$0.00 (Same-Origin Static Snapshot + Local SQLite Aggregator)",
   "cloud_health": {
@@ -14,12 +14,12 @@
     "soul_sha256_enforced": "ad866445f67a56c9f8d8f14e43d8098fd5a83dc10d680bbb671a0f4d57bae08c",
     "daily_requests_used": 9,
     "daily_request_hard_cap": 5000,
-    "indexed_threat_docs": 236,
+    "indexed_threat_docs": 239,
     "submitted_tools_count": 2,
     "submitted_reports_count": 0,
     "recorded_sessions_count": 0,
-    "threatmap_unique_profiles_count": 227,
-    "threatmap_deduplicated_repeats": 1920,
+    "threatmap_unique_profiles_count": 230,
+    "threatmap_deduplicated_repeats": 1926,
     "mcp_tools_available": [
       "query_blackhat_intel",
       "get_countermeasure_playbook",
@@ -63,8 +63,8 @@
         "name": "CISA Known Exploited Vulnerabilities Catalog",
         "category": "Public US Gov / CVE Advisories",
         "license_tier": "Public Domain (CC0 / US Gov)",
-        "vectors_contributed": 707,
-        "last_polled_at": "2026-12-09T02:15:02Z"
+        "vectors_contributed": 712,
+        "last_polled_at": "2026-12-09T08:15:02Z"
       },
       {
         "feed_id": "GREYNOISE-COMMUNITY",
@@ -95,8 +95,8 @@
         "name": "SANS Internet Storm Center DShield Sensor Grid",
         "category": "Global Honeypot Port & Protocol Telemetry",
         "license_tier": "Open Community Telemetry",
-        "vectors_contributed": 509,
-        "last_polled_at": "2026-12-08T20:15:02Z"
+        "vectors_contributed": 514,
+        "last_polled_at": "2026-12-09T08:15:02Z"
       },
       {
         "feed_id": "SURICATA-ET-OPEN",
@@ -126,7 +126,7 @@
     }
   },
   "direct_enclave_intrusion_audit": {
-    "checked_at": "2026-12-09T02:15:03.860599+00:00",
+    "checked_at": "2026-12-09T08:15:03.586544+00:00",
     "direct_attacks_total": 0,
     "new_attacks_detected_this_run": 0,
     "enclave_status": "SECURE_ZERO_DIRECT_ATTACKS",
@@ -138,7 +138,7 @@
     "track_a_zero_day_enclave": {
       "category_name": "Track A: Pre-KEV Triage & Safe Harbor CVD Enclave",
       "status": "ACTIVE_SAFE_HARBOR_EMBARGO",
-      "total_zero_day_vectors_intercepted_today": 191,
+      "total_zero_day_vectors_intercepted_today": 194,
       "disclosure_policy": "STRICT NON-DISCLOSURE EMBARGO (RFC 9116 / DoD Directive 20-01) \u2014 Zero sensitive vulnerability disclosures, PoCs, or payloads publicly disclosed",
       "designated_intake": "Authorized Coordinated Vulnerability Disclosure (CVD) & Vendor Bug Bounty Portals",
       "mitigation_guard_status": "Auto-Synthesized Virtual Patch Deployed (eBPF / NetFilter Wire Filters)"
@@ -196,8 +196,8 @@
     }
   },
   "threatmap_observations": {
-    "unique_count": 227,
-    "deduplicated_repeat_count": 1920,
+    "unique_count": 230,
+    "deduplicated_repeat_count": 1926,
     "observations": [
       {
         "observation_id": "obs-59212b1009",
@@ -5666,59 +5666,6 @@
         "last_seen_at": "2026-12-08T08:15:02Z"
       },
       {
-        "observation_id": "obs-84a9c2ba75",
-        "signature_name": "AUTH-BYPASS: Alpine musl libc crypt() >256-Byte Asterisk Collision (*sshole / CWE-287)",
-        "attack_type": "exploit",
-        "signature_hash": "84a9c2ba7523663f6fc473040df82aab797e3bb28d693e237308c4635d52e4ac",
-        "source_country": "SECTOR-ENCLAVE",
-        "dest_country": "TENTACLE-VI",
-        "severity": "CRITICAL",
-        "domain": "Zero-Trust Enclave SSH & Shadow Authentication",
-        "mitre_ttps": [
-          "T1078 - Valid Accounts",
-          "T1110 - Brute Force"
-        ],
-        "corroborated_feeds": [
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN",
-          "CISA-KEV",
-          "ALIENVAULT-OTX"
-        ],
-        "corroboration_count": 5,
-        "synthesized_tool_id": "sentinel-auto-alpine-musl-crypt-sshhole-guard-a23e70",
-        "synthesized_tool_sha256": "84a9c2ba7523663f6fc473040df82aab797e3bb28d693e237308c4635d52e4ac",
-        "rag_profile_id": "praetorian-rag-84a9c2ba75",
-        "repeat_hits": 15,
-        "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-08T20:15:02Z"
-      },
-      {
-        "observation_id": "obs-5dfdefa8d0",
-        "signature_name": "BOTNET-PROPAGATION: Automated Telnet/IoT Credential Stuffing Sweep (T1110.001)",
-        "attack_type": "botnet",
-        "signature_hash": "5dfdefa8d0047faf433b5cecd5ed87ace6a7eddb4ebde3a919b7bab0bafd178e",
-        "source_country": "SECTOR-C2/BOTNET",
-        "dest_country": "TENTACLE-III",
-        "severity": "CRITICAL",
-        "domain": "Edge IoT & Embedded Perimeter Isolation",
-        "mitre_ttps": [
-          "T1110.001 - Password Guessing"
-        ],
-        "corroborated_feeds": [
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 3,
-        "synthesized_tool_id": "sentinel-auto-mirai-iot-botnet-telnet-credential-brute-f-b92866",
-        "synthesized_tool_sha256": "5dfdefa8d0047faf433b5cecd5ed87ace6a7eddb4ebde3a919b7bab0bafd178e",
-        "rag_profile_id": "praetorian-rag-5dfdefa8d0",
-        "repeat_hits": 15,
-        "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-08T20:15:02Z"
-      },
-      {
         "observation_id": "obs-b0022e1ef2",
         "signature_name": "INGRESS-RCE: JNDI Lookup Deserialization Injection (CVE-2021-44228)",
         "attack_type": "exploit",
@@ -5821,6 +5768,59 @@
         "last_seen_at": "2026-12-09T01:00:43Z"
       },
       {
+        "observation_id": "obs-84a9c2ba75",
+        "signature_name": "AUTH-BYPASS: Alpine musl libc crypt() >256-Byte Asterisk Collision (*sshole / CWE-287)",
+        "attack_type": "exploit",
+        "signature_hash": "84a9c2ba7523663f6fc473040df82aab797e3bb28d693e237308c4635d52e4ac",
+        "source_country": "SECTOR-ENCLAVE",
+        "dest_country": "TENTACLE-VI",
+        "severity": "CRITICAL",
+        "domain": "Zero-Trust Enclave SSH & Shadow Authentication",
+        "mitre_ttps": [
+          "T1078 - Valid Accounts",
+          "T1110 - Brute Force"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN",
+          "CISA-KEV",
+          "ALIENVAULT-OTX"
+        ],
+        "corroboration_count": 5,
+        "synthesized_tool_id": "sentinel-auto-alpine-musl-crypt-sshhole-guard-a23e70",
+        "synthesized_tool_sha256": "84a9c2ba7523663f6fc473040df82aab797e3bb28d693e237308c4635d52e4ac",
+        "rag_profile_id": "praetorian-rag-84a9c2ba75",
+        "repeat_hits": 15,
+        "first_seen_at": "2026-11-08T04:05:23Z",
+        "last_seen_at": "2026-12-09T08:15:02Z"
+      },
+      {
+        "observation_id": "obs-5dfdefa8d0",
+        "signature_name": "BOTNET-PROPAGATION: Automated Telnet/IoT Credential Stuffing Sweep (T1110.001)",
+        "attack_type": "botnet",
+        "signature_hash": "5dfdefa8d0047faf433b5cecd5ed87ace6a7eddb4ebde3a919b7bab0bafd178e",
+        "source_country": "SECTOR-C2/BOTNET",
+        "dest_country": "TENTACLE-III",
+        "severity": "CRITICAL",
+        "domain": "Edge IoT & Embedded Perimeter Isolation",
+        "mitre_ttps": [
+          "T1110.001 - Password Guessing"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "sentinel-auto-mirai-iot-botnet-telnet-credential-brute-f-b92866",
+        "synthesized_tool_sha256": "5dfdefa8d0047faf433b5cecd5ed87ace6a7eddb4ebde3a919b7bab0bafd178e",
+        "rag_profile_id": "praetorian-rag-5dfdefa8d0",
+        "repeat_hits": 15,
+        "first_seen_at": "2026-11-08T04:05:23Z",
+        "last_seen_at": "2026-12-09T08:15:02Z"
+      },
+      {
         "observation_id": "obs-d1e09b4797",
         "signature_name": "KEV-ACTIVE: Acronis Acronis Backup \u2014 Acronis Acronis Backup Incorrect Authorization Vulnerability (CVE-2026-87887)",
         "attack_type": "exploit",
@@ -5844,7 +5844,7 @@
         "rag_profile_id": "praetorian-rag-d1e09b4797",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-03T20:15:02Z",
-        "last_seen_at": "2026-12-09T02:15:02Z"
+        "last_seen_at": "2026-12-09T08:15:02Z"
       },
       {
         "observation_id": "obs-9cda80c5a7",
@@ -5870,7 +5870,7 @@
         "rag_profile_id": "praetorian-rag-9cda80c5a7",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-04T20:15:02Z",
-        "last_seen_at": "2026-12-09T02:15:02Z"
+        "last_seen_at": "2026-12-09T08:15:02Z"
       },
       {
         "observation_id": "obs-0ea9c7bd99",
@@ -5896,7 +5896,7 @@
         "rag_profile_id": "praetorian-rag-0ea9c7bd99",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-04T20:15:02Z",
-        "last_seen_at": "2026-12-09T02:15:02Z"
+        "last_seen_at": "2026-12-09T08:15:02Z"
       },
       {
         "observation_id": "obs-0e6ae850a3",
@@ -5922,7 +5922,7 @@
         "rag_profile_id": "praetorian-rag-0e6ae850a3",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-04T20:15:02Z",
-        "last_seen_at": "2026-12-09T02:15:02Z"
+        "last_seen_at": "2026-12-09T08:15:02Z"
       },
       {
         "observation_id": "obs-daac82dea7",
@@ -5948,12 +5948,87 @@
         "rag_profile_id": "praetorian-rag-daac82dea7",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-07T20:15:02Z",
-        "last_seen_at": "2026-12-09T02:15:02Z"
+        "last_seen_at": "2026-12-09T08:15:02Z"
+      },
+      {
+        "observation_id": "obs-63b9481eba",
+        "signature_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 2222/TCP-UDP (4021 hits / 419 sources)",
+        "attack_type": "exploit",
+        "signature_hash": "63b9481ebafa71f52896abc578447cc31c56b23c522a4007ae65561379d9f3ad",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Zero-Trust Port 2222 Perimeter Filter",
+        "mitre_ttps": [
+          "T1046 - Network Service Discovery"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "sentinel-auto-dshield-port-2222-guard",
+        "synthesized_tool_sha256": "63b9481ebafa71f52896abc578447cc31c56b23c522a4007ae65561379d9f3ad",
+        "rag_profile_id": "praetorian-rag-63b9481eba",
+        "repeat_hits": 3,
+        "first_seen_at": "2026-12-09T08:15:02Z",
+        "last_seen_at": "2026-12-09T08:15:02Z"
+      },
+      {
+        "observation_id": "obs-807addfc84",
+        "signature_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 8080/TCP-UDP (3794 hits / 275 sources)",
+        "attack_type": "exploit",
+        "signature_hash": "807addfc840219d904a25de89b0d49c9f1e9a82a6b94c52320b25d32fcd0c209",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Zero-Trust Port 8080 Perimeter Filter",
+        "mitre_ttps": [
+          "T1046 - Network Service Discovery"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "sentinel-auto-dshield-port-8080-guard",
+        "synthesized_tool_sha256": "807addfc840219d904a25de89b0d49c9f1e9a82a6b94c52320b25d32fcd0c209",
+        "rag_profile_id": "praetorian-rag-807addfc84",
+        "repeat_hits": 3,
+        "first_seen_at": "2026-12-09T08:15:02Z",
+        "last_seen_at": "2026-12-09T08:15:02Z"
+      },
+      {
+        "observation_id": "obs-c9f497a7df",
+        "signature_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 9000/TCP-UDP (3312 hits / 266 sources)",
+        "attack_type": "exploit",
+        "signature_hash": "c9f497a7dfe0eeea7ded687d7c892ec42ad90b1075670be7922473d9f0c9e28a",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Zero-Trust Port 9000 Perimeter Filter",
+        "mitre_ttps": [
+          "T1046 - Network Service Discovery"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "sentinel-auto-dshield-port-9000-guard",
+        "synthesized_tool_sha256": "c9f497a7dfe0eeea7ded687d7c892ec42ad90b1075670be7922473d9f0c9e28a",
+        "rag_profile_id": "praetorian-rag-c9f497a7df",
+        "repeat_hits": 3,
+        "first_seen_at": "2026-12-09T08:15:02Z",
+        "last_seen_at": "2026-12-09T08:15:02Z"
       }
     ]
   },
   "synthesized_tools": {
-    "count": 82,
+    "count": 83,
     "tools": [
       {
         "tool_id": "sentinel-auto-http-directory-traversal-etc-shadow-probe-ab190a",
@@ -7382,22 +7457,39 @@
         "synthesized_at": "2026-12-08T08:15:02Z",
         "description": "Autonomously synthesized by Praetorian Swarm across multi-source feeds to neutralize: DSHIELD-SENSOR: Global Volumetric Probe on Port 53/TCP-UDP (3432 hits / 300 sources)",
         "script_preview": "#!/bin/sh\n# Praetorian Autonomous MCP Guard: sentinel-auto-dshield-port-53-guard\n# Target Vector: DSHIELD-SENSOR: Global Volumetric Probe on Port 53/TCP-UDP (3432 hits / 300 sources)\n# Attestation SHA-256: 25850c8feb0454a8b4f4a6ecec90cb38\nlogger -t praetorian-mcp 'Enforcing deterministic guard sentinel-auto-dshield-port-53-guard'\n"
+      },
+      {
+        "tool_id": "sentinel-auto-dshield-port-9000-guard",
+        "target_attack": "DSHIELD-SENSOR: Global Volumetric Probe on Port 9000/TCP-UDP (3312 hits / 266 sources)",
+        "attack_type": "exploit",
+        "severity": "HIGH",
+        "domain": "Zero-Trust Port 9000 Perimeter Filter",
+        "sha256_receipt": "c9f497a7dfe0eeea7ded687d7c892ec42ad90b1075670be7922473d9f0c9e28a",
+        "rag_profile_id": "praetorian-rag-c9f497a7df",
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "synthesized_at": "2026-12-09T08:15:02Z",
+        "description": "Autonomously synthesized by Praetorian Swarm across multi-source feeds to neutralize: DSHIELD-SENSOR: Global Volumetric Probe on Port 9000/TCP-UDP (3312 hits / 266 sources)",
+        "script_preview": "#!/bin/sh\n# Praetorian Autonomous MCP Guard: sentinel-auto-dshield-port-9000-guard\n# Target Vector: DSHIELD-SENSOR: Global Volumetric Probe on Port 9000/TCP-UDP (3312 hits / 266 sources)\n# Attestation SHA-256: c9f497a7dfe0eeea7ded687d7c892ec4\nlogger -t praetorian-mcp 'Enforcing deterministic guard sentinel-auto-dshield-port-9000-guard'\n"
       }
     ]
   },
   "artex_attribution_analytics": {
     "fbi_flash_bulletin": "FLASH-20261113-001 (Threat Overview of ARTEX Autonomous Penetration Testing Framework)",
-    "evaluated_threat_vectors_count": 227,
+    "evaluated_threat_vectors_count": 230,
     "breakdown": {
-      "AUTONOMOUS_SWARM_ARTEX": 214,
+      "AUTONOMOUS_SWARM_ARTEX": 217,
       "HUMAN_NATION_STATE_APT": 1,
       "COMMODITY_BOTNET_AUTOMATION": 9,
       "HYBRID_AGENTIC_PIPELINE": 0,
       "UNCLASSIFIED_HEURISTIC": 3
     },
     "autonomous_swarm_prevalence_pct": 94.3,
-    "machine_vs_human_ratio": "214:1",
-    "last_classified_at": "2026-12-09T02:15:03.919699+00:00",
+    "machine_vs_human_ratio": "217:1",
+    "last_classified_at": "2026-12-09T08:15:03.686601+00:00",
     "top_artex_fingerprints": [
       {
         "signature_hash": "ab190a5f1d8e2762dd50014df880ecd8077f9cb7527ff353a8837626ba04983b",
@@ -10986,6 +11078,51 @@
         "swarm_collision_metric": 0.0,
         "key_indicators": [
           "Low-cadence cognitive pacing"
+        ]
+      },
+      {
+        "signature_hash": "63b9481ebafa71f52896abc578447cc31c56b23c522a4007ae65561379d9f3ad",
+        "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 2222/TCP-UDP (4021 hits / 419 sources)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 93.3,
+        "artex_swarm_prob": 0.9333,
+        "human_apt_prob": 0.0333,
+        "commodity_botnet_prob": 0.0333,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "High-frequency execution burst (10800.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "807addfc840219d904a25de89b0d49c9f1e9a82a6b94c52320b25d32fcd0c209",
+        "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 8080/TCP-UDP (3794 hits / 275 sources)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 93.3,
+        "artex_swarm_prob": 0.9333,
+        "human_apt_prob": 0.0333,
+        "commodity_botnet_prob": 0.0333,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "High-frequency execution burst (10800.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "c9f497a7dfe0eeea7ded687d7c892ec42ad90b1075670be7922473d9f0c9e28a",
+        "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 9000/TCP-UDP (3312 hits / 266 sources)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 93.3,
+        "artex_swarm_prob": 0.9333,
+        "human_apt_prob": 0.0333,
+        "commodity_botnet_prob": 0.0333,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "High-frequency execution burst (10800.0 hits/hr)"
         ]
       }
     ]
