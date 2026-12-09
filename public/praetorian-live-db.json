@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-09T13:00:49.448481+00:00",
+  "synced_at": "2026-12-09T14:15:03.621255+00:00",
   "source_database": "praetorian_multi_source_intel.db (SQLite3 STIX/MITRE Normalizer)",
   "cost_posture": "$0.00 (Same-Origin Static Snapshot + Local SQLite Aggregator)",
   "cloud_health": {
@@ -63,8 +63,8 @@
         "name": "CISA Known Exploited Vulnerabilities Catalog",
         "category": "Public US Gov / CVE Advisories",
         "license_tier": "Public Domain (CC0 / US Gov)",
-        "vectors_contributed": 715,
-        "last_polled_at": "2026-12-09T13:00:02Z"
+        "vectors_contributed": 720,
+        "last_polled_at": "2026-12-09T14:15:01Z"
       },
       {
         "feed_id": "GREYNOISE-COMMUNITY",
@@ -95,8 +95,8 @@
         "name": "SANS Internet Storm Center DShield Sensor Grid",
         "category": "Global Honeypot Port & Protocol Telemetry",
         "license_tier": "Open Community Telemetry",
-        "vectors_contributed": 519,
-        "last_polled_at": "2026-12-09T13:00:03Z"
+        "vectors_contributed": 524,
+        "last_polled_at": "2026-12-09T14:15:02Z"
       },
       {
         "feed_id": "SURICATA-ET-OPEN",
@@ -126,7 +126,7 @@
     }
   },
   "direct_enclave_intrusion_audit": {
-    "checked_at": "2026-12-09T13:00:49.314330+00:00",
+    "checked_at": "2026-12-09T14:15:03.496248+00:00",
     "direct_attacks_total": 0,
     "new_attacks_detected_this_run": 0,
     "enclave_status": "SECURE_ZERO_DIRECT_ATTACKS",
@@ -5741,58 +5741,6 @@
         "last_seen_at": "2026-12-09T01:00:43Z"
       },
       {
-        "observation_id": "obs-d1e09b4797",
-        "signature_name": "KEV-ACTIVE: Acronis Acronis Backup \u2014 Acronis Acronis Backup Incorrect Authorization Vulnerability (CVE-2026-87887)",
-        "attack_type": "exploit",
-        "signature_hash": "d1e09b4797d10f13fc4e2aac7bcd76ab835bbbe02e1372dc9d0e7c0ec8384c64",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Acronis Acronis Backup)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-acronis-acronis-backup-cve-2026-87887-d1e09b",
-        "synthesized_tool_sha256": "d1e09b4797d10f13fc4e2aac7bcd76ab835bbbe02e1372dc9d0e7c0ec8384c64",
-        "rag_profile_id": "praetorian-rag-d1e09b4797",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-03T20:15:02Z",
-        "last_seen_at": "2026-12-09T08:15:02Z"
-      },
-      {
-        "observation_id": "obs-0e6ae850a3",
-        "signature_name": "KEV-ACTIVE: Ping Identity PingIDM \u2014 Ping Identity PingIDM Improper Preservation of Permissions Vulnerability (CVE-2026-80326)",
-        "attack_type": "exploit",
-        "signature_hash": "0e6ae850a3aa3df091e70bdb9e1835bb5d12ef4f8aad447639c11595c165bf10",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Ping Identity PingIDM)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-ping-identity-pingidm-cve-2026-80326-0e6ae8",
-        "synthesized_tool_sha256": "0e6ae850a3aa3df091e70bdb9e1835bb5d12ef4f8aad447639c11595c165bf10",
-        "rag_profile_id": "praetorian-rag-0e6ae850a3",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-04T20:15:02Z",
-        "last_seen_at": "2026-12-09T08:15:02Z"
-      },
-      {
         "observation_id": "obs-63b9481eba",
         "signature_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 2222/TCP-UDP (4021 hits / 419 sources)",
         "attack_type": "exploit",
@@ -5868,6 +5816,32 @@
         "last_seen_at": "2026-12-09T08:15:02Z"
       },
       {
+        "observation_id": "obs-d1e09b4797",
+        "signature_name": "KEV-ACTIVE: Acronis Acronis Backup \u2014 Acronis Acronis Backup Incorrect Authorization Vulnerability (CVE-2026-87887)",
+        "attack_type": "exploit",
+        "signature_hash": "d1e09b4797d10f13fc4e2aac7bcd76ab835bbbe02e1372dc9d0e7c0ec8384c64",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Acronis Acronis Backup)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-acronis-acronis-backup-cve-2026-87887-d1e09b",
+        "synthesized_tool_sha256": "d1e09b4797d10f13fc4e2aac7bcd76ab835bbbe02e1372dc9d0e7c0ec8384c64",
+        "rag_profile_id": "praetorian-rag-d1e09b4797",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-03T20:15:02Z",
+        "last_seen_at": "2026-12-09T14:15:01Z"
+      },
+      {
         "observation_id": "obs-9cda80c5a7",
         "signature_name": "KEV-ACTIVE: Microsoft Azure API Management (APIM) \u2014 Microsoft Azure API Management Incorrect Authorization Vulnerability (CVE-2026-139934)",
         "attack_type": "exploit",
@@ -5891,7 +5865,7 @@
         "rag_profile_id": "praetorian-rag-9cda80c5a7",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-04T20:15:02Z",
-        "last_seen_at": "2026-12-09T13:00:02Z"
+        "last_seen_at": "2026-12-09T14:15:01Z"
       },
       {
         "observation_id": "obs-0ea9c7bd99",
@@ -5917,7 +5891,33 @@
         "rag_profile_id": "praetorian-rag-0ea9c7bd99",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-04T20:15:02Z",
-        "last_seen_at": "2026-12-09T13:00:02Z"
+        "last_seen_at": "2026-12-09T14:15:01Z"
+      },
+      {
+        "observation_id": "obs-0e6ae850a3",
+        "signature_name": "KEV-ACTIVE: Ping Identity PingIDM \u2014 Ping Identity PingIDM Improper Preservation of Permissions Vulnerability (CVE-2026-80326)",
+        "attack_type": "exploit",
+        "signature_hash": "0e6ae850a3aa3df091e70bdb9e1835bb5d12ef4f8aad447639c11595c165bf10",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Ping Identity PingIDM)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-ping-identity-pingidm-cve-2026-80326-0e6ae8",
+        "synthesized_tool_sha256": "0e6ae850a3aa3df091e70bdb9e1835bb5d12ef4f8aad447639c11595c165bf10",
+        "rag_profile_id": "praetorian-rag-0e6ae850a3",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-04T20:15:02Z",
+        "last_seen_at": "2026-12-09T14:15:01Z"
       },
       {
         "observation_id": "obs-daac82dea7",
@@ -5943,7 +5943,7 @@
         "rag_profile_id": "praetorian-rag-daac82dea7",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-07T20:15:02Z",
-        "last_seen_at": "2026-12-09T13:00:02Z"
+        "last_seen_at": "2026-12-09T14:15:01Z"
       },
       {
         "observation_id": "obs-84a9c2ba75",
@@ -5971,7 +5971,7 @@
         "rag_profile_id": "praetorian-rag-84a9c2ba75",
         "repeat_hits": 15,
         "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-09T13:00:03Z"
+        "last_seen_at": "2026-12-09T14:15:02Z"
       },
       {
         "observation_id": "obs-5dfdefa8d0",
@@ -5996,7 +5996,7 @@
         "rag_profile_id": "praetorian-rag-5dfdefa8d0",
         "repeat_hits": 15,
         "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-09T13:00:03Z"
+        "last_seen_at": "2026-12-09T14:15:02Z"
       },
       {
         "observation_id": "obs-b0022e1ef2",
@@ -6023,7 +6023,7 @@
         "rag_profile_id": "praetorian-rag-b0022e1ef2",
         "repeat_hits": 15,
         "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-09T13:00:03Z"
+        "last_seen_at": "2026-12-09T14:15:02Z"
       },
       {
         "observation_id": "obs-2a1a09e370",
@@ -6048,7 +6048,7 @@
         "rag_profile_id": "praetorian-rag-2a1a09e370",
         "repeat_hits": 15,
         "first_seen_at": "2026-12-09T13:00:03Z",
-        "last_seen_at": "2026-12-09T13:00:03Z"
+        "last_seen_at": "2026-12-09T14:15:02Z"
       },
       {
         "observation_id": "obs-a4000900b0",
@@ -6073,7 +6073,7 @@
         "rag_profile_id": "praetorian-rag-a4000900b0",
         "repeat_hits": 11,
         "first_seen_at": "2026-12-09T13:00:03Z",
-        "last_seen_at": "2026-12-09T13:00:03Z"
+        "last_seen_at": "2026-12-09T14:15:02Z"
       }
     ]
   },
@@ -7539,7 +7539,7 @@
     },
     "autonomous_swarm_prevalence_pct": 94.4,
     "machine_vs_human_ratio": "219:1",
-    "last_classified_at": "2026-12-09T13:00:49.397806+00:00",
+    "last_classified_at": "2026-12-09T14:15:03.590291+00:00",
     "top_artex_fingerprints": [
       {
         "signature_hash": "ab190a5f1d8e2762dd50014df880ecd8077f9cb7527ff353a8837626ba04983b",
@@ -11180,14 +11180,14 @@
         "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 2222/TCP-UDP (75622 hits / 3647 sources)",
         "attack_type": "exploit",
         "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
-        "confidence_score": 93.3,
-        "artex_swarm_prob": 0.9333,
-        "human_apt_prob": 0.0333,
-        "commodity_botnet_prob": 0.0333,
-        "machine_velocity_index": 1.0,
+        "confidence_score": 91.5,
+        "artex_swarm_prob": 0.915,
+        "human_apt_prob": 0.0425,
+        "commodity_botnet_prob": 0.0425,
+        "machine_velocity_index": 0.64,
         "swarm_collision_metric": 0.0,
         "key_indicators": [
-          "High-frequency execution burst (54000.0 hits/hr)"
+          "High-frequency execution burst (12.0 hits/hr)"
         ]
       },
       {
@@ -11195,14 +11195,14 @@
         "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 8080/TCP-UDP (58920 hits / 2442 sources)",
         "attack_type": "exploit",
         "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
-        "confidence_score": 93.3,
-        "artex_swarm_prob": 0.9333,
-        "human_apt_prob": 0.0333,
-        "commodity_botnet_prob": 0.0333,
-        "machine_velocity_index": 1.0,
+        "confidence_score": 52.6,
+        "artex_swarm_prob": 0.5263,
+        "human_apt_prob": 0.4211,
+        "commodity_botnet_prob": 0.0526,
+        "machine_velocity_index": 0.0,
         "swarm_collision_metric": 0.0,
         "key_indicators": [
-          "High-frequency execution burst (39600.0 hits/hr)"
+          "Low-cadence cognitive pacing"
         ]
       }
     ]
