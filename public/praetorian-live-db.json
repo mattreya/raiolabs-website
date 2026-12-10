@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-10T14:15:04.720783+00:00",
+  "synced_at": "2026-12-10T20:15:04.121119+00:00",
   "source_database": "praetorian_multi_source_intel.db (SQLite3 STIX/MITRE Normalizer)",
   "cost_posture": "$0.00 (Same-Origin Static Snapshot + Local SQLite Aggregator)",
   "cloud_health": {
@@ -14,12 +14,12 @@
     "soul_sha256_enforced": "ad866445f67a56c9f8d8f14e43d8098fd5a83dc10d680bbb671a0f4d57bae08c",
     "daily_requests_used": 9,
     "daily_request_hard_cap": 5000,
-    "indexed_threat_docs": 254,
+    "indexed_threat_docs": 259,
     "submitted_tools_count": 2,
     "submitted_reports_count": 0,
     "recorded_sessions_count": 0,
-    "threatmap_unique_profiles_count": 245,
-    "threatmap_deduplicated_repeats": 2024,
+    "threatmap_unique_profiles_count": 250,
+    "threatmap_deduplicated_repeats": 2061,
     "mcp_tools_available": [
       "query_blackhat_intel",
       "get_countermeasure_playbook",
@@ -63,8 +63,8 @@
         "name": "CISA Known Exploited Vulnerabilities Catalog",
         "category": "Public US Gov / CVE Advisories",
         "license_tier": "Public Domain (CC0 / US Gov)",
-        "vectors_contributed": 746,
-        "last_polled_at": "2026-12-10T14:15:02Z"
+        "vectors_contributed": 751,
+        "last_polled_at": "2026-12-10T20:15:01Z"
       },
       {
         "feed_id": "GREYNOISE-COMMUNITY",
@@ -95,8 +95,8 @@
         "name": "SANS Internet Storm Center DShield Sensor Grid",
         "category": "Global Honeypot Port & Protocol Telemetry",
         "license_tier": "Open Community Telemetry",
-        "vectors_contributed": 540,
-        "last_polled_at": "2026-12-10T14:15:02Z"
+        "vectors_contributed": 545,
+        "last_polled_at": "2026-12-10T20:15:02Z"
       },
       {
         "feed_id": "SURICATA-ET-OPEN",
@@ -126,7 +126,7 @@
     }
   },
   "direct_enclave_intrusion_audit": {
-    "checked_at": "2026-12-10T14:15:04.472742+00:00",
+    "checked_at": "2026-12-10T20:15:03.924308+00:00",
     "direct_attacks_total": 0,
     "new_attacks_detected_this_run": 0,
     "enclave_status": "SECURE_ZERO_DIRECT_ATTACKS",
@@ -138,7 +138,7 @@
     "track_a_zero_day_enclave": {
       "category_name": "Track A: Pre-KEV Triage & Safe Harbor CVD Enclave",
       "status": "ACTIVE_SAFE_HARBOR_EMBARGO",
-      "total_zero_day_vectors_intercepted_today": 207,
+      "total_zero_day_vectors_intercepted_today": 212,
       "disclosure_policy": "STRICT NON-DISCLOSURE EMBARGO (RFC 9116 / DoD Directive 20-01) \u2014 Zero sensitive vulnerability disclosures, PoCs, or payloads publicly disclosed",
       "designated_intake": "Authorized Coordinated Vulnerability Disclosure (CVD) & Vendor Bug Bounty Portals",
       "mitigation_guard_status": "Auto-Synthesized Virtual Patch Deployed (eBPF / NetFilter Wire Filters)"
@@ -200,8 +200,8 @@
     }
   },
   "threatmap_observations": {
-    "unique_count": 245,
-    "deduplicated_repeat_count": 2024,
+    "unique_count": 250,
+    "deduplicated_repeat_count": 2061,
     "observations": [
       {
         "observation_id": "obs-59212b1009",
@@ -6151,86 +6151,6 @@
         "last_seen_at": "2026-12-10T13:00:52Z"
       },
       {
-        "observation_id": "obs-84a9c2ba75",
-        "signature_name": "AUTH-BYPASS: Alpine musl libc crypt() >256-Byte Asterisk Collision (*sshole / CWE-287)",
-        "attack_type": "exploit",
-        "signature_hash": "84a9c2ba7523663f6fc473040df82aab797e3bb28d693e237308c4635d52e4ac",
-        "source_country": "SECTOR-ENCLAVE",
-        "dest_country": "TENTACLE-VI",
-        "severity": "CRITICAL",
-        "domain": "Zero-Trust Enclave SSH & Shadow Authentication",
-        "mitre_ttps": [
-          "T1078 - Valid Accounts",
-          "T1110 - Brute Force"
-        ],
-        "corroborated_feeds": [
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN",
-          "CISA-KEV",
-          "ALIENVAULT-OTX"
-        ],
-        "corroboration_count": 5,
-        "synthesized_tool_id": "sentinel-auto-alpine-musl-crypt-sshhole-guard-a23e70",
-        "synthesized_tool_sha256": "84a9c2ba7523663f6fc473040df82aab797e3bb28d693e237308c4635d52e4ac",
-        "rag_profile_id": "praetorian-rag-84a9c2ba75",
-        "repeat_hits": 15,
-        "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-10T14:15:02Z"
-      },
-      {
-        "observation_id": "obs-5dfdefa8d0",
-        "signature_name": "BOTNET-PROPAGATION: Automated Telnet/IoT Credential Stuffing Sweep (T1110.001)",
-        "attack_type": "botnet",
-        "signature_hash": "5dfdefa8d0047faf433b5cecd5ed87ace6a7eddb4ebde3a919b7bab0bafd178e",
-        "source_country": "SECTOR-C2/BOTNET",
-        "dest_country": "TENTACLE-III",
-        "severity": "CRITICAL",
-        "domain": "Edge IoT & Embedded Perimeter Isolation",
-        "mitre_ttps": [
-          "T1110.001 - Password Guessing"
-        ],
-        "corroborated_feeds": [
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 3,
-        "synthesized_tool_id": "sentinel-auto-mirai-iot-botnet-telnet-credential-brute-f-b92866",
-        "synthesized_tool_sha256": "5dfdefa8d0047faf433b5cecd5ed87ace6a7eddb4ebde3a919b7bab0bafd178e",
-        "rag_profile_id": "praetorian-rag-5dfdefa8d0",
-        "repeat_hits": 15,
-        "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-10T14:15:02Z"
-      },
-      {
-        "observation_id": "obs-b0022e1ef2",
-        "signature_name": "INGRESS-RCE: JNDI Lookup Deserialization Injection (CVE-2021-44228)",
-        "attack_type": "exploit",
-        "signature_hash": "b0022e1ef20f2cfbb0bd1d256dd1db66c5703ce7f7fa04e9eebd48cc24710d34",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "Zero-Trust TLS Application Ingress",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN",
-          "CISA-KEV",
-          "ALIENVAULT-OTX"
-        ],
-        "corroboration_count": 5,
-        "synthesized_tool_id": "sentinel-auto-apache-log4j-jndi-remote-code-execution-cv-fc549e",
-        "synthesized_tool_sha256": "b0022e1ef20f2cfbb0bd1d256dd1db66c5703ce7f7fa04e9eebd48cc24710d34",
-        "rag_profile_id": "praetorian-rag-b0022e1ef2",
-        "repeat_hits": 15,
-        "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-10T14:15:02Z"
-      },
-      {
         "observation_id": "obs-ee89498eec",
         "signature_name": "KEV-ACTIVE: Microsoft .NET Framework \u2014 Microsoft .NET Framework Code Injection Vulnerability (CVE-2026-142748)",
         "attack_type": "exploit",
@@ -6309,58 +6229,6 @@
         "last_seen_at": "2026-12-10T14:15:02Z"
       },
       {
-        "observation_id": "obs-5d1a7ec48f",
-        "signature_name": "KEV-ACTIVE: Meta Platforms WhatsApp \u2014 Meta Platforms WhatsApp Improper Input Validation Vulnerability (CVE-2026-23871)",
-        "attack_type": "exploit",
-        "signature_hash": "5d1a7ec48f7952573bfda4d6c0d577c03200b201c75e2ed2e047645c415fc48b",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Meta Platforms WhatsApp)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-meta-platforms-whatsapp-cve-2026-23871-5d1a7e",
-        "synthesized_tool_sha256": "5d1a7ec48f7952573bfda4d6c0d577c03200b201c75e2ed2e047645c415fc48b",
-        "rag_profile_id": "praetorian-rag-5d1a7ec48f",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-10T01:00:43Z",
-        "last_seen_at": "2026-12-10T14:15:02Z"
-      },
-      {
-        "observation_id": "obs-902f4a6351",
-        "signature_name": "KEV-ACTIVE: Linux Kernel \u2014 Linux Kernel BPF Reuseport Race Condition Vulnerability (CVE-2026-52910)",
-        "attack_type": "exploit",
-        "signature_hash": "902f4a6351288cbf67c4fb79dec4a1e7e9b36e5305548efb5cf3d8a02d551f31",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Linux Kernel)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-linux-kernel-cve-2026-52910-902f4a",
-        "synthesized_tool_sha256": "902f4a6351288cbf67c4fb79dec4a1e7e9b36e5305548efb5cf3d8a02d551f31",
-        "rag_profile_id": "praetorian-rag-902f4a6351",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-10T01:00:43Z",
-        "last_seen_at": "2026-12-10T14:15:02Z"
-      },
-      {
         "observation_id": "obs-aa8c1eba2f",
         "signature_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 80/TCP-UDP (94284 hits / 5384 sources)",
         "attack_type": "exploit",
@@ -6409,11 +6277,271 @@
         "repeat_hits": 13,
         "first_seen_at": "2026-12-10T13:00:02Z",
         "last_seen_at": "2026-12-10T14:15:02Z"
+      },
+      {
+        "observation_id": "obs-5d1a7ec48f",
+        "signature_name": "KEV-ACTIVE: Meta Platforms WhatsApp \u2014 Meta Platforms WhatsApp Improper Input Validation Vulnerability (CVE-2026-23871)",
+        "attack_type": "exploit",
+        "signature_hash": "5d1a7ec48f7952573bfda4d6c0d577c03200b201c75e2ed2e047645c415fc48b",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Meta Platforms WhatsApp)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-meta-platforms-whatsapp-cve-2026-23871-5d1a7e",
+        "synthesized_tool_sha256": "5d1a7ec48f7952573bfda4d6c0d577c03200b201c75e2ed2e047645c415fc48b",
+        "rag_profile_id": "praetorian-rag-5d1a7ec48f",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-10T01:00:43Z",
+        "last_seen_at": "2026-12-10T20:15:01Z"
+      },
+      {
+        "observation_id": "obs-902f4a6351",
+        "signature_name": "KEV-ACTIVE: Linux Kernel \u2014 Linux Kernel BPF Reuseport Race Condition Vulnerability (CVE-2026-52910)",
+        "attack_type": "exploit",
+        "signature_hash": "902f4a6351288cbf67c4fb79dec4a1e7e9b36e5305548efb5cf3d8a02d551f31",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Linux Kernel)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-linux-kernel-cve-2026-52910-902f4a",
+        "synthesized_tool_sha256": "902f4a6351288cbf67c4fb79dec4a1e7e9b36e5305548efb5cf3d8a02d551f31",
+        "rag_profile_id": "praetorian-rag-902f4a6351",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-10T01:00:43Z",
+        "last_seen_at": "2026-12-10T20:15:01Z"
+      },
+      {
+        "observation_id": "obs-854c12d81f",
+        "signature_name": "KEV-ACTIVE: JetBrains TeamCity \u2014 JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability (CVE-2026-136858)",
+        "attack_type": "exploit",
+        "signature_hash": "854c12d81f6b2fe57523343290b5d5f47f0e821ccc981892d9dd00578646978a",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (JetBrains TeamCity)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-jetbrains-teamcity-cve-2026-136858-854c12",
+        "synthesized_tool_sha256": "854c12d81f6b2fe57523343290b5d5f47f0e821ccc981892d9dd00578646978a",
+        "rag_profile_id": "praetorian-rag-854c12d81f",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-10T20:15:01Z",
+        "last_seen_at": "2026-12-10T20:15:01Z"
+      },
+      {
+        "observation_id": "obs-4a39d4cd36",
+        "signature_name": "KEV-ACTIVE: Fortinet FortiAnalyzer and FortiManager \u2014 Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability (CVE-2026-147577)",
+        "attack_type": "exploit",
+        "signature_hash": "4a39d4cd369fb9ca2077a94305ba74750d3ec1a0d5075c84d57a4307148c92df",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Fortinet FortiAnalyzer and FortiManager)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-fortinet-fortianalyzer-and-fortimanage-4a39d4",
+        "synthesized_tool_sha256": "4a39d4cd369fb9ca2077a94305ba74750d3ec1a0d5075c84d57a4307148c92df",
+        "rag_profile_id": "praetorian-rag-4a39d4cd36",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-10T20:15:01Z",
+        "last_seen_at": "2026-12-10T20:15:01Z"
+      },
+      {
+        "observation_id": "obs-3cd3c88e97",
+        "signature_name": "KEV-ACTIVE: Palo Alto Networks PAN-OS \u2014 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability (CVE-2026-0342)",
+        "attack_type": "exploit",
+        "signature_hash": "3cd3c88e97d90ef664f26909a72c8d847bd17d00c0cb938a787e01c3e3cf0104",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Palo Alto Networks PAN-OS)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-palo-alto-networks-pan-os-cve-2026-034-3cd3c8",
+        "synthesized_tool_sha256": "3cd3c88e97d90ef664f26909a72c8d847bd17d00c0cb938a787e01c3e3cf0104",
+        "rag_profile_id": "praetorian-rag-3cd3c88e97",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-10T20:15:01Z",
+        "last_seen_at": "2026-12-10T20:15:01Z"
+      },
+      {
+        "observation_id": "obs-84a9c2ba75",
+        "signature_name": "AUTH-BYPASS: Alpine musl libc crypt() >256-Byte Asterisk Collision (*sshole / CWE-287)",
+        "attack_type": "exploit",
+        "signature_hash": "84a9c2ba7523663f6fc473040df82aab797e3bb28d693e237308c4635d52e4ac",
+        "source_country": "SECTOR-ENCLAVE",
+        "dest_country": "TENTACLE-VI",
+        "severity": "CRITICAL",
+        "domain": "Zero-Trust Enclave SSH & Shadow Authentication",
+        "mitre_ttps": [
+          "T1078 - Valid Accounts",
+          "T1110 - Brute Force"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN",
+          "CISA-KEV",
+          "ALIENVAULT-OTX"
+        ],
+        "corroboration_count": 5,
+        "synthesized_tool_id": "sentinel-auto-alpine-musl-crypt-sshhole-guard-a23e70",
+        "synthesized_tool_sha256": "84a9c2ba7523663f6fc473040df82aab797e3bb28d693e237308c4635d52e4ac",
+        "rag_profile_id": "praetorian-rag-84a9c2ba75",
+        "repeat_hits": 15,
+        "first_seen_at": "2026-11-08T04:05:23Z",
+        "last_seen_at": "2026-12-10T20:15:02Z"
+      },
+      {
+        "observation_id": "obs-5dfdefa8d0",
+        "signature_name": "BOTNET-PROPAGATION: Automated Telnet/IoT Credential Stuffing Sweep (T1110.001)",
+        "attack_type": "botnet",
+        "signature_hash": "5dfdefa8d0047faf433b5cecd5ed87ace6a7eddb4ebde3a919b7bab0bafd178e",
+        "source_country": "SECTOR-C2/BOTNET",
+        "dest_country": "TENTACLE-III",
+        "severity": "CRITICAL",
+        "domain": "Edge IoT & Embedded Perimeter Isolation",
+        "mitre_ttps": [
+          "T1110.001 - Password Guessing"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "sentinel-auto-mirai-iot-botnet-telnet-credential-brute-f-b92866",
+        "synthesized_tool_sha256": "5dfdefa8d0047faf433b5cecd5ed87ace6a7eddb4ebde3a919b7bab0bafd178e",
+        "rag_profile_id": "praetorian-rag-5dfdefa8d0",
+        "repeat_hits": 15,
+        "first_seen_at": "2026-11-08T04:05:23Z",
+        "last_seen_at": "2026-12-10T20:15:02Z"
+      },
+      {
+        "observation_id": "obs-b0022e1ef2",
+        "signature_name": "INGRESS-RCE: JNDI Lookup Deserialization Injection (CVE-2021-44228)",
+        "attack_type": "exploit",
+        "signature_hash": "b0022e1ef20f2cfbb0bd1d256dd1db66c5703ce7f7fa04e9eebd48cc24710d34",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "Zero-Trust TLS Application Ingress",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN",
+          "CISA-KEV",
+          "ALIENVAULT-OTX"
+        ],
+        "corroboration_count": 5,
+        "synthesized_tool_id": "sentinel-auto-apache-log4j-jndi-remote-code-execution-cv-fc549e",
+        "synthesized_tool_sha256": "b0022e1ef20f2cfbb0bd1d256dd1db66c5703ce7f7fa04e9eebd48cc24710d34",
+        "rag_profile_id": "praetorian-rag-b0022e1ef2",
+        "repeat_hits": 15,
+        "first_seen_at": "2026-11-08T04:05:23Z",
+        "last_seen_at": "2026-12-10T20:15:02Z"
+      },
+      {
+        "observation_id": "obs-2b9ad31ba0",
+        "signature_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 80/TCP-UDP (213259 hits / 8366 sources)",
+        "attack_type": "exploit",
+        "signature_hash": "2b9ad31ba0c9b40ac6883a01624a8cbc34d6a640264ffaccfe30d4963a09b0ca",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Zero-Trust Port 80 Perimeter Filter",
+        "mitre_ttps": [
+          "T1046 - Network Service Discovery"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "sentinel-auto-dshield-port-80-guard",
+        "synthesized_tool_sha256": "2b9ad31ba0c9b40ac6883a01624a8cbc34d6a640264ffaccfe30d4963a09b0ca",
+        "rag_profile_id": "praetorian-rag-2b9ad31ba0",
+        "repeat_hits": 15,
+        "first_seen_at": "2026-12-10T20:15:02Z",
+        "last_seen_at": "2026-12-10T20:15:02Z"
+      },
+      {
+        "observation_id": "obs-1a2fe5753d",
+        "signature_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 8000/TCP-UDP (171221 hits / 2759 sources)",
+        "attack_type": "exploit",
+        "signature_hash": "1a2fe5753da706de55b8b1294f3fe706368eeaa4123d99efc483aa8d1759e812",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Zero-Trust Port 8000 Perimeter Filter",
+        "mitre_ttps": [
+          "T1046 - Network Service Discovery"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "sentinel-auto-dshield-port-8000-guard",
+        "synthesized_tool_sha256": "1a2fe5753da706de55b8b1294f3fe706368eeaa4123d99efc483aa8d1759e812",
+        "rag_profile_id": "praetorian-rag-1a2fe5753d",
+        "repeat_hits": 15,
+        "first_seen_at": "2026-12-10T20:15:02Z",
+        "last_seen_at": "2026-12-10T20:15:02Z"
       }
     ]
   },
   "synthesized_tools": {
-    "count": 91,
+    "count": 94,
     "tools": [
       {
         "tool_id": "sentinel-auto-http-directory-traversal-etc-shadow-probe-ab190a",
@@ -8001,22 +8129,76 @@
         "synthesized_at": "2026-12-10T13:00:52Z",
         "description": "Autonomously synthesized by Praetorian Swarm across multi-source feeds to neutralize: Stack SBOM Advisory: linux-pam@1.7.0-r4 (Alpine:v3.22 / ALPINE-CVE-2024-10963)",
         "script_preview": "#!/bin/sh\n# Praetorian Autonomous MCP Guard: guard_stack_linux_pam_verifier\n# Target Vector: Stack SBOM Advisory: linux-pam@1.7.0-r4 (Alpine:v3.22 / ALPINE-CVE-2024-10963)\n# Attestation SHA-256: 59f606cacdf00654f5b9904932b7187d\nlogger -t praetorian-mcp 'Enforcing deterministic guard guard_stack_linux_pam_verifier'\n"
+      },
+      {
+        "tool_id": "sentinel-auto-kev-jetbrains-teamcity-cve-2026-136858-854c12",
+        "target_attack": "KEV-ACTIVE: JetBrains TeamCity \u2014 JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability (CVE-2026-136858)",
+        "attack_type": "exploit",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (JetBrains TeamCity)",
+        "sha256_receipt": "854c12d81f6b2fe57523343290b5d5f47f0e821ccc981892d9dd00578646978a",
+        "rag_profile_id": "praetorian-rag-854c12d81f",
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "synthesized_at": "2026-12-10T20:15:01Z",
+        "description": "Autonomously synthesized by Praetorian Swarm across multi-source feeds to neutralize: KEV-ACTIVE: JetBrains TeamCity \u2014 JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability (CVE-2026-136858)",
+        "script_preview": "#!/bin/sh\n# Praetorian Autonomous MCP Guard: sentinel-auto-kev-jetbrains-teamcity-cve-2026-136858-854c12\n# Target Vector: KEV-ACTIVE: JetBrains TeamCity \u2014 JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability (CVE-2026-136858)\n# Attestation SHA-256: 854c12d81f6b2fe57523343290b5d5f4\nlogger -t praetorian-mcp 'Enforcing deterministic guard sentinel-auto-kev-jetbrains-teamcity-cve-2026-136858-854c12'\n"
+      },
+      {
+        "tool_id": "sentinel-auto-kev-fortinet-fortianalyzer-and-fortimanage-4a39d4",
+        "target_attack": "KEV-ACTIVE: Fortinet FortiAnalyzer and FortiManager \u2014 Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability (CVE-2026-147577)",
+        "attack_type": "exploit",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Fortinet FortiAnalyzer and FortiManager)",
+        "sha256_receipt": "4a39d4cd369fb9ca2077a94305ba74750d3ec1a0d5075c84d57a4307148c92df",
+        "rag_profile_id": "praetorian-rag-4a39d4cd36",
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "synthesized_at": "2026-12-10T20:15:01Z",
+        "description": "Autonomously synthesized by Praetorian Swarm across multi-source feeds to neutralize: KEV-ACTIVE: Fortinet FortiAnalyzer and FortiManager \u2014 Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability (CVE-2026-147577)",
+        "script_preview": "#!/bin/sh\n# Praetorian Autonomous MCP Guard: sentinel-auto-kev-fortinet-fortianalyzer-and-fortimanage-4a39d4\n# Target Vector: KEV-ACTIVE: Fortinet FortiAnalyzer and FortiManager \u2014 Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability (CVE-2026-147577)\n# Attestation SHA-256: 4a39d4cd369fb9ca2077a94305ba7475\nlogger -t praetorian-mcp 'Enforcing deterministic guard sentinel-auto-kev-fortinet-fortianalyzer-and-fortimanage-4a39d4'\n"
+      },
+      {
+        "tool_id": "sentinel-auto-kev-palo-alto-networks-pan-os-cve-2026-034-3cd3c8",
+        "target_attack": "KEV-ACTIVE: Palo Alto Networks PAN-OS \u2014 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability (CVE-2026-0342)",
+        "attack_type": "exploit",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Palo Alto Networks PAN-OS)",
+        "sha256_receipt": "3cd3c88e97d90ef664f26909a72c8d847bd17d00c0cb938a787e01c3e3cf0104",
+        "rag_profile_id": "praetorian-rag-3cd3c88e97",
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "synthesized_at": "2026-12-10T20:15:01Z",
+        "description": "Autonomously synthesized by Praetorian Swarm across multi-source feeds to neutralize: KEV-ACTIVE: Palo Alto Networks PAN-OS \u2014 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability (CVE-2026-0342)",
+        "script_preview": "#!/bin/sh\n# Praetorian Autonomous MCP Guard: sentinel-auto-kev-palo-alto-networks-pan-os-cve-2026-034-3cd3c8\n# Target Vector: KEV-ACTIVE: Palo Alto Networks PAN-OS \u2014 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability (CVE-2026-0342)\n# Attestation SHA-256: 3cd3c88e97d90ef664f26909a72c8d84\nlogger -t praetorian-mcp 'Enforcing deterministic guard sentinel-auto-kev-palo-alto-networks-pan-os-cve-2026-034-3cd3c8'\n"
       }
     ]
   },
   "artex_attribution_analytics": {
     "fbi_flash_bulletin": "FLASH-20261113-001 (Threat Overview of ARTEX Autonomous Penetration Testing Framework)",
-    "evaluated_threat_vectors_count": 245,
+    "evaluated_threat_vectors_count": 250,
     "breakdown": {
-      "AUTONOMOUS_SWARM_ARTEX": 232,
+      "AUTONOMOUS_SWARM_ARTEX": 237,
       "HUMAN_NATION_STATE_APT": 1,
       "COMMODITY_BOTNET_AUTOMATION": 9,
       "HYBRID_AGENTIC_PIPELINE": 0,
       "UNCLASSIFIED_HEURISTIC": 3
     },
-    "autonomous_swarm_prevalence_pct": 94.7,
-    "machine_vs_human_ratio": "232:1",
-    "last_classified_at": "2026-12-10T14:15:04.625562+00:00",
+    "autonomous_swarm_prevalence_pct": 94.8,
+    "machine_vs_human_ratio": "237:1",
+    "last_classified_at": "2026-12-10T20:15:04.029240+00:00",
     "top_artex_fingerprints": [
       {
         "signature_hash": "ab190a5f1d8e2762dd50014df880ecd8077f9cb7527ff353a8837626ba04983b",
@@ -11883,6 +12065,84 @@
         "key_indicators": [
           "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
           "High-frequency execution burst (3600.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "854c12d81f6b2fe57523343290b5d5f47f0e821ccc981892d9dd00578646978a",
+        "canonical_name": "KEV-ACTIVE: JetBrains TeamCity \u2014 JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability (CVE-2026-136858)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 95.8,
+        "artex_swarm_prob": 0.9583,
+        "human_apt_prob": 0.0208,
+        "commodity_botnet_prob": 0.0208,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
+          "High-frequency execution burst (14400.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "4a39d4cd369fb9ca2077a94305ba74750d3ec1a0d5075c84d57a4307148c92df",
+        "canonical_name": "KEV-ACTIVE: Fortinet FortiAnalyzer and FortiManager \u2014 Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability (CVE-2026-147577)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 95.8,
+        "artex_swarm_prob": 0.9583,
+        "human_apt_prob": 0.0208,
+        "commodity_botnet_prob": 0.0208,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
+          "High-frequency execution burst (14400.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "3cd3c88e97d90ef664f26909a72c8d847bd17d00c0cb938a787e01c3e3cf0104",
+        "canonical_name": "KEV-ACTIVE: Palo Alto Networks PAN-OS \u2014 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability (CVE-2026-0342)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 95.8,
+        "artex_swarm_prob": 0.9583,
+        "human_apt_prob": 0.0208,
+        "commodity_botnet_prob": 0.0208,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
+          "High-frequency execution burst (14400.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "2b9ad31ba0c9b40ac6883a01624a8cbc34d6a640264ffaccfe30d4963a09b0ca",
+        "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 80/TCP-UDP (213259 hits / 8366 sources)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 93.3,
+        "artex_swarm_prob": 0.9333,
+        "human_apt_prob": 0.0333,
+        "commodity_botnet_prob": 0.0333,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "High-frequency execution burst (54000.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "1a2fe5753da706de55b8b1294f3fe706368eeaa4123d99efc483aa8d1759e812",
+        "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 8000/TCP-UDP (171221 hits / 2759 sources)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 93.3,
+        "artex_swarm_prob": 0.9333,
+        "human_apt_prob": 0.0333,
+        "commodity_botnet_prob": 0.0333,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "High-frequency execution burst (54000.0 hits/hr)"
         ]
       }
     ]
