@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-16T08:15:04.035159+00:00",
+  "synced_at": "2026-12-16T13:02:28.357266+00:00",
   "source_database": "praetorian_multi_source_intel.db (SQLite3 STIX/MITRE Normalizer)",
   "cost_posture": "$0.00 (Same-Origin Static Snapshot + Local SQLite Aggregator)",
   "cloud_health": {
@@ -14,12 +14,12 @@
     "soul_sha256_enforced": "ad866445f67a56c9f8d8f14e43d8098fd5a83dc10d680bbb671a0f4d57bae08c",
     "daily_requests_used": 9,
     "daily_request_hard_cap": 5000,
-    "indexed_threat_docs": 288,
+    "indexed_threat_docs": 291,
     "submitted_tools_count": 2,
     "submitted_reports_count": 0,
     "recorded_sessions_count": 0,
-    "threatmap_unique_profiles_count": 279,
-    "threatmap_deduplicated_repeats": 2318,
+    "threatmap_unique_profiles_count": 282,
+    "threatmap_deduplicated_repeats": 2360,
     "mcp_tools_available": [
       "query_blackhat_intel",
       "get_countermeasure_playbook",
@@ -63,8 +63,8 @@
         "name": "CISA Known Exploited Vulnerabilities Catalog",
         "category": "Public US Gov / CVE Advisories",
         "license_tier": "Public Domain (CC0 / US Gov)",
-        "vectors_contributed": 894,
-        "last_polled_at": "2026-12-16T08:15:02Z"
+        "vectors_contributed": 897,
+        "last_polled_at": "2026-12-16T13:00:01Z"
       },
       {
         "feed_id": "GREYNOISE-COMMUNITY",
@@ -95,8 +95,8 @@
         "name": "SANS Internet Storm Center DShield Sensor Grid",
         "category": "Global Honeypot Port & Protocol Telemetry",
         "license_tier": "Open Community Telemetry",
-        "vectors_contributed": 620,
-        "last_polled_at": "2026-12-16T08:15:02Z"
+        "vectors_contributed": 625,
+        "last_polled_at": "2026-12-16T13:00:02Z"
       },
       {
         "feed_id": "SURICATA-ET-OPEN",
@@ -109,7 +109,7 @@
     ]
   },
   "stack_vulnerability_audit": {
-    "last_scan_timestamp": "2026-12-16T01:00:01.526483+00:00",
+    "last_scan_timestamp": "2026-12-16T13:00:04.333243+00:00",
     "alpine_release": "3.22.7",
     "alpine_packages_scanned": 135,
     "alpine_unpatched_cves": 3,
@@ -126,7 +126,7 @@
     }
   },
   "direct_enclave_intrusion_audit": {
-    "checked_at": "2026-12-16T08:15:03.847077+00:00",
+    "checked_at": "2026-12-16T13:02:28.193778+00:00",
     "direct_attacks_total": 0,
     "new_attacks_detected_this_run": 0,
     "enclave_status": "SECURE_ZERO_DIRECT_ATTACKS",
@@ -138,7 +138,7 @@
     "track_a_zero_day_enclave": {
       "category_name": "Track A: Pre-KEV Triage & Safe Harbor CVD Enclave",
       "status": "ACTIVE_SAFE_HARBOR_EMBARGO",
-      "total_zero_day_vectors_intercepted_today": 241,
+      "total_zero_day_vectors_intercepted_today": 244,
       "disclosure_policy": "STRICT NON-DISCLOSURE EMBARGO (RFC 9116 / DoD Directive 20-01) \u2014 Zero sensitive vulnerability disclosures, PoCs, or payloads publicly disclosed",
       "designated_intake": "Authorized Coordinated Vulnerability Disclosure (CVD) & Vendor Bug Bounty Portals",
       "mitigation_guard_status": "Auto-Synthesized Virtual Patch Deployed (eBPF / NetFilter Wire Filters)"
@@ -200,8 +200,8 @@
     }
   },
   "threatmap_observations": {
-    "unique_count": 279,
-    "deduplicated_repeat_count": 2318,
+    "unique_count": 282,
+    "deduplicated_repeat_count": 2360,
     "observations": [
       {
         "observation_id": "obs-59212b1009",
@@ -7266,6 +7266,81 @@
         "repeat_hits": 3,
         "first_seen_at": "2026-12-16T08:15:02Z",
         "last_seen_at": "2026-12-16T08:15:02Z"
+      },
+      {
+        "observation_id": "obs-ab46a17c2b",
+        "signature_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 8080/TCP-UDP (129754 hits / 3034 sources)",
+        "attack_type": "exploit",
+        "signature_hash": "ab46a17c2b3c6e473d50755dd4e1bc8af69bbcef1e8e03473039e54073842b9d",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Zero-Trust Port 8080 Perimeter Filter",
+        "mitre_ttps": [
+          "T1046 - Network Service Discovery"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "sentinel-auto-dshield-port-8080-guard",
+        "synthesized_tool_sha256": "ab46a17c2b3c6e473d50755dd4e1bc8af69bbcef1e8e03473039e54073842b9d",
+        "rag_profile_id": "praetorian-rag-ab46a17c2b",
+        "repeat_hits": 15,
+        "first_seen_at": "2026-12-16T13:00:02Z",
+        "last_seen_at": "2026-12-16T13:00:02Z"
+      },
+      {
+        "observation_id": "obs-ffcfdc33ea",
+        "signature_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 2222/TCP-UDP (114258 hits / 3510 sources)",
+        "attack_type": "exploit",
+        "signature_hash": "ffcfdc33ea47873d9baa21be7b7084e584a972ae4c401c545f57526440af2615",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Zero-Trust Port 2222 Perimeter Filter",
+        "mitre_ttps": [
+          "T1046 - Network Service Discovery"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "sentinel-auto-dshield-port-2222-guard",
+        "synthesized_tool_sha256": "ffcfdc33ea47873d9baa21be7b7084e584a972ae4c401c545f57526440af2615",
+        "rag_profile_id": "praetorian-rag-ffcfdc33ea",
+        "repeat_hits": 15,
+        "first_seen_at": "2026-12-16T13:00:02Z",
+        "last_seen_at": "2026-12-16T13:00:02Z"
+      },
+      {
+        "observation_id": "obs-97962cc4b6",
+        "signature_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 8000/TCP-UDP (105876 hits / 2136 sources)",
+        "attack_type": "exploit",
+        "signature_hash": "97962cc4b6e57a1e9faa717759bb73cdf350a562277e6c7d2709d8cff8b90408",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Zero-Trust Port 8000 Perimeter Filter",
+        "mitre_ttps": [
+          "T1046 - Network Service Discovery"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "sentinel-auto-dshield-port-8000-guard",
+        "synthesized_tool_sha256": "97962cc4b6e57a1e9faa717759bb73cdf350a562277e6c7d2709d8cff8b90408",
+        "rag_profile_id": "praetorian-rag-97962cc4b6",
+        "repeat_hits": 15,
+        "first_seen_at": "2026-12-16T13:00:02Z",
+        "last_seen_at": "2026-12-16T13:00:02Z"
       }
     ]
   },
@@ -9006,17 +9081,17 @@
   },
   "artex_attribution_analytics": {
     "fbi_flash_bulletin": "FLASH-20261113-001 (Threat Overview of ARTEX Autonomous Penetration Testing Framework)",
-    "evaluated_threat_vectors_count": 279,
+    "evaluated_threat_vectors_count": 282,
     "breakdown": {
-      "AUTONOMOUS_SWARM_ARTEX": 266,
+      "AUTONOMOUS_SWARM_ARTEX": 269,
       "HUMAN_NATION_STATE_APT": 1,
       "COMMODITY_BOTNET_AUTOMATION": 9,
       "HYBRID_AGENTIC_PIPELINE": 0,
       "UNCLASSIFIED_HEURISTIC": 3
     },
-    "autonomous_swarm_prevalence_pct": 95.3,
-    "machine_vs_human_ratio": "266:1",
-    "last_classified_at": "2026-12-16T08:15:03.952908+00:00",
+    "autonomous_swarm_prevalence_pct": 95.4,
+    "machine_vs_human_ratio": "269:1",
+    "last_classified_at": "2026-12-16T13:02:28.308095+00:00",
     "top_artex_fingerprints": [
       {
         "signature_hash": "ab190a5f1d8e2762dd50014df880ecd8077f9cb7527ff353a8837626ba04983b",
@@ -13400,6 +13475,51 @@
         "swarm_collision_metric": 0.0,
         "key_indicators": [
           "High-frequency execution burst (10800.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "ab46a17c2b3c6e473d50755dd4e1bc8af69bbcef1e8e03473039e54073842b9d",
+        "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 8080/TCP-UDP (129754 hits / 3034 sources)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 93.3,
+        "artex_swarm_prob": 0.9333,
+        "human_apt_prob": 0.0333,
+        "commodity_botnet_prob": 0.0333,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "High-frequency execution burst (54000.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "ffcfdc33ea47873d9baa21be7b7084e584a972ae4c401c545f57526440af2615",
+        "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 2222/TCP-UDP (114258 hits / 3510 sources)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 93.3,
+        "artex_swarm_prob": 0.9333,
+        "human_apt_prob": 0.0333,
+        "commodity_botnet_prob": 0.0333,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "High-frequency execution burst (54000.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "97962cc4b6e57a1e9faa717759bb73cdf350a562277e6c7d2709d8cff8b90408",
+        "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 8000/TCP-UDP (105876 hits / 2136 sources)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 93.3,
+        "artex_swarm_prob": 0.9333,
+        "human_apt_prob": 0.0333,
+        "commodity_botnet_prob": 0.0333,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "High-frequency execution burst (54000.0 hits/hr)"
         ]
       }
     ]
