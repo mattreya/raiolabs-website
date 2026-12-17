@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-16T20:15:04.394821+00:00",
+  "synced_at": "2026-12-17T20:15:09.162293+00:00",
   "source_database": "praetorian_multi_source_intel.db (SQLite3 STIX/MITRE Normalizer)",
   "cost_posture": "$0.00 (Same-Origin Static Snapshot + Local SQLite Aggregator)",
   "cloud_health": {
@@ -14,12 +14,12 @@
     "soul_sha256_enforced": "ad866445f67a56c9f8d8f14e43d8098fd5a83dc10d680bbb671a0f4d57bae08c",
     "daily_requests_used": 9,
     "daily_request_hard_cap": 5000,
-    "indexed_threat_docs": 296,
+    "indexed_threat_docs": 301,
     "submitted_tools_count": 2,
     "submitted_reports_count": 0,
     "recorded_sessions_count": 0,
-    "threatmap_unique_profiles_count": 287,
-    "threatmap_deduplicated_repeats": 2375,
+    "threatmap_unique_profiles_count": 292,
+    "threatmap_deduplicated_repeats": 2423,
     "mcp_tools_available": [
       "query_blackhat_intel",
       "get_countermeasure_playbook",
@@ -63,8 +63,8 @@
         "name": "CISA Known Exploited Vulnerabilities Catalog",
         "category": "Public US Gov / CVE Advisories",
         "license_tier": "Public Domain (CC0 / US Gov)",
-        "vectors_contributed": 907,
-        "last_polled_at": "2026-12-16T20:15:01Z"
+        "vectors_contributed": 912,
+        "last_polled_at": "2026-12-17T20:15:07Z"
       },
       {
         "feed_id": "GREYNOISE-COMMUNITY",
@@ -95,8 +95,8 @@
         "name": "SANS Internet Storm Center DShield Sensor Grid",
         "category": "Global Honeypot Port & Protocol Telemetry",
         "license_tier": "Open Community Telemetry",
-        "vectors_contributed": 635,
-        "last_polled_at": "2026-12-16T20:15:02Z"
+        "vectors_contributed": 640,
+        "last_polled_at": "2026-12-17T20:15:07Z"
       },
       {
         "feed_id": "SURICATA-ET-OPEN",
@@ -126,7 +126,7 @@
     }
   },
   "direct_enclave_intrusion_audit": {
-    "checked_at": "2026-12-16T20:15:03.581288+00:00",
+    "checked_at": "2026-12-17T20:15:09.019105+00:00",
     "direct_attacks_total": 0,
     "new_attacks_detected_this_run": 0,
     "enclave_status": "SECURE_ZERO_DIRECT_ATTACKS",
@@ -138,7 +138,7 @@
     "track_a_zero_day_enclave": {
       "category_name": "Track A: Pre-KEV Triage & Safe Harbor CVD Enclave",
       "status": "ACTIVE_SAFE_HARBOR_EMBARGO",
-      "total_zero_day_vectors_intercepted_today": 245,
+      "total_zero_day_vectors_intercepted_today": 250,
       "disclosure_policy": "STRICT NON-DISCLOSURE EMBARGO (RFC 9116 / DoD Directive 20-01) \u2014 Zero sensitive vulnerability disclosures, PoCs, or payloads publicly disclosed",
       "designated_intake": "Authorized Coordinated Vulnerability Disclosure (CVD) & Vendor Bug Bounty Portals",
       "mitigation_guard_status": "Auto-Synthesized Virtual Patch Deployed (eBPF / NetFilter Wire Filters)"
@@ -204,8 +204,8 @@
     }
   },
   "threatmap_observations": {
-    "unique_count": 287,
-    "deduplicated_repeat_count": 2375,
+    "unique_count": 292,
+    "deduplicated_repeat_count": 2423,
     "observations": [
       {
         "observation_id": "obs-59212b1009",
@@ -7219,84 +7219,6 @@
         "last_seen_at": "2026-12-16T14:15:02Z"
       },
       {
-        "observation_id": "obs-5d79e66d68",
-        "signature_name": "KEV-ACTIVE: Apple Multiple Products \u2014 Apple Multiple Products Out-of-Bounds Write Vulnerability (CVE-2022-32793)",
-        "attack_type": "exploit",
-        "signature_hash": "5d79e66d6830dd056aacf095587a543c17f9a30841a3b682cedcb6919505cf5b",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Apple Multiple Products)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-apple-multiple-products-cve-2022-32793-5d79e6",
-        "synthesized_tool_sha256": "5d79e66d6830dd056aacf095587a543c17f9a30841a3b682cedcb6919505cf5b",
-        "rag_profile_id": "praetorian-rag-5d79e66d68",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-16T20:15:01Z",
-        "last_seen_at": "2026-12-16T20:15:01Z"
-      },
-      {
-        "observation_id": "obs-88dfbc06cc",
-        "signature_name": "KEV-ACTIVE: Apple Multiple Products \u2014 Apple Multiple Products Out-of-Bounds Write Vulnerability (CVE-2022-26771)",
-        "attack_type": "exploit",
-        "signature_hash": "88dfbc06cccf7215931e86ed2fcb81f38b7a90b57cd154b9f078e5f22b07d476",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Apple Multiple Products)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-apple-multiple-products-cve-2022-26771-88dfbc",
-        "synthesized_tool_sha256": "88dfbc06cccf7215931e86ed2fcb81f38b7a90b57cd154b9f078e5f22b07d476",
-        "rag_profile_id": "praetorian-rag-88dfbc06cc",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-16T20:15:01Z",
-        "last_seen_at": "2026-12-16T20:15:01Z"
-      },
-      {
-        "observation_id": "obs-698955fdf0",
-        "signature_name": "KEV-ACTIVE: Google Chromium \u2014 Google Chromium Out-of-Bounds Write Vulnerability (CVE-2024-3157)",
-        "attack_type": "exploit",
-        "signature_hash": "698955fdf070d96c49d4f3d3cf6c1d09bc068ca2cea0297e9d25aed3b2b344b7",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Google Chromium)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-google-chromium-cve-2024-3157-698955",
-        "synthesized_tool_sha256": "698955fdf070d96c49d4f3d3cf6c1d09bc068ca2cea0297e9d25aed3b2b344b7",
-        "rag_profile_id": "praetorian-rag-698955fdf0",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-16T20:15:01Z",
-        "last_seen_at": "2026-12-16T20:15:01Z"
-      },
-      {
         "observation_id": "obs-18e3227f2b",
         "signature_name": "KEV-ACTIVE: SAP NetWeaver AS ABAP and ABAP Platform \u2014 SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability (CVE-2026-120017)",
         "attack_type": "exploit",
@@ -7347,59 +7269,6 @@
         "repeat_hits": 4,
         "first_seen_at": "2026-12-16T20:15:01Z",
         "last_seen_at": "2026-12-16T20:15:01Z"
-      },
-      {
-        "observation_id": "obs-84a9c2ba75",
-        "signature_name": "AUTH-BYPASS: Alpine musl libc crypt() >256-Byte Asterisk Collision (*sshole / CWE-287)",
-        "attack_type": "exploit",
-        "signature_hash": "84a9c2ba7523663f6fc473040df82aab797e3bb28d693e237308c4635d52e4ac",
-        "source_country": "SECTOR-ENCLAVE",
-        "dest_country": "TENTACLE-VI",
-        "severity": "CRITICAL",
-        "domain": "Zero-Trust Enclave SSH & Shadow Authentication",
-        "mitre_ttps": [
-          "T1078 - Valid Accounts",
-          "T1110 - Brute Force"
-        ],
-        "corroborated_feeds": [
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN",
-          "CISA-KEV",
-          "ALIENVAULT-OTX"
-        ],
-        "corroboration_count": 5,
-        "synthesized_tool_id": "sentinel-auto-alpine-musl-crypt-sshhole-guard-a23e70",
-        "synthesized_tool_sha256": "84a9c2ba7523663f6fc473040df82aab797e3bb28d693e237308c4635d52e4ac",
-        "rag_profile_id": "praetorian-rag-84a9c2ba75",
-        "repeat_hits": 15,
-        "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-16T20:15:02Z"
-      },
-      {
-        "observation_id": "obs-5dfdefa8d0",
-        "signature_name": "BOTNET-PROPAGATION: Automated Telnet/IoT Credential Stuffing Sweep (T1110.001)",
-        "attack_type": "botnet",
-        "signature_hash": "5dfdefa8d0047faf433b5cecd5ed87ace6a7eddb4ebde3a919b7bab0bafd178e",
-        "source_country": "SECTOR-C2/BOTNET",
-        "dest_country": "TENTACLE-III",
-        "severity": "CRITICAL",
-        "domain": "Edge IoT & Embedded Perimeter Isolation",
-        "mitre_ttps": [
-          "T1110.001 - Password Guessing"
-        ],
-        "corroborated_feeds": [
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 3,
-        "synthesized_tool_id": "sentinel-auto-mirai-iot-botnet-telnet-credential-brute-f-b92866",
-        "synthesized_tool_sha256": "5dfdefa8d0047faf433b5cecd5ed87ace6a7eddb4ebde3a919b7bab0bafd178e",
-        "rag_profile_id": "praetorian-rag-5dfdefa8d0",
-        "repeat_hits": 15,
-        "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-16T20:15:02Z"
       },
       {
         "observation_id": "obs-ab46a17c2b",
@@ -7475,11 +7344,269 @@
         "repeat_hits": 15,
         "first_seen_at": "2026-12-16T13:00:02Z",
         "last_seen_at": "2026-12-16T20:15:02Z"
+      },
+      {
+        "observation_id": "obs-84a9c2ba75",
+        "signature_name": "AUTH-BYPASS: Alpine musl libc crypt() >256-Byte Asterisk Collision (*sshole / CWE-287)",
+        "attack_type": "exploit",
+        "signature_hash": "84a9c2ba7523663f6fc473040df82aab797e3bb28d693e237308c4635d52e4ac",
+        "source_country": "SECTOR-ENCLAVE",
+        "dest_country": "TENTACLE-VI",
+        "severity": "CRITICAL",
+        "domain": "Zero-Trust Enclave SSH & Shadow Authentication",
+        "mitre_ttps": [
+          "T1078 - Valid Accounts",
+          "T1110 - Brute Force"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN",
+          "CISA-KEV",
+          "ALIENVAULT-OTX"
+        ],
+        "corroboration_count": 5,
+        "synthesized_tool_id": "sentinel-auto-alpine-musl-crypt-sshhole-guard-a23e70",
+        "synthesized_tool_sha256": "84a9c2ba7523663f6fc473040df82aab797e3bb28d693e237308c4635d52e4ac",
+        "rag_profile_id": "praetorian-rag-84a9c2ba75",
+        "repeat_hits": 15,
+        "first_seen_at": "2026-11-08T04:05:23Z",
+        "last_seen_at": "2026-12-17T20:15:07Z"
+      },
+      {
+        "observation_id": "obs-5dfdefa8d0",
+        "signature_name": "BOTNET-PROPAGATION: Automated Telnet/IoT Credential Stuffing Sweep (T1110.001)",
+        "attack_type": "botnet",
+        "signature_hash": "5dfdefa8d0047faf433b5cecd5ed87ace6a7eddb4ebde3a919b7bab0bafd178e",
+        "source_country": "SECTOR-C2/BOTNET",
+        "dest_country": "TENTACLE-III",
+        "severity": "CRITICAL",
+        "domain": "Edge IoT & Embedded Perimeter Isolation",
+        "mitre_ttps": [
+          "T1110.001 - Password Guessing"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "sentinel-auto-mirai-iot-botnet-telnet-credential-brute-f-b92866",
+        "synthesized_tool_sha256": "5dfdefa8d0047faf433b5cecd5ed87ace6a7eddb4ebde3a919b7bab0bafd178e",
+        "rag_profile_id": "praetorian-rag-5dfdefa8d0",
+        "repeat_hits": 15,
+        "first_seen_at": "2026-11-08T04:05:23Z",
+        "last_seen_at": "2026-12-17T20:15:07Z"
+      },
+      {
+        "observation_id": "obs-5d79e66d68",
+        "signature_name": "KEV-ACTIVE: Apple Multiple Products \u2014 Apple Multiple Products Out-of-Bounds Write Vulnerability (CVE-2022-32793)",
+        "attack_type": "exploit",
+        "signature_hash": "5d79e66d6830dd056aacf095587a543c17f9a30841a3b682cedcb6919505cf5b",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Apple Multiple Products)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-apple-multiple-products-cve-2022-32793-5d79e6",
+        "synthesized_tool_sha256": "5d79e66d6830dd056aacf095587a543c17f9a30841a3b682cedcb6919505cf5b",
+        "rag_profile_id": "praetorian-rag-5d79e66d68",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-16T20:15:01Z",
+        "last_seen_at": "2026-12-17T20:15:07Z"
+      },
+      {
+        "observation_id": "obs-88dfbc06cc",
+        "signature_name": "KEV-ACTIVE: Apple Multiple Products \u2014 Apple Multiple Products Out-of-Bounds Write Vulnerability (CVE-2022-26771)",
+        "attack_type": "exploit",
+        "signature_hash": "88dfbc06cccf7215931e86ed2fcb81f38b7a90b57cd154b9f078e5f22b07d476",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Apple Multiple Products)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-apple-multiple-products-cve-2022-26771-88dfbc",
+        "synthesized_tool_sha256": "88dfbc06cccf7215931e86ed2fcb81f38b7a90b57cd154b9f078e5f22b07d476",
+        "rag_profile_id": "praetorian-rag-88dfbc06cc",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-16T20:15:01Z",
+        "last_seen_at": "2026-12-17T20:15:07Z"
+      },
+      {
+        "observation_id": "obs-698955fdf0",
+        "signature_name": "KEV-ACTIVE: Google Chromium \u2014 Google Chromium Out-of-Bounds Write Vulnerability (CVE-2024-3157)",
+        "attack_type": "exploit",
+        "signature_hash": "698955fdf070d96c49d4f3d3cf6c1d09bc068ca2cea0297e9d25aed3b2b344b7",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Google Chromium)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-google-chromium-cve-2024-3157-698955",
+        "synthesized_tool_sha256": "698955fdf070d96c49d4f3d3cf6c1d09bc068ca2cea0297e9d25aed3b2b344b7",
+        "rag_profile_id": "praetorian-rag-698955fdf0",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-16T20:15:01Z",
+        "last_seen_at": "2026-12-17T20:15:07Z"
+      },
+      {
+        "observation_id": "obs-ffb7db5e83",
+        "signature_name": "KEV-ACTIVE: Barracuda Networks Email Security Gateway (ESG) \u2014 Barracuda Email Security Gateway OS Command Injection Vulnerability (CVE-2026-151754)",
+        "attack_type": "exploit",
+        "signature_hash": "ffb7db5e8313a05a1f840f31e3954937e54d61b9782bea6b83e7050c85061c1a",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Barracuda Networks Email Security Gateway (ESG))",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-barracuda-networks-email-security-gate-ffb7db",
+        "synthesized_tool_sha256": "ffb7db5e8313a05a1f840f31e3954937e54d61b9782bea6b83e7050c85061c1a",
+        "rag_profile_id": "praetorian-rag-ffb7db5e83",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-17T20:15:07Z",
+        "last_seen_at": "2026-12-17T20:15:07Z"
+      },
+      {
+        "observation_id": "obs-9a29432d59",
+        "signature_name": "KEV-ACTIVE: Drupal Core \u2014 Drupal Core Missing Authorization Vulnerability (CVE-2026-154269)",
+        "attack_type": "exploit",
+        "signature_hash": "9a29432d59e04fd2abfaf09a99f390845475ab7ce910f7ceee2e3d8b580582af",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Drupal Core)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-drupal-core-cve-2026-154269-9a2943",
+        "synthesized_tool_sha256": "9a29432d59e04fd2abfaf09a99f390845475ab7ce910f7ceee2e3d8b580582af",
+        "rag_profile_id": "praetorian-rag-9a29432d59",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-17T20:15:07Z",
+        "last_seen_at": "2026-12-17T20:15:07Z"
+      },
+      {
+        "observation_id": "obs-d4971fa0f3",
+        "signature_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 2222/TCP-UDP (137486 hits / 3981 sources)",
+        "attack_type": "exploit",
+        "signature_hash": "d4971fa0f3917fb22f860d25835404ba2df730b57ffb3330f95626aea2b51098",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Zero-Trust Port 2222 Perimeter Filter",
+        "mitre_ttps": [
+          "T1046 - Network Service Discovery"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "sentinel-auto-dshield-port-2222-guard",
+        "synthesized_tool_sha256": "d4971fa0f3917fb22f860d25835404ba2df730b57ffb3330f95626aea2b51098",
+        "rag_profile_id": "praetorian-rag-d4971fa0f3",
+        "repeat_hits": 15,
+        "first_seen_at": "2026-12-17T20:15:07Z",
+        "last_seen_at": "2026-12-17T20:15:07Z"
+      },
+      {
+        "observation_id": "obs-9ddd104961",
+        "signature_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 8080/TCP-UDP (122150 hits / 3563 sources)",
+        "attack_type": "exploit",
+        "signature_hash": "9ddd10496166cb0de89f4ea2940c360e5add9d34490569e368c5e90ac2f82580",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Zero-Trust Port 8080 Perimeter Filter",
+        "mitre_ttps": [
+          "T1046 - Network Service Discovery"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "sentinel-auto-dshield-port-8080-guard",
+        "synthesized_tool_sha256": "9ddd10496166cb0de89f4ea2940c360e5add9d34490569e368c5e90ac2f82580",
+        "rag_profile_id": "praetorian-rag-9ddd104961",
+        "repeat_hits": 15,
+        "first_seen_at": "2026-12-17T20:15:07Z",
+        "last_seen_at": "2026-12-17T20:15:07Z"
+      },
+      {
+        "observation_id": "obs-f253747e4a",
+        "signature_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 80/TCP-UDP (116980 hits / 5475 sources)",
+        "attack_type": "exploit",
+        "signature_hash": "f253747e4aeb02dd76998d0054bc3078302675a234087d320f1d3d40a7f8b4c2",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "HIGH",
+        "domain": "Zero-Trust Port 80 Perimeter Filter",
+        "mitre_ttps": [
+          "T1046 - Network Service Discovery"
+        ],
+        "corroborated_feeds": [
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 3,
+        "synthesized_tool_id": "sentinel-auto-dshield-port-80-guard",
+        "synthesized_tool_sha256": "f253747e4aeb02dd76998d0054bc3078302675a234087d320f1d3d40a7f8b4c2",
+        "rag_profile_id": "praetorian-rag-f253747e4a",
+        "repeat_hits": 15,
+        "first_seen_at": "2026-12-17T20:15:07Z",
+        "last_seen_at": "2026-12-17T20:15:07Z"
       }
     ]
   },
   "synthesized_tools": {
-    "count": 104,
+    "count": 106,
     "tools": [
       {
         "tool_id": "sentinel-auto-http-directory-traversal-etc-shadow-probe-ab190a",
@@ -9300,22 +9427,58 @@
         "synthesized_at": "2026-12-16T20:15:01Z",
         "description": "Autonomously synthesized by Praetorian Swarm across multi-source feeds to neutralize: KEV-ACTIVE: Vercel Next.js \u2014 Vercel Next.js Improper Authorization Vulnerability (CVE-2025-29927)",
         "script_preview": "#!/bin/sh\n# Praetorian Autonomous MCP Guard: sentinel-auto-kev-vercel-next-js-cve-2025-29927-9f341f\n# Target Vector: KEV-ACTIVE: Vercel Next.js \u2014 Vercel Next.js Improper Authorization Vulnerability (CVE-2025-29927)\n# Attestation SHA-256: 9f341fac03fe09685c3977d4e019a512\nlogger -t praetorian-mcp 'Enforcing deterministic guard sentinel-auto-kev-vercel-next-js-cve-2025-29927-9f341f'\n"
+      },
+      {
+        "tool_id": "sentinel-auto-kev-barracuda-networks-email-security-gate-ffb7db",
+        "target_attack": "KEV-ACTIVE: Barracuda Networks Email Security Gateway (ESG) \u2014 Barracuda Email Security Gateway OS Command Injection Vulnerability (CVE-2026-151754)",
+        "attack_type": "exploit",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Barracuda Networks Email Security Gateway (ESG))",
+        "sha256_receipt": "ffb7db5e8313a05a1f840f31e3954937e54d61b9782bea6b83e7050c85061c1a",
+        "rag_profile_id": "praetorian-rag-ffb7db5e83",
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "synthesized_at": "2026-12-17T20:15:07Z",
+        "description": "Autonomously synthesized by Praetorian Swarm across multi-source feeds to neutralize: KEV-ACTIVE: Barracuda Networks Email Security Gateway (ESG) \u2014 Barracuda Email Security Gateway OS Command Injection Vulnerability (CVE-2026-151754)",
+        "script_preview": "#!/bin/sh\n# Praetorian Autonomous MCP Guard: sentinel-auto-kev-barracuda-networks-email-security-gate-ffb7db\n# Target Vector: KEV-ACTIVE: Barracuda Networks Email Security Gateway (ESG) \u2014 Barracuda Email Security Gateway OS Command Injection Vulnerability (CVE-2026-151754)\n# Attestation SHA-256: ffb7db5e8313a05a1f840f31e3954937\nlogger -t praetorian-mcp 'Enforcing deterministic guard sentinel-auto-kev-barracuda-networks-email-security-gate-ffb7db'\n"
+      },
+      {
+        "tool_id": "sentinel-auto-kev-drupal-core-cve-2026-154269-9a2943",
+        "target_attack": "KEV-ACTIVE: Drupal Core \u2014 Drupal Core Missing Authorization Vulnerability (CVE-2026-154269)",
+        "attack_type": "exploit",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Drupal Core)",
+        "sha256_receipt": "9a29432d59e04fd2abfaf09a99f390845475ab7ce910f7ceee2e3d8b580582af",
+        "rag_profile_id": "praetorian-rag-9a29432d59",
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "synthesized_at": "2026-12-17T20:15:07Z",
+        "description": "Autonomously synthesized by Praetorian Swarm across multi-source feeds to neutralize: KEV-ACTIVE: Drupal Core \u2014 Drupal Core Missing Authorization Vulnerability (CVE-2026-154269)",
+        "script_preview": "#!/bin/sh\n# Praetorian Autonomous MCP Guard: sentinel-auto-kev-drupal-core-cve-2026-154269-9a2943\n# Target Vector: KEV-ACTIVE: Drupal Core \u2014 Drupal Core Missing Authorization Vulnerability (CVE-2026-154269)\n# Attestation SHA-256: 9a29432d59e04fd2abfaf09a99f39084\nlogger -t praetorian-mcp 'Enforcing deterministic guard sentinel-auto-kev-drupal-core-cve-2026-154269-9a2943'\n"
       }
     ]
   },
   "artex_attribution_analytics": {
     "fbi_flash_bulletin": "FLASH-20261113-001 (Threat Overview of ARTEX Autonomous Penetration Testing Framework)",
-    "evaluated_threat_vectors_count": 287,
+    "evaluated_threat_vectors_count": 292,
     "breakdown": {
-      "AUTONOMOUS_SWARM_ARTEX": 274,
+      "AUTONOMOUS_SWARM_ARTEX": 279,
       "HUMAN_NATION_STATE_APT": 1,
       "COMMODITY_BOTNET_AUTOMATION": 9,
       "HYBRID_AGENTIC_PIPELINE": 0,
       "UNCLASSIFIED_HEURISTIC": 3
     },
     "autonomous_swarm_prevalence_pct": 95.5,
-    "machine_vs_human_ratio": "274:1",
-    "last_classified_at": "2026-12-16T20:15:04.297280+00:00",
+    "machine_vs_human_ratio": "279:1",
+    "last_classified_at": "2026-12-17T20:15:09.124360+00:00",
     "top_artex_fingerprints": [
       {
         "signature_hash": "ab190a5f1d8e2762dd50014df880ecd8077f9cb7527ff353a8837626ba04983b",
@@ -13751,15 +13914,15 @@
         "canonical_name": "KEV-ACTIVE: Apple Multiple Products \u2014 Apple Multiple Products Out-of-Bounds Write Vulnerability (CVE-2022-32793)",
         "attack_type": "exploit",
         "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
-        "confidence_score": 95.8,
-        "artex_swarm_prob": 0.9583,
-        "human_apt_prob": 0.0208,
-        "commodity_botnet_prob": 0.0208,
-        "machine_velocity_index": 1.0,
+        "confidence_score": 75.7,
+        "artex_swarm_prob": 0.7568,
+        "human_apt_prob": 0.2162,
+        "commodity_botnet_prob": 0.027,
+        "machine_velocity_index": 0.0,
         "swarm_collision_metric": 0.0,
         "key_indicators": [
           "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
-          "High-frequency execution burst (14400.0 hits/hr)"
+          "Low-cadence cognitive pacing"
         ]
       },
       {
@@ -13767,15 +13930,15 @@
         "canonical_name": "KEV-ACTIVE: Apple Multiple Products \u2014 Apple Multiple Products Out-of-Bounds Write Vulnerability (CVE-2022-26771)",
         "attack_type": "exploit",
         "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
-        "confidence_score": 95.8,
-        "artex_swarm_prob": 0.9583,
-        "human_apt_prob": 0.0208,
-        "commodity_botnet_prob": 0.0208,
-        "machine_velocity_index": 1.0,
+        "confidence_score": 75.7,
+        "artex_swarm_prob": 0.7568,
+        "human_apt_prob": 0.2162,
+        "commodity_botnet_prob": 0.027,
+        "machine_velocity_index": 0.0,
         "swarm_collision_metric": 0.0,
         "key_indicators": [
           "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
-          "High-frequency execution burst (14400.0 hits/hr)"
+          "Low-cadence cognitive pacing"
         ]
       },
       {
@@ -13783,15 +13946,15 @@
         "canonical_name": "KEV-ACTIVE: Google Chromium \u2014 Google Chromium Out-of-Bounds Write Vulnerability (CVE-2024-3157)",
         "attack_type": "exploit",
         "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
-        "confidence_score": 95.8,
-        "artex_swarm_prob": 0.9583,
-        "human_apt_prob": 0.0208,
-        "commodity_botnet_prob": 0.0208,
-        "machine_velocity_index": 1.0,
+        "confidence_score": 75.7,
+        "artex_swarm_prob": 0.7568,
+        "human_apt_prob": 0.2162,
+        "commodity_botnet_prob": 0.027,
+        "machine_velocity_index": 0.0,
         "swarm_collision_metric": 0.0,
         "key_indicators": [
           "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
-          "High-frequency execution burst (14400.0 hits/hr)"
+          "Low-cadence cognitive pacing"
         ]
       },
       {
@@ -13824,6 +13987,83 @@
         "key_indicators": [
           "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
           "High-frequency execution burst (14400.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "ffb7db5e8313a05a1f840f31e3954937e54d61b9782bea6b83e7050c85061c1a",
+        "canonical_name": "KEV-ACTIVE: Barracuda Networks Email Security Gateway (ESG) \u2014 Barracuda Email Security Gateway OS Command Injection Vulnerability (CVE-2026-151754)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 95.8,
+        "artex_swarm_prob": 0.9583,
+        "human_apt_prob": 0.0208,
+        "commodity_botnet_prob": 0.0208,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
+          "High-frequency execution burst (14400.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "9a29432d59e04fd2abfaf09a99f390845475ab7ce910f7ceee2e3d8b580582af",
+        "canonical_name": "KEV-ACTIVE: Drupal Core \u2014 Drupal Core Missing Authorization Vulnerability (CVE-2026-154269)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 95.8,
+        "artex_swarm_prob": 0.9583,
+        "human_apt_prob": 0.0208,
+        "commodity_botnet_prob": 0.0208,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
+          "High-frequency execution burst (14400.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "d4971fa0f3917fb22f860d25835404ba2df730b57ffb3330f95626aea2b51098",
+        "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 2222/TCP-UDP (137486 hits / 3981 sources)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 93.3,
+        "artex_swarm_prob": 0.9333,
+        "human_apt_prob": 0.0333,
+        "commodity_botnet_prob": 0.0333,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "High-frequency execution burst (54000.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "9ddd10496166cb0de89f4ea2940c360e5add9d34490569e368c5e90ac2f82580",
+        "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 8080/TCP-UDP (122150 hits / 3563 sources)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 93.3,
+        "artex_swarm_prob": 0.9333,
+        "human_apt_prob": 0.0333,
+        "commodity_botnet_prob": 0.0333,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "High-frequency execution burst (54000.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "f253747e4aeb02dd76998d0054bc3078302675a234087d320f1d3d40a7f8b4c2",
+        "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 80/TCP-UDP (116980 hits / 5475 sources)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 93.3,
+        "artex_swarm_prob": 0.9333,
+        "human_apt_prob": 0.0333,
+        "commodity_botnet_prob": 0.0333,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "High-frequency execution burst (54000.0 hits/hr)"
         ]
       }
     ]
