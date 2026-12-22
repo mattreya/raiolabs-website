@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-22T13:00:11.606144+00:00",
+  "synced_at": "2026-12-22T14:15:03.599922+00:00",
   "source_database": "praetorian_multi_source_intel.db (SQLite3 STIX/MITRE Normalizer)",
   "cost_posture": "$0.00 (Same-Origin Static Snapshot + Local SQLite Aggregator)",
   "cloud_health": {
@@ -63,8 +63,8 @@
         "name": "CISA Known Exploited Vulnerabilities Catalog",
         "category": "Public US Gov / CVE Advisories",
         "license_tier": "Public Domain (CC0 / US Gov)",
-        "vectors_contributed": 1006,
-        "last_polled_at": "2026-12-22T13:00:02Z"
+        "vectors_contributed": 1011,
+        "last_polled_at": "2026-12-22T14:15:02Z"
       },
       {
         "feed_id": "GREYNOISE-COMMUNITY",
@@ -95,8 +95,8 @@
         "name": "SANS Internet Storm Center DShield Sensor Grid",
         "category": "Global Honeypot Port & Protocol Telemetry",
         "license_tier": "Open Community Telemetry",
-        "vectors_contributed": 660,
-        "last_polled_at": "2026-12-22T13:00:03Z"
+        "vectors_contributed": 665,
+        "last_polled_at": "2026-12-22T14:15:02Z"
       },
       {
         "feed_id": "SURICATA-ET-OPEN",
@@ -126,7 +126,7 @@
     }
   },
   "direct_enclave_intrusion_audit": {
-    "checked_at": "2026-12-22T13:00:11.492049+00:00",
+    "checked_at": "2026-12-22T14:15:03.475544+00:00",
     "direct_attacks_total": 0,
     "new_attacks_detected_this_run": 0,
     "enclave_status": "SECURE_ZERO_DIRECT_ATTACKS",
@@ -7745,136 +7745,6 @@
         "last_seen_at": "2026-12-22T01:00:08Z"
       },
       {
-        "observation_id": "obs-b3a962a89c",
-        "signature_name": "KEV-ACTIVE: Mitel MiCollab \u2014 Mitel MiCollab Use of Hard-coded Credentials Vulnerability (CVE-2026-146879)",
-        "attack_type": "exploit",
-        "signature_hash": "b3a962a89c1ec9c38ab0932eed9c6d6edbb9d357a8539eb1ac4373122f8767b7",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Mitel MiCollab)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-mitel-micollab-cve-2026-146879-b3a962",
-        "synthesized_tool_sha256": "b3a962a89c1ec9c38ab0932eed9c6d6edbb9d357a8539eb1ac4373122f8767b7",
-        "rag_profile_id": "praetorian-rag-b3a962a89c",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-19T02:15:02Z",
-        "last_seen_at": "2026-12-22T08:15:29Z"
-      },
-      {
-        "observation_id": "obs-cae49e29d8",
-        "signature_name": "KEV-ACTIVE: Mitel MiCollab and MiVoice \u2014 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability (CVE-2026-146868)",
-        "attack_type": "exploit",
-        "signature_hash": "cae49e29d849824741a8923a0b2fe9c2664e4466d42c2d61cfc78b65a349edb4",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Mitel MiCollab and MiVoice)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-mitel-micollab-and-mivoice-cve-2026-14-cae49e",
-        "synthesized_tool_sha256": "cae49e29d849824741a8923a0b2fe9c2664e4466d42c2d61cfc78b65a349edb4",
-        "rag_profile_id": "praetorian-rag-cae49e29d8",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-19T02:15:02Z",
-        "last_seen_at": "2026-12-22T08:15:29Z"
-      },
-      {
-        "observation_id": "obs-2fb7defddb",
-        "signature_name": "KEV-ACTIVE: Acronis Acronis Backup \u2014 Acronis Backup Improper Authorization Vulnerability (CVE-2026-152070)",
-        "attack_type": "exploit",
-        "signature_hash": "2fb7defddb1486d3d75ad3097dfe3cdc45d6a96e35775e01cf641b82ac434682",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Acronis Acronis Backup)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-acronis-acronis-backup-cve-2026-152070-2fb7de",
-        "synthesized_tool_sha256": "2fb7defddb1486d3d75ad3097dfe3cdc45d6a96e35775e01cf641b82ac434682",
-        "rag_profile_id": "praetorian-rag-2fb7defddb",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-19T01:00:07Z",
-        "last_seen_at": "2026-12-22T13:00:02Z"
-      },
-      {
-        "observation_id": "obs-f639edcae8",
-        "signature_name": "KEV-ACTIVE: Acronis Acronis Backup \u2014 Acronis Backup OS Command Injection Vulnerability (CVE-2026-152079)",
-        "attack_type": "exploit",
-        "signature_hash": "f639edcae85186e51a45305d6f0aed9e73d90aa879f4f57433c2c29e4a10d759",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Acronis Acronis Backup)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-acronis-acronis-backup-cve-2026-152079-f639ed",
-        "synthesized_tool_sha256": "f639edcae85186e51a45305d6f0aed9e73d90aa879f4f57433c2c29e4a10d759",
-        "rag_profile_id": "praetorian-rag-f639edcae8",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-19T01:00:07Z",
-        "last_seen_at": "2026-12-22T13:00:02Z"
-      },
-      {
-        "observation_id": "obs-ff48cbc763",
-        "signature_name": "KEV-ACTIVE: Mitel MiCollab \u2014 Mitel MiCollab OS Command Injection Vulnerability (CVE-2026-146888)",
-        "attack_type": "exploit",
-        "signature_hash": "ff48cbc763102caf4c6bb541ad1146f9a3296a9cef98da6e2b4cea309f5c0468",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Mitel MiCollab)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-mitel-micollab-cve-2026-146888-ff48cb",
-        "synthesized_tool_sha256": "ff48cbc763102caf4c6bb541ad1146f9a3296a9cef98da6e2b4cea309f5c0468",
-        "rag_profile_id": "praetorian-rag-ff48cbc763",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-19T01:00:07Z",
-        "last_seen_at": "2026-12-22T13:00:02Z"
-      },
-      {
         "observation_id": "obs-84a9c2ba75",
         "signature_name": "AUTH-BYPASS: Alpine musl libc crypt() >256-Byte Asterisk Collision (*sshole / CWE-287)",
         "attack_type": "exploit",
@@ -7900,7 +7770,7 @@
         "rag_profile_id": "praetorian-rag-84a9c2ba75",
         "repeat_hits": 15,
         "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-22T13:00:03Z"
+        "last_seen_at": "2026-12-22T14:15:02Z"
       },
       {
         "observation_id": "obs-5dfdefa8d0",
@@ -7925,7 +7795,7 @@
         "rag_profile_id": "praetorian-rag-5dfdefa8d0",
         "repeat_hits": 15,
         "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-22T13:00:03Z"
+        "last_seen_at": "2026-12-22T14:15:02Z"
       },
       {
         "observation_id": "obs-b0022e1ef2",
@@ -7952,7 +7822,137 @@
         "rag_profile_id": "praetorian-rag-b0022e1ef2",
         "repeat_hits": 15,
         "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-22T13:00:03Z"
+        "last_seen_at": "2026-12-22T14:15:02Z"
+      },
+      {
+        "observation_id": "obs-2fb7defddb",
+        "signature_name": "KEV-ACTIVE: Acronis Acronis Backup \u2014 Acronis Backup Improper Authorization Vulnerability (CVE-2026-152070)",
+        "attack_type": "exploit",
+        "signature_hash": "2fb7defddb1486d3d75ad3097dfe3cdc45d6a96e35775e01cf641b82ac434682",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Acronis Acronis Backup)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-acronis-acronis-backup-cve-2026-152070-2fb7de",
+        "synthesized_tool_sha256": "2fb7defddb1486d3d75ad3097dfe3cdc45d6a96e35775e01cf641b82ac434682",
+        "rag_profile_id": "praetorian-rag-2fb7defddb",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-19T01:00:07Z",
+        "last_seen_at": "2026-12-22T14:15:02Z"
+      },
+      {
+        "observation_id": "obs-f639edcae8",
+        "signature_name": "KEV-ACTIVE: Acronis Acronis Backup \u2014 Acronis Backup OS Command Injection Vulnerability (CVE-2026-152079)",
+        "attack_type": "exploit",
+        "signature_hash": "f639edcae85186e51a45305d6f0aed9e73d90aa879f4f57433c2c29e4a10d759",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Acronis Acronis Backup)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-acronis-acronis-backup-cve-2026-152079-f639ed",
+        "synthesized_tool_sha256": "f639edcae85186e51a45305d6f0aed9e73d90aa879f4f57433c2c29e4a10d759",
+        "rag_profile_id": "praetorian-rag-f639edcae8",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-19T01:00:07Z",
+        "last_seen_at": "2026-12-22T14:15:02Z"
+      },
+      {
+        "observation_id": "obs-ff48cbc763",
+        "signature_name": "KEV-ACTIVE: Mitel MiCollab \u2014 Mitel MiCollab OS Command Injection Vulnerability (CVE-2026-146888)",
+        "attack_type": "exploit",
+        "signature_hash": "ff48cbc763102caf4c6bb541ad1146f9a3296a9cef98da6e2b4cea309f5c0468",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Mitel MiCollab)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-mitel-micollab-cve-2026-146888-ff48cb",
+        "synthesized_tool_sha256": "ff48cbc763102caf4c6bb541ad1146f9a3296a9cef98da6e2b4cea309f5c0468",
+        "rag_profile_id": "praetorian-rag-ff48cbc763",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-19T01:00:07Z",
+        "last_seen_at": "2026-12-22T14:15:02Z"
+      },
+      {
+        "observation_id": "obs-b3a962a89c",
+        "signature_name": "KEV-ACTIVE: Mitel MiCollab \u2014 Mitel MiCollab Use of Hard-coded Credentials Vulnerability (CVE-2026-146879)",
+        "attack_type": "exploit",
+        "signature_hash": "b3a962a89c1ec9c38ab0932eed9c6d6edbb9d357a8539eb1ac4373122f8767b7",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Mitel MiCollab)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-mitel-micollab-cve-2026-146879-b3a962",
+        "synthesized_tool_sha256": "b3a962a89c1ec9c38ab0932eed9c6d6edbb9d357a8539eb1ac4373122f8767b7",
+        "rag_profile_id": "praetorian-rag-b3a962a89c",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-19T02:15:02Z",
+        "last_seen_at": "2026-12-22T14:15:02Z"
+      },
+      {
+        "observation_id": "obs-cae49e29d8",
+        "signature_name": "KEV-ACTIVE: Mitel MiCollab and MiVoice \u2014 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability (CVE-2026-146868)",
+        "attack_type": "exploit",
+        "signature_hash": "cae49e29d849824741a8923a0b2fe9c2664e4466d42c2d61cfc78b65a349edb4",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Mitel MiCollab and MiVoice)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-mitel-micollab-and-mivoice-cve-2026-14-cae49e",
+        "synthesized_tool_sha256": "cae49e29d849824741a8923a0b2fe9c2664e4466d42c2d61cfc78b65a349edb4",
+        "rag_profile_id": "praetorian-rag-cae49e29d8",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-19T02:15:02Z",
+        "last_seen_at": "2026-12-22T14:15:02Z"
       },
       {
         "observation_id": "obs-0b91bcc1a1",
@@ -7977,7 +7977,7 @@
         "rag_profile_id": "praetorian-rag-0b91bcc1a1",
         "repeat_hits": 15,
         "first_seen_at": "2026-12-22T13:00:03Z",
-        "last_seen_at": "2026-12-22T13:00:03Z"
+        "last_seen_at": "2026-12-22T14:15:02Z"
       },
       {
         "observation_id": "obs-1be11f0714",
@@ -8002,7 +8002,7 @@
         "rag_profile_id": "praetorian-rag-1be11f0714",
         "repeat_hits": 10,
         "first_seen_at": "2026-12-22T13:00:03Z",
-        "last_seen_at": "2026-12-22T13:00:03Z"
+        "last_seen_at": "2026-12-22T14:15:02Z"
       }
     ]
   },
@@ -9969,7 +9969,7 @@
     },
     "autonomous_swarm_prevalence_pct": 95.8,
     "machine_vs_human_ratio": "294:1",
-    "last_classified_at": "2026-12-22T13:00:11.571049+00:00",
+    "last_classified_at": "2026-12-22T14:15:03.568507+00:00",
     "top_artex_fingerprints": [
       {
         "signature_hash": "ab190a5f1d8e2762dd50014df880ecd8077f9cb7527ff353a8837626ba04983b",
@@ -14769,14 +14769,14 @@
         "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 80/TCP-UDP (128048 hits / 3385 sources)",
         "attack_type": "exploit",
         "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
-        "confidence_score": 93.3,
-        "artex_swarm_prob": 0.9333,
-        "human_apt_prob": 0.0333,
-        "commodity_botnet_prob": 0.0333,
-        "machine_velocity_index": 1.0,
+        "confidence_score": 91.5,
+        "artex_swarm_prob": 0.915,
+        "human_apt_prob": 0.0425,
+        "commodity_botnet_prob": 0.0425,
+        "machine_velocity_index": 0.64,
         "swarm_collision_metric": 0.0,
         "key_indicators": [
-          "High-frequency execution burst (54000.0 hits/hr)"
+          "High-frequency execution burst (12.0 hits/hr)"
         ]
       },
       {
@@ -14784,14 +14784,14 @@
         "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 2222/TCP-UDP (52672 hits / 2289 sources)",
         "attack_type": "exploit",
         "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
-        "confidence_score": 93.3,
-        "artex_swarm_prob": 0.9333,
-        "human_apt_prob": 0.0333,
-        "commodity_botnet_prob": 0.0333,
-        "machine_velocity_index": 1.0,
+        "confidence_score": 52.6,
+        "artex_swarm_prob": 0.5263,
+        "human_apt_prob": 0.4211,
+        "commodity_botnet_prob": 0.0526,
+        "machine_velocity_index": 0.0,
         "swarm_collision_metric": 0.0,
         "key_indicators": [
-          "High-frequency execution burst (36000.0 hits/hr)"
+          "Low-cadence cognitive pacing"
         ]
       }
     ]
