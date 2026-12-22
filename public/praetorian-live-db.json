@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-21T20:15:05.897974+00:00",
+  "synced_at": "2026-12-22T02:15:03.220293+00:00",
   "source_database": "praetorian_multi_source_intel.db (SQLite3 STIX/MITRE Normalizer)",
   "cost_posture": "$0.00 (Same-Origin Static Snapshot + Local SQLite Aggregator)",
   "cloud_health": {
@@ -63,8 +63,8 @@
         "name": "CISA Known Exploited Vulnerabilities Catalog",
         "category": "Public US Gov / CVE Advisories",
         "license_tier": "Public Domain (CC0 / US Gov)",
-        "vectors_contributed": 990,
-        "last_polled_at": "2026-12-21T20:15:04Z"
+        "vectors_contributed": 998,
+        "last_polled_at": "2026-12-22T02:15:01Z"
       },
       {
         "feed_id": "GREYNOISE-COMMUNITY",
@@ -109,7 +109,7 @@
     ]
   },
   "stack_vulnerability_audit": {
-    "last_scan_timestamp": "2026-12-21T13:00:04.187296+00:00",
+    "last_scan_timestamp": "2026-12-22T01:00:01.287395+00:00",
     "alpine_release": "3.22.7",
     "alpine_packages_scanned": 10,
     "alpine_unpatched_cves": 18,
@@ -126,7 +126,7 @@
     }
   },
   "direct_enclave_intrusion_audit": {
-    "checked_at": "2026-12-21T20:15:05.753363+00:00",
+    "checked_at": "2026-12-22T02:15:03.090393+00:00",
     "direct_attacks_total": 0,
     "new_attacks_detected_this_run": 0,
     "enclave_status": "SECURE_ZERO_DIRECT_ATTACKS",
@@ -7372,7 +7372,7 @@
         "rag_profile_id": "praetorian-rag-a49db661a1",
         "repeat_hits": 1,
         "first_seen_at": "2026-11-24T01:00:20Z",
-        "last_seen_at": "2026-12-21T01:00:07Z"
+        "last_seen_at": "2026-12-22T01:00:08Z"
       },
       {
         "observation_id": "obs-811938ea10",
@@ -7397,7 +7397,7 @@
         "rag_profile_id": "praetorian-rag-811938ea10",
         "repeat_hits": 1,
         "first_seen_at": "2026-11-24T01:00:20Z",
-        "last_seen_at": "2026-12-21T01:00:07Z"
+        "last_seen_at": "2026-12-22T01:00:08Z"
       },
       {
         "observation_id": "obs-387f9ed433",
@@ -7422,7 +7422,7 @@
         "rag_profile_id": "praetorian-rag-387f9ed433",
         "repeat_hits": 1,
         "first_seen_at": "2026-11-24T01:00:20Z",
-        "last_seen_at": "2026-12-21T01:00:07Z"
+        "last_seen_at": "2026-12-22T01:00:08Z"
       },
       {
         "observation_id": "obs-3866f75142",
@@ -7447,7 +7447,7 @@
         "rag_profile_id": "praetorian-rag-3866f75142",
         "repeat_hits": 1,
         "first_seen_at": "2026-11-24T01:00:20Z",
-        "last_seen_at": "2026-12-21T01:00:07Z"
+        "last_seen_at": "2026-12-22T01:00:08Z"
       },
       {
         "observation_id": "obs-63b19df5f2",
@@ -7472,7 +7472,7 @@
         "rag_profile_id": "praetorian-rag-63b19df5f2",
         "repeat_hits": 1,
         "first_seen_at": "2026-11-24T01:00:20Z",
-        "last_seen_at": "2026-12-21T01:00:07Z"
+        "last_seen_at": "2026-12-22T01:00:08Z"
       },
       {
         "observation_id": "obs-8fd5bab2e0",
@@ -7497,7 +7497,7 @@
         "rag_profile_id": "praetorian-rag-8fd5bab2e0",
         "repeat_hits": 1,
         "first_seen_at": "2026-11-25T13:00:19Z",
-        "last_seen_at": "2026-12-21T01:00:07Z"
+        "last_seen_at": "2026-12-22T01:00:08Z"
       },
       {
         "observation_id": "obs-579eb8fa04",
@@ -7522,7 +7522,7 @@
         "rag_profile_id": "praetorian-rag-579eb8fa04",
         "repeat_hits": 1,
         "first_seen_at": "2026-11-25T13:00:19Z",
-        "last_seen_at": "2026-12-21T01:00:07Z"
+        "last_seen_at": "2026-12-22T01:00:08Z"
       },
       {
         "observation_id": "obs-2c49ea7568",
@@ -7547,7 +7547,7 @@
         "rag_profile_id": "praetorian-rag-2c49ea7568",
         "repeat_hits": 1,
         "first_seen_at": "2026-12-02T01:00:05Z",
-        "last_seen_at": "2026-12-21T01:00:07Z"
+        "last_seen_at": "2026-12-22T01:00:08Z"
       },
       {
         "observation_id": "obs-564daea8e6",
@@ -7572,7 +7572,7 @@
         "rag_profile_id": "praetorian-rag-564daea8e6",
         "repeat_hits": 1,
         "first_seen_at": "2026-12-02T01:00:05Z",
-        "last_seen_at": "2026-12-21T01:00:07Z"
+        "last_seen_at": "2026-12-22T01:00:08Z"
       },
       {
         "observation_id": "obs-18f76d79a9",
@@ -7597,7 +7597,7 @@
         "rag_profile_id": "praetorian-rag-18f76d79a9",
         "repeat_hits": 1,
         "first_seen_at": "2026-12-02T01:00:05Z",
-        "last_seen_at": "2026-12-21T01:00:07Z"
+        "last_seen_at": "2026-12-22T01:00:08Z"
       },
       {
         "observation_id": "obs-86980ee57a",
@@ -7622,7 +7622,7 @@
         "rag_profile_id": "praetorian-rag-86980ee57a",
         "repeat_hits": 1,
         "first_seen_at": "2026-12-02T01:00:05Z",
-        "last_seen_at": "2026-12-21T01:00:07Z"
+        "last_seen_at": "2026-12-22T01:00:08Z"
       },
       {
         "observation_id": "obs-fa33bde945",
@@ -7647,7 +7647,7 @@
         "rag_profile_id": "praetorian-rag-fa33bde945",
         "repeat_hits": 1,
         "first_seen_at": "2026-12-02T13:00:10Z",
-        "last_seen_at": "2026-12-21T01:00:07Z"
+        "last_seen_at": "2026-12-22T01:00:08Z"
       },
       {
         "observation_id": "obs-da51115d78",
@@ -7672,7 +7672,7 @@
         "rag_profile_id": "praetorian-rag-da51115d78",
         "repeat_hits": 1,
         "first_seen_at": "2026-12-02T13:00:10Z",
-        "last_seen_at": "2026-12-21T01:00:07Z"
+        "last_seen_at": "2026-12-22T01:00:08Z"
       },
       {
         "observation_id": "obs-30eba57d96",
@@ -7697,7 +7697,7 @@
         "rag_profile_id": "praetorian-rag-30eba57d96",
         "repeat_hits": 1,
         "first_seen_at": "2026-12-19T01:00:07Z",
-        "last_seen_at": "2026-12-21T01:00:07Z"
+        "last_seen_at": "2026-12-22T01:00:08Z"
       },
       {
         "observation_id": "obs-ab4c4e0101",
@@ -7722,7 +7722,7 @@
         "rag_profile_id": "praetorian-rag-ab4c4e0101",
         "repeat_hits": 1,
         "first_seen_at": "2026-12-19T01:00:07Z",
-        "last_seen_at": "2026-12-21T01:00:07Z"
+        "last_seen_at": "2026-12-22T01:00:08Z"
       },
       {
         "observation_id": "obs-ae0a670dac",
@@ -7747,7 +7747,7 @@
         "rag_profile_id": "praetorian-rag-ae0a670dac",
         "repeat_hits": 1,
         "first_seen_at": "2026-12-19T01:00:07Z",
-        "last_seen_at": "2026-12-21T01:00:07Z"
+        "last_seen_at": "2026-12-22T01:00:08Z"
       },
       {
         "observation_id": "obs-dbbddf40bf",
@@ -7772,7 +7772,7 @@
         "rag_profile_id": "praetorian-rag-dbbddf40bf",
         "repeat_hits": 1,
         "first_seen_at": "2026-12-19T01:00:07Z",
-        "last_seen_at": "2026-12-21T01:00:07Z"
+        "last_seen_at": "2026-12-22T01:00:08Z"
       },
       {
         "observation_id": "obs-ebb7689758",
@@ -7797,7 +7797,7 @@
         "rag_profile_id": "praetorian-rag-ebb7689758",
         "repeat_hits": 1,
         "first_seen_at": "2026-12-19T01:00:07Z",
-        "last_seen_at": "2026-12-21T01:00:07Z"
+        "last_seen_at": "2026-12-22T01:00:08Z"
       },
       {
         "observation_id": "obs-8f348875fe",
@@ -7822,7 +7822,7 @@
         "rag_profile_id": "praetorian-rag-8f348875fe",
         "repeat_hits": 1,
         "first_seen_at": "2026-12-19T01:00:07Z",
-        "last_seen_at": "2026-12-21T01:00:07Z"
+        "last_seen_at": "2026-12-22T01:00:08Z"
       },
       {
         "observation_id": "obs-2fb7defddb",
@@ -7848,7 +7848,7 @@
         "rag_profile_id": "praetorian-rag-2fb7defddb",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-19T01:00:07Z",
-        "last_seen_at": "2026-12-21T20:15:01Z"
+        "last_seen_at": "2026-12-22T02:15:01Z"
       },
       {
         "observation_id": "obs-f639edcae8",
@@ -7874,7 +7874,7 @@
         "rag_profile_id": "praetorian-rag-f639edcae8",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-19T01:00:07Z",
-        "last_seen_at": "2026-12-21T20:15:01Z"
+        "last_seen_at": "2026-12-22T02:15:01Z"
       },
       {
         "observation_id": "obs-ff48cbc763",
@@ -7900,7 +7900,7 @@
         "rag_profile_id": "praetorian-rag-ff48cbc763",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-19T01:00:07Z",
-        "last_seen_at": "2026-12-21T20:15:01Z"
+        "last_seen_at": "2026-12-22T02:15:01Z"
       },
       {
         "observation_id": "obs-b3a962a89c",
@@ -7926,7 +7926,7 @@
         "rag_profile_id": "praetorian-rag-b3a962a89c",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-19T02:15:02Z",
-        "last_seen_at": "2026-12-21T20:15:01Z"
+        "last_seen_at": "2026-12-22T02:15:01Z"
       },
       {
         "observation_id": "obs-cae49e29d8",
@@ -7952,7 +7952,7 @@
         "rag_profile_id": "praetorian-rag-cae49e29d8",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-19T02:15:02Z",
-        "last_seen_at": "2026-12-21T20:15:01Z"
+        "last_seen_at": "2026-12-22T02:15:01Z"
       }
     ]
   },
@@ -9919,7 +9919,7 @@
     },
     "autonomous_swarm_prevalence_pct": 95.7,
     "machine_vs_human_ratio": "292:1",
-    "last_classified_at": "2026-12-21T20:15:05.860578+00:00",
+    "last_classified_at": "2026-12-22T02:15:03.187060+00:00",
     "top_artex_fingerprints": [
       {
         "signature_hash": "ab190a5f1d8e2762dd50014df880ecd8077f9cb7527ff353a8837626ba04983b",
