@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-23T08:15:03.911473+00:00",
+  "synced_at": "2026-12-23T13:00:15.605663+00:00",
   "source_database": "praetorian_multi_source_intel.db (SQLite3 STIX/MITRE Normalizer)",
   "cost_posture": "$0.00 (Same-Origin Static Snapshot + Local SQLite Aggregator)",
   "cloud_health": {
@@ -63,8 +63,8 @@
         "name": "CISA Known Exploited Vulnerabilities Catalog",
         "category": "Public US Gov / CVE Advisories",
         "license_tier": "Public Domain (CC0 / US Gov)",
-        "vectors_contributed": 1029,
-        "last_polled_at": "2026-12-23T08:15:02Z"
+        "vectors_contributed": 1032,
+        "last_polled_at": "2026-12-23T13:00:01Z"
       },
       {
         "feed_id": "GREYNOISE-COMMUNITY",
@@ -109,7 +109,7 @@
     ]
   },
   "stack_vulnerability_audit": {
-    "last_scan_timestamp": "2026-12-23T01:00:01.993238+00:00",
+    "last_scan_timestamp": "2026-12-23T13:00:04.563809+00:00",
     "alpine_release": "3.22.7",
     "alpine_packages_scanned": 10,
     "alpine_unpatched_cves": 18,
@@ -126,7 +126,7 @@
     }
   },
   "direct_enclave_intrusion_audit": {
-    "checked_at": "2026-12-23T08:15:03.815210+00:00",
+    "checked_at": "2026-12-23T13:00:15.473574+00:00",
     "direct_attacks_total": 0,
     "new_attacks_detected_this_run": 0,
     "enclave_status": "SECURE_ZERO_DIRECT_ATTACKS",
@@ -7977,32 +7977,6 @@
         "last_seen_at": "2026-12-23T01:00:07Z"
       },
       {
-        "observation_id": "obs-2fb7defddb",
-        "signature_name": "KEV-ACTIVE: Acronis Acronis Backup \u2014 Acronis Backup Improper Authorization Vulnerability (CVE-2026-152070)",
-        "attack_type": "exploit",
-        "signature_hash": "2fb7defddb1486d3d75ad3097dfe3cdc45d6a96e35775e01cf641b82ac434682",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Acronis Acronis Backup)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-acronis-acronis-backup-cve-2026-152070-2fb7de",
-        "synthesized_tool_sha256": "2fb7defddb1486d3d75ad3097dfe3cdc45d6a96e35775e01cf641b82ac434682",
-        "rag_profile_id": "praetorian-rag-2fb7defddb",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-19T01:00:07Z",
-        "last_seen_at": "2026-12-23T08:15:02Z"
-      },
-      {
         "observation_id": "obs-f639edcae8",
         "signature_name": "KEV-ACTIVE: Acronis Acronis Backup \u2014 Acronis Backup OS Command Injection Vulnerability (CVE-2026-152079)",
         "attack_type": "exploit",
@@ -8055,6 +8029,32 @@
         "last_seen_at": "2026-12-23T08:15:02Z"
       },
       {
+        "observation_id": "obs-2fb7defddb",
+        "signature_name": "KEV-ACTIVE: Acronis Acronis Backup \u2014 Acronis Backup Improper Authorization Vulnerability (CVE-2026-152070)",
+        "attack_type": "exploit",
+        "signature_hash": "2fb7defddb1486d3d75ad3097dfe3cdc45d6a96e35775e01cf641b82ac434682",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Acronis Acronis Backup)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-acronis-acronis-backup-cve-2026-152070-2fb7de",
+        "synthesized_tool_sha256": "2fb7defddb1486d3d75ad3097dfe3cdc45d6a96e35775e01cf641b82ac434682",
+        "rag_profile_id": "praetorian-rag-2fb7defddb",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-19T01:00:07Z",
+        "last_seen_at": "2026-12-23T13:00:01Z"
+      },
+      {
         "observation_id": "obs-d60d3253d0",
         "signature_name": "KEV-ACTIVE: ServiceNow ServiceNow AI Platform \u2014 ServiceNow AI Platform Unsafe Reflection Vulnerability (CVE-2026-138442)",
         "attack_type": "exploit",
@@ -8078,7 +8078,7 @@
         "rag_profile_id": "praetorian-rag-d60d3253d0",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-22T20:15:01Z",
-        "last_seen_at": "2026-12-23T08:15:02Z"
+        "last_seen_at": "2026-12-23T13:00:01Z"
       },
       {
         "observation_id": "obs-0755484195",
@@ -8104,7 +8104,7 @@
         "rag_profile_id": "praetorian-rag-0755484195",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-22T20:15:01Z",
-        "last_seen_at": "2026-12-23T08:15:02Z"
+        "last_seen_at": "2026-12-23T13:00:01Z"
       }
     ]
   },
@@ -10107,7 +10107,7 @@
     },
     "autonomous_swarm_prevalence_pct": 95.8,
     "machine_vs_human_ratio": "298:1",
-    "last_classified_at": "2026-12-23T08:15:03.878928+00:00",
+    "last_classified_at": "2026-12-23T13:00:15.544687+00:00",
     "top_artex_fingerprints": [
       {
         "signature_hash": "ab190a5f1d8e2762dd50014df880ecd8077f9cb7527ff353a8837626ba04983b",
