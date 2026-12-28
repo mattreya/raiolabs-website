@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-28T14:15:03.841660+00:00",
+  "synced_at": "2026-12-28T20:15:03.443397+00:00",
   "source_database": "praetorian_multi_source_intel.db (SQLite3 STIX/MITRE Normalizer)",
   "cost_posture": "$0.00 (Same-Origin Static Snapshot + Local SQLite Aggregator)",
   "cloud_health": {
@@ -14,12 +14,12 @@
     "soul_sha256_enforced": "ad866445f67a56c9f8d8f14e43d8098fd5a83dc10d680bbb671a0f4d57bae08c",
     "daily_requests_used": 9,
     "daily_request_hard_cap": 5000,
-    "indexed_threat_docs": 334,
+    "indexed_threat_docs": 337,
     "submitted_tools_count": 2,
     "submitted_reports_count": 0,
     "recorded_sessions_count": 0,
-    "threatmap_unique_profiles_count": 325,
-    "threatmap_deduplicated_repeats": 2649,
+    "threatmap_unique_profiles_count": 328,
+    "threatmap_deduplicated_repeats": 2658,
     "mcp_tools_available": [
       "query_blackhat_intel",
       "get_countermeasure_playbook",
@@ -63,8 +63,8 @@
         "name": "CISA Known Exploited Vulnerabilities Catalog",
         "category": "Public US Gov / CVE Advisories",
         "license_tier": "Public Domain (CC0 / US Gov)",
-        "vectors_contributed": 1167,
-        "last_polled_at": "2026-12-28T14:15:02Z"
+        "vectors_contributed": 1172,
+        "last_polled_at": "2026-12-28T20:15:01Z"
       },
       {
         "feed_id": "GREYNOISE-COMMUNITY",
@@ -126,7 +126,7 @@
     }
   },
   "direct_enclave_intrusion_audit": {
-    "checked_at": "2026-12-28T14:15:03.693267+00:00",
+    "checked_at": "2026-12-28T20:15:03.294445+00:00",
     "direct_attacks_total": 0,
     "new_attacks_detected_this_run": 0,
     "enclave_status": "SECURE_ZERO_DIRECT_ATTACKS",
@@ -138,7 +138,7 @@
     "track_a_zero_day_enclave": {
       "category_name": "Track A: Pre-KEV Triage & Safe Harbor CVD Enclave",
       "status": "ACTIVE_SAFE_HARBOR_EMBARGO",
-      "total_zero_day_vectors_intercepted_today": 277,
+      "total_zero_day_vectors_intercepted_today": 280,
       "disclosure_policy": "STRICT NON-DISCLOSURE EMBARGO (RFC 9116 / DoD Directive 20-01) \u2014 Zero sensitive vulnerability disclosures, PoCs, or payloads publicly disclosed",
       "designated_intake": "Authorized Coordinated Vulnerability Disclosure (CVD) & Vendor Bug Bounty Portals",
       "mitigation_guard_status": "Auto-Synthesized Virtual Patch Deployed (eBPF / NetFilter Wire Filters)"
@@ -225,8 +225,8 @@
     }
   },
   "threatmap_observations": {
-    "unique_count": 325,
-    "deduplicated_repeat_count": 2649,
+    "unique_count": 328,
+    "deduplicated_repeat_count": 2658,
     "observations": [
       {
         "observation_id": "obs-59212b1009",
@@ -8357,58 +8357,6 @@
         "last_seen_at": "2026-12-28T14:15:02Z"
       },
       {
-        "observation_id": "obs-8bc4b18fd8",
-        "signature_name": "KEV-ACTIVE: Quantum CatDV \u2014 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability (CVE-2026-156442)",
-        "attack_type": "exploit",
-        "signature_hash": "8bc4b18fd823dd7fdca3e6b3078e0698b3729dae90aa99c7218ecad1ecd8c585",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Quantum CatDV)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-quantum-catdv-cve-2026-156442-8bc4b1",
-        "synthesized_tool_sha256": "8bc4b18fd823dd7fdca3e6b3078e0698b3729dae90aa99c7218ecad1ecd8c585",
-        "rag_profile_id": "praetorian-rag-8bc4b18fd8",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-23T20:15:02Z",
-        "last_seen_at": "2026-12-28T14:15:02Z"
-      },
-      {
-        "observation_id": "obs-aeef6a16ef",
-        "signature_name": "KEV-ACTIVE: Quantum CatDV \u2014 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability (CVE-2026-156441)",
-        "attack_type": "exploit",
-        "signature_hash": "aeef6a16ef99913cfc6a9a935acdf6217a602947f3d3bbf2a32ea18aecf2f31f",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Quantum CatDV)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-quantum-catdv-cve-2026-156441-aeef6a",
-        "synthesized_tool_sha256": "aeef6a16ef99913cfc6a9a935acdf6217a602947f3d3bbf2a32ea18aecf2f31f",
-        "rag_profile_id": "praetorian-rag-aeef6a16ef",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-23T20:15:02Z",
-        "last_seen_at": "2026-12-28T14:15:02Z"
-      },
-      {
         "observation_id": "obs-78d65c0471",
         "signature_name": "KEV-ACTIVE: Six Apart Movable Type \u2014 Six Apart Movable Type OS Command Injection Vulnerability (CVE-2026-125615)",
         "attack_type": "exploit",
@@ -8459,11 +8407,141 @@
         "repeat_hits": 4,
         "first_seen_at": "2026-12-23T20:15:02Z",
         "last_seen_at": "2026-12-28T14:15:02Z"
+      },
+      {
+        "observation_id": "obs-8bc4b18fd8",
+        "signature_name": "KEV-ACTIVE: Quantum CatDV \u2014 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability (CVE-2026-156442)",
+        "attack_type": "exploit",
+        "signature_hash": "8bc4b18fd823dd7fdca3e6b3078e0698b3729dae90aa99c7218ecad1ecd8c585",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Quantum CatDV)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-quantum-catdv-cve-2026-156442-8bc4b1",
+        "synthesized_tool_sha256": "8bc4b18fd823dd7fdca3e6b3078e0698b3729dae90aa99c7218ecad1ecd8c585",
+        "rag_profile_id": "praetorian-rag-8bc4b18fd8",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-23T20:15:02Z",
+        "last_seen_at": "2026-12-28T20:15:01Z"
+      },
+      {
+        "observation_id": "obs-aeef6a16ef",
+        "signature_name": "KEV-ACTIVE: Quantum CatDV \u2014 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability (CVE-2026-156441)",
+        "attack_type": "exploit",
+        "signature_hash": "aeef6a16ef99913cfc6a9a935acdf6217a602947f3d3bbf2a32ea18aecf2f31f",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Quantum CatDV)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-quantum-catdv-cve-2026-156441-aeef6a",
+        "synthesized_tool_sha256": "aeef6a16ef99913cfc6a9a935acdf6217a602947f3d3bbf2a32ea18aecf2f31f",
+        "rag_profile_id": "praetorian-rag-aeef6a16ef",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-23T20:15:02Z",
+        "last_seen_at": "2026-12-28T20:15:01Z"
+      },
+      {
+        "observation_id": "obs-a2aefa9f6f",
+        "signature_name": "KEV-ACTIVE: SonicWall SMA1000 Appliances \u2014 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-152654)",
+        "attack_type": "exploit",
+        "signature_hash": "a2aefa9f6f2e829cfff41ee6a377dc13c113d0d49206548320906bdeb955a4d6",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (SonicWall SMA1000 Appliances)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-sonicwall-sma1000-appliances-cve-2026--a2aefa",
+        "synthesized_tool_sha256": "a2aefa9f6f2e829cfff41ee6a377dc13c113d0d49206548320906bdeb955a4d6",
+        "rag_profile_id": "praetorian-rag-a2aefa9f6f",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-28T20:15:01Z",
+        "last_seen_at": "2026-12-28T20:15:01Z"
+      },
+      {
+        "observation_id": "obs-f0e3a7bd63",
+        "signature_name": "KEV-ACTIVE: Six Apart Movable Type \u2014 Six Apart Movable Type Code Injection Vulnerability (CVE-2026-139968)",
+        "attack_type": "exploit",
+        "signature_hash": "f0e3a7bd6347a59ab15fbbce5b6b77fe56950bf47d6ce1765cb393660e7800cc",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Six Apart Movable Type)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-six-apart-movable-type-cve-2026-139968-f0e3a7",
+        "synthesized_tool_sha256": "f0e3a7bd6347a59ab15fbbce5b6b77fe56950bf47d6ce1765cb393660e7800cc",
+        "rag_profile_id": "praetorian-rag-f0e3a7bd63",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-28T20:15:01Z",
+        "last_seen_at": "2026-12-28T20:15:01Z"
+      },
+      {
+        "observation_id": "obs-31bc05aa99",
+        "signature_name": "KEV-ACTIVE: Rocket Software Rocket Terminal Emulator \u2014 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability (CVE-2026-155261)",
+        "attack_type": "exploit",
+        "signature_hash": "31bc05aa99b9ed0e73abe11c78d45808fd72f4e6d8e02c0d04f9e2a310078909",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Rocket Software Rocket Terminal Emulator)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-rocket-software-rocket-terminal-emulat-31bc05",
+        "synthesized_tool_sha256": "31bc05aa99b9ed0e73abe11c78d45808fd72f4e6d8e02c0d04f9e2a310078909",
+        "rag_profile_id": "praetorian-rag-31bc05aa99",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-28T20:15:01Z",
+        "last_seen_at": "2026-12-28T20:15:01Z"
       }
     ]
   },
   "synthesized_tools": {
-    "count": 117,
+    "count": 120,
     "tools": [
       {
         "tool_id": "sentinel-auto-http-directory-traversal-etc-shadow-probe-ab190a",
@@ -10518,22 +10596,76 @@
         "synthesized_at": "2026-12-23T20:15:02Z",
         "description": "Autonomously synthesized by Praetorian Swarm across multi-source feeds to neutralize: KEV-ACTIVE: Six Apart Movable Type \u2014 Six Apart Movable Type Observable Discrepancy Vulnerability (CVE-2026-144980)",
         "script_preview": "#!/bin/sh\n# Praetorian Autonomous MCP Guard: sentinel-auto-kev-six-apart-movable-type-cve-2026-144980-e787e0\n# Target Vector: KEV-ACTIVE: Six Apart Movable Type \u2014 Six Apart Movable Type Observable Discrepancy Vulnerability (CVE-2026-144980)\n# Attestation SHA-256: e787e0cf04a4ba7b8ffe971e1b05bacf\nlogger -t praetorian-mcp 'Enforcing deterministic guard sentinel-auto-kev-six-apart-movable-type-cve-2026-144980-e787e0'\n"
+      },
+      {
+        "tool_id": "sentinel-auto-kev-sonicwall-sma1000-appliances-cve-2026--a2aefa",
+        "target_attack": "KEV-ACTIVE: SonicWall SMA1000 Appliances \u2014 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-152654)",
+        "attack_type": "exploit",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (SonicWall SMA1000 Appliances)",
+        "sha256_receipt": "a2aefa9f6f2e829cfff41ee6a377dc13c113d0d49206548320906bdeb955a4d6",
+        "rag_profile_id": "praetorian-rag-a2aefa9f6f",
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "synthesized_at": "2026-12-28T20:15:01Z",
+        "description": "Autonomously synthesized by Praetorian Swarm across multi-source feeds to neutralize: KEV-ACTIVE: SonicWall SMA1000 Appliances \u2014 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-152654)",
+        "script_preview": "#!/bin/sh\n# Praetorian Autonomous MCP Guard: sentinel-auto-kev-sonicwall-sma1000-appliances-cve-2026--a2aefa\n# Target Vector: KEV-ACTIVE: SonicWall SMA1000 Appliances \u2014 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-152654)\n# Attestation SHA-256: a2aefa9f6f2e829cfff41ee6a377dc13\nlogger -t praetorian-mcp 'Enforcing deterministic guard sentinel-auto-kev-sonicwall-sma1000-appliances-cve-2026--a2aefa'\n"
+      },
+      {
+        "tool_id": "sentinel-auto-kev-six-apart-movable-type-cve-2026-139968-f0e3a7",
+        "target_attack": "KEV-ACTIVE: Six Apart Movable Type \u2014 Six Apart Movable Type Code Injection Vulnerability (CVE-2026-139968)",
+        "attack_type": "exploit",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Six Apart Movable Type)",
+        "sha256_receipt": "f0e3a7bd6347a59ab15fbbce5b6b77fe56950bf47d6ce1765cb393660e7800cc",
+        "rag_profile_id": "praetorian-rag-f0e3a7bd63",
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "synthesized_at": "2026-12-28T20:15:01Z",
+        "description": "Autonomously synthesized by Praetorian Swarm across multi-source feeds to neutralize: KEV-ACTIVE: Six Apart Movable Type \u2014 Six Apart Movable Type Code Injection Vulnerability (CVE-2026-139968)",
+        "script_preview": "#!/bin/sh\n# Praetorian Autonomous MCP Guard: sentinel-auto-kev-six-apart-movable-type-cve-2026-139968-f0e3a7\n# Target Vector: KEV-ACTIVE: Six Apart Movable Type \u2014 Six Apart Movable Type Code Injection Vulnerability (CVE-2026-139968)\n# Attestation SHA-256: f0e3a7bd6347a59ab15fbbce5b6b77fe\nlogger -t praetorian-mcp 'Enforcing deterministic guard sentinel-auto-kev-six-apart-movable-type-cve-2026-139968-f0e3a7'\n"
+      },
+      {
+        "tool_id": "sentinel-auto-kev-rocket-software-rocket-terminal-emulat-31bc05",
+        "target_attack": "KEV-ACTIVE: Rocket Software Rocket Terminal Emulator \u2014 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability (CVE-2026-155261)",
+        "attack_type": "exploit",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Rocket Software Rocket Terminal Emulator)",
+        "sha256_receipt": "31bc05aa99b9ed0e73abe11c78d45808fd72f4e6d8e02c0d04f9e2a310078909",
+        "rag_profile_id": "praetorian-rag-31bc05aa99",
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "synthesized_at": "2026-12-28T20:15:01Z",
+        "description": "Autonomously synthesized by Praetorian Swarm across multi-source feeds to neutralize: KEV-ACTIVE: Rocket Software Rocket Terminal Emulator \u2014 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability (CVE-2026-155261)",
+        "script_preview": "#!/bin/sh\n# Praetorian Autonomous MCP Guard: sentinel-auto-kev-rocket-software-rocket-terminal-emulat-31bc05\n# Target Vector: KEV-ACTIVE: Rocket Software Rocket Terminal Emulator \u2014 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability (CVE-2026-155261)\n# Attestation SHA-256: 31bc05aa99b9ed0e73abe11c78d45808\nlogger -t praetorian-mcp 'Enforcing deterministic guard sentinel-auto-kev-rocket-software-rocket-terminal-emulat-31bc05'\n"
       }
     ]
   },
   "artex_attribution_analytics": {
     "fbi_flash_bulletin": "FLASH-20261113-001 (Threat Overview of ARTEX Autonomous Penetration Testing Framework)",
-    "evaluated_threat_vectors_count": 325,
+    "evaluated_threat_vectors_count": 328,
     "breakdown": {
-      "AUTONOMOUS_SWARM_ARTEX": 312,
+      "AUTONOMOUS_SWARM_ARTEX": 315,
       "HUMAN_NATION_STATE_APT": 1,
       "COMMODITY_BOTNET_AUTOMATION": 9,
       "HYBRID_AGENTIC_PIPELINE": 0,
       "UNCLASSIFIED_HEURISTIC": 3
     },
     "autonomous_swarm_prevalence_pct": 96.0,
-    "machine_vs_human_ratio": "312:1",
-    "last_classified_at": "2026-12-28T14:15:03.806322+00:00",
+    "machine_vs_human_ratio": "315:1",
+    "last_classified_at": "2026-12-28T20:15:03.409427+00:00",
     "top_artex_fingerprints": [
       {
         "signature_hash": "ab190a5f1d8e2762dd50014df880ecd8077f9cb7527ff353a8837626ba04983b",
@@ -15632,6 +15764,54 @@
         "swarm_collision_metric": 0.0,
         "key_indicators": [
           "Low-cadence cognitive pacing"
+        ]
+      },
+      {
+        "signature_hash": "a2aefa9f6f2e829cfff41ee6a377dc13c113d0d49206548320906bdeb955a4d6",
+        "canonical_name": "KEV-ACTIVE: SonicWall SMA1000 Appliances \u2014 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-152654)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 95.8,
+        "artex_swarm_prob": 0.9583,
+        "human_apt_prob": 0.0208,
+        "commodity_botnet_prob": 0.0208,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
+          "High-frequency execution burst (14400.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "f0e3a7bd6347a59ab15fbbce5b6b77fe56950bf47d6ce1765cb393660e7800cc",
+        "canonical_name": "KEV-ACTIVE: Six Apart Movable Type \u2014 Six Apart Movable Type Code Injection Vulnerability (CVE-2026-139968)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 95.8,
+        "artex_swarm_prob": 0.9583,
+        "human_apt_prob": 0.0208,
+        "commodity_botnet_prob": 0.0208,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
+          "High-frequency execution burst (14400.0 hits/hr)"
+        ]
+      },
+      {
+        "signature_hash": "31bc05aa99b9ed0e73abe11c78d45808fd72f4e6d8e02c0d04f9e2a310078909",
+        "canonical_name": "KEV-ACTIVE: Rocket Software Rocket Terminal Emulator \u2014 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability (CVE-2026-155261)",
+        "attack_type": "exploit",
+        "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
+        "confidence_score": 95.8,
+        "artex_swarm_prob": 0.9583,
+        "human_apt_prob": 0.0208,
+        "commodity_botnet_prob": 0.0208,
+        "machine_velocity_index": 1.0,
+        "swarm_collision_metric": 0.0,
+        "key_indicators": [
+          "ARTEX TTP T1190 (Exploit Public-Facing Application (Peripheral Breadth))",
+          "High-frequency execution burst (14400.0 hits/hr)"
         ]
       }
     ]
