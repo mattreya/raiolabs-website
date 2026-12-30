@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-30T13:00:14.293480+00:00",
+  "synced_at": "2026-12-30T14:15:03.488597+00:00",
   "source_database": "praetorian_multi_source_intel.db (SQLite3 STIX/MITRE Normalizer)",
   "cost_posture": "$0.00 (Same-Origin Static Snapshot + Local SQLite Aggregator)",
   "cloud_health": {
@@ -63,8 +63,8 @@
         "name": "CISA Known Exploited Vulnerabilities Catalog",
         "category": "Public US Gov / CVE Advisories",
         "license_tier": "Public Domain (CC0 / US Gov)",
-        "vectors_contributed": 1214,
-        "last_polled_at": "2026-12-30T13:00:01Z"
+        "vectors_contributed": 1219,
+        "last_polled_at": "2026-12-30T14:15:01Z"
       },
       {
         "feed_id": "GREYNOISE-COMMUNITY",
@@ -95,8 +95,8 @@
         "name": "SANS Internet Storm Center DShield Sensor Grid",
         "category": "Global Honeypot Port & Protocol Telemetry",
         "license_tier": "Open Community Telemetry",
-        "vectors_contributed": 728,
-        "last_polled_at": "2026-12-30T13:00:02Z"
+        "vectors_contributed": 733,
+        "last_polled_at": "2026-12-30T14:15:02Z"
       },
       {
         "feed_id": "SURICATA-ET-OPEN",
@@ -126,7 +126,7 @@
     }
   },
   "direct_enclave_intrusion_audit": {
-    "checked_at": "2026-12-30T13:00:14.191997+00:00",
+    "checked_at": "2026-12-30T14:15:03.351429+00:00",
     "direct_attacks_total": 0,
     "new_attacks_detected_this_run": 0,
     "enclave_status": "SECURE_ZERO_DIRECT_ATTACKS",
@@ -8532,33 +8532,7 @@
         "rag_profile_id": "praetorian-rag-a2aefa9f6f",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-28T20:15:01Z",
-        "last_seen_at": "2026-12-30T08:15:03Z"
-      },
-      {
-        "observation_id": "obs-bccf34c320",
-        "signature_name": "KEV-ACTIVE: CAREL boss Supervisors \u2014 CAREL boss Supervisors Use of Weak Credentials Vulnerability (CVE-2026-149358)",
-        "attack_type": "exploit",
-        "signature_hash": "bccf34c320b66d1ed70fafb66ede1d912140b2bd3282c47b4e506602216ddc70",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (CAREL boss Supervisors)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-carel-boss-supervisors-cve-2026-149358-bccf34",
-        "synthesized_tool_sha256": "bccf34c320b66d1ed70fafb66ede1d912140b2bd3282c47b4e506602216ddc70",
-        "rag_profile_id": "praetorian-rag-bccf34c320",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-29T20:15:02Z",
-        "last_seen_at": "2026-12-30T08:15:03Z"
+        "last_seen_at": "2026-12-30T14:15:01Z"
       },
       {
         "observation_id": "obs-bede9cd49e",
@@ -8584,7 +8558,7 @@
         "rag_profile_id": "praetorian-rag-bede9cd49e",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-29T20:15:02Z",
-        "last_seen_at": "2026-12-30T13:00:01Z"
+        "last_seen_at": "2026-12-30T14:15:01Z"
       },
       {
         "observation_id": "obs-d1364ace04",
@@ -8610,7 +8584,7 @@
         "rag_profile_id": "praetorian-rag-d1364ace04",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-29T20:15:02Z",
-        "last_seen_at": "2026-12-30T13:00:01Z"
+        "last_seen_at": "2026-12-30T14:15:01Z"
       },
       {
         "observation_id": "obs-385ba3800e",
@@ -8636,7 +8610,33 @@
         "rag_profile_id": "praetorian-rag-385ba3800e",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-29T20:15:02Z",
-        "last_seen_at": "2026-12-30T13:00:01Z"
+        "last_seen_at": "2026-12-30T14:15:01Z"
+      },
+      {
+        "observation_id": "obs-bccf34c320",
+        "signature_name": "KEV-ACTIVE: CAREL boss Supervisors \u2014 CAREL boss Supervisors Use of Weak Credentials Vulnerability (CVE-2026-149358)",
+        "attack_type": "exploit",
+        "signature_hash": "bccf34c320b66d1ed70fafb66ede1d912140b2bd3282c47b4e506602216ddc70",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (CAREL boss Supervisors)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-carel-boss-supervisors-cve-2026-149358-bccf34",
+        "synthesized_tool_sha256": "bccf34c320b66d1ed70fafb66ede1d912140b2bd3282c47b4e506602216ddc70",
+        "rag_profile_id": "praetorian-rag-bccf34c320",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-29T20:15:02Z",
+        "last_seen_at": "2026-12-30T14:15:01Z"
       },
       {
         "observation_id": "obs-84a9c2ba75",
@@ -8664,7 +8664,7 @@
         "rag_profile_id": "praetorian-rag-84a9c2ba75",
         "repeat_hits": 15,
         "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-30T13:00:02Z"
+        "last_seen_at": "2026-12-30T14:15:02Z"
       },
       {
         "observation_id": "obs-5dfdefa8d0",
@@ -8689,7 +8689,7 @@
         "rag_profile_id": "praetorian-rag-5dfdefa8d0",
         "repeat_hits": 15,
         "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-30T13:00:02Z"
+        "last_seen_at": "2026-12-30T14:15:02Z"
       },
       {
         "observation_id": "obs-b0022e1ef2",
@@ -8716,7 +8716,7 @@
         "rag_profile_id": "praetorian-rag-b0022e1ef2",
         "repeat_hits": 15,
         "first_seen_at": "2026-11-08T04:05:23Z",
-        "last_seen_at": "2026-12-30T13:00:02Z"
+        "last_seen_at": "2026-12-30T14:15:02Z"
       },
       {
         "observation_id": "obs-a685b8595b",
@@ -8741,7 +8741,7 @@
         "rag_profile_id": "praetorian-rag-a685b8595b",
         "repeat_hits": 11,
         "first_seen_at": "2026-12-30T13:00:02Z",
-        "last_seen_at": "2026-12-30T13:00:02Z"
+        "last_seen_at": "2026-12-30T14:15:02Z"
       },
       {
         "observation_id": "obs-2865acbc51",
@@ -8766,7 +8766,7 @@
         "rag_profile_id": "praetorian-rag-2865acbc51",
         "repeat_hits": 6,
         "first_seen_at": "2026-12-30T13:00:02Z",
-        "last_seen_at": "2026-12-30T13:00:02Z"
+        "last_seen_at": "2026-12-30T14:15:02Z"
       }
     ]
   },
@@ -10967,7 +10967,7 @@
     },
     "autonomous_swarm_prevalence_pct": 96.1,
     "machine_vs_human_ratio": "324:1",
-    "last_classified_at": "2026-12-30T13:00:14.259081+00:00",
+    "last_classified_at": "2026-12-30T14:15:03.452982+00:00",
     "top_artex_fingerprints": [
       {
         "signature_hash": "ab190a5f1d8e2762dd50014df880ecd8077f9cb7527ff353a8837626ba04983b",
@@ -16231,14 +16231,14 @@
         "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 2222/TCP-UDP (57623 hits / 2837 sources)",
         "attack_type": "exploit",
         "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
-        "confidence_score": 93.3,
-        "artex_swarm_prob": 0.9333,
-        "human_apt_prob": 0.0333,
-        "commodity_botnet_prob": 0.0333,
-        "machine_velocity_index": 1.0,
+        "confidence_score": 52.6,
+        "artex_swarm_prob": 0.5263,
+        "human_apt_prob": 0.4211,
+        "commodity_botnet_prob": 0.0526,
+        "machine_velocity_index": 0.0,
         "swarm_collision_metric": 0.0,
         "key_indicators": [
-          "High-frequency execution burst (39600.0 hits/hr)"
+          "Low-cadence cognitive pacing"
         ]
       },
       {
@@ -16246,14 +16246,14 @@
         "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 80/TCP-UDP (33473 hits / 1681 sources)",
         "attack_type": "exploit",
         "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
-        "confidence_score": 93.3,
-        "artex_swarm_prob": 0.9333,
-        "human_apt_prob": 0.0333,
-        "commodity_botnet_prob": 0.0333,
-        "machine_velocity_index": 1.0,
+        "confidence_score": 52.6,
+        "artex_swarm_prob": 0.5263,
+        "human_apt_prob": 0.4211,
+        "commodity_botnet_prob": 0.0526,
+        "machine_velocity_index": 0.0,
         "swarm_collision_metric": 0.0,
         "key_indicators": [
-          "High-frequency execution burst (21600.0 hits/hr)"
+          "Low-cadence cognitive pacing"
         ]
       }
     ]
