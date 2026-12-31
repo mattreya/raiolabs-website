@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-31T13:00:26.874567+00:00",
+  "synced_at": "2026-12-31T14:15:03.734184+00:00",
   "source_database": "praetorian_multi_source_intel.db (SQLite3 STIX/MITRE Normalizer)",
   "cost_posture": "$0.00 (Same-Origin Static Snapshot + Local SQLite Aggregator)",
   "cloud_health": {
@@ -63,8 +63,8 @@
         "name": "CISA Known Exploited Vulnerabilities Catalog",
         "category": "Public US Gov / CVE Advisories",
         "license_tier": "Public Domain (CC0 / US Gov)",
-        "vectors_contributed": 1240,
-        "last_polled_at": "2026-12-31T13:00:02Z"
+        "vectors_contributed": 1245,
+        "last_polled_at": "2026-12-31T14:15:01Z"
       },
       {
         "feed_id": "GREYNOISE-COMMUNITY",
@@ -126,7 +126,7 @@
     }
   },
   "direct_enclave_intrusion_audit": {
-    "checked_at": "2026-12-31T13:00:26.743177+00:00",
+    "checked_at": "2026-12-31T14:15:03.628466+00:00",
     "direct_attacks_total": 0,
     "new_attacks_detected_this_run": 0,
     "enclave_status": "SECURE_ZERO_DIRECT_ATTACKS",
@@ -8769,58 +8769,6 @@
         "last_seen_at": "2026-12-31T01:00:12Z"
       },
       {
-        "observation_id": "obs-2652cb91e8",
-        "signature_name": "KEV-ACTIVE: Trellix Trellix HX Console \u2014 Trellix HX Console Authentication Bypass by Spoofing Vulnerability (CVE-2026-107101)",
-        "attack_type": "exploit",
-        "signature_hash": "2652cb91e8fcec0edf8bc589cf4fa5166f23b8becf9b4f51eda5750a98e2a22c",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Trellix Trellix HX Console)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-trellix-trellix-hx-console-cve-2026-10-2652cb",
-        "synthesized_tool_sha256": "2652cb91e8fcec0edf8bc589cf4fa5166f23b8becf9b4f51eda5750a98e2a22c",
-        "rag_profile_id": "praetorian-rag-2652cb91e8",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-30T20:15:01Z",
-        "last_seen_at": "2026-12-31T08:15:02Z"
-      },
-      {
-        "observation_id": "obs-8f81180c05",
-        "signature_name": "KEV-ACTIVE: PaperCut PaperCut NG/MF \u2014 PaperCut NG/MF Weak Authentication Vulnerability (CVE-2026-94182)",
-        "attack_type": "exploit",
-        "signature_hash": "8f81180c05aea993b1923251cfa5851e35b32e053cc309767ec8a80b81f33671",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (PaperCut PaperCut NG/MF)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-papercut-papercut-ng-mf-cve-2026-94182-8f8118",
-        "synthesized_tool_sha256": "8f81180c05aea993b1923251cfa5851e35b32e053cc309767ec8a80b81f33671",
-        "rag_profile_id": "praetorian-rag-8f81180c05",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-30T20:15:01Z",
-        "last_seen_at": "2026-12-31T08:15:02Z"
-      },
-      {
         "observation_id": "obs-ccedfaee98",
         "signature_name": "KEV-ACTIVE: Trellix Trellix HX Console \u2014 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-107105)",
         "attack_type": "exploit",
@@ -8844,7 +8792,7 @@
         "rag_profile_id": "praetorian-rag-ccedfaee98",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-30T20:15:01Z",
-        "last_seen_at": "2026-12-31T13:00:02Z"
+        "last_seen_at": "2026-12-31T14:15:01Z"
       },
       {
         "observation_id": "obs-4335301376",
@@ -8870,7 +8818,7 @@
         "rag_profile_id": "praetorian-rag-4335301376",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-30T20:15:01Z",
-        "last_seen_at": "2026-12-31T13:00:02Z"
+        "last_seen_at": "2026-12-31T14:15:01Z"
       },
       {
         "observation_id": "obs-2189f23ba4",
@@ -8896,7 +8844,59 @@
         "rag_profile_id": "praetorian-rag-2189f23ba4",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-30T20:15:01Z",
-        "last_seen_at": "2026-12-31T13:00:02Z"
+        "last_seen_at": "2026-12-31T14:15:01Z"
+      },
+      {
+        "observation_id": "obs-2652cb91e8",
+        "signature_name": "KEV-ACTIVE: Trellix Trellix HX Console \u2014 Trellix HX Console Authentication Bypass by Spoofing Vulnerability (CVE-2026-107101)",
+        "attack_type": "exploit",
+        "signature_hash": "2652cb91e8fcec0edf8bc589cf4fa5166f23b8becf9b4f51eda5750a98e2a22c",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Trellix Trellix HX Console)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-trellix-trellix-hx-console-cve-2026-10-2652cb",
+        "synthesized_tool_sha256": "2652cb91e8fcec0edf8bc589cf4fa5166f23b8becf9b4f51eda5750a98e2a22c",
+        "rag_profile_id": "praetorian-rag-2652cb91e8",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-30T20:15:01Z",
+        "last_seen_at": "2026-12-31T14:15:01Z"
+      },
+      {
+        "observation_id": "obs-8f81180c05",
+        "signature_name": "KEV-ACTIVE: PaperCut PaperCut NG/MF \u2014 PaperCut NG/MF Weak Authentication Vulnerability (CVE-2026-94182)",
+        "attack_type": "exploit",
+        "signature_hash": "8f81180c05aea993b1923251cfa5851e35b32e053cc309767ec8a80b81f33671",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (PaperCut PaperCut NG/MF)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-papercut-papercut-ng-mf-cve-2026-94182-8f8118",
+        "synthesized_tool_sha256": "8f81180c05aea993b1923251cfa5851e35b32e053cc309767ec8a80b81f33671",
+        "rag_profile_id": "praetorian-rag-8f81180c05",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-30T20:15:01Z",
+        "last_seen_at": "2026-12-31T14:15:01Z"
       }
     ]
   },
@@ -11187,7 +11187,7 @@
     },
     "autonomous_swarm_prevalence_pct": 96.2,
     "machine_vs_human_ratio": "329:1",
-    "last_classified_at": "2026-12-31T13:00:26.831134+00:00",
+    "last_classified_at": "2026-12-31T14:15:03.699515+00:00",
     "top_artex_fingerprints": [
       {
         "signature_hash": "ab190a5f1d8e2762dd50014df880ecd8077f9cb7527ff353a8837626ba04983b",
