@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-31T02:15:03.801450+00:00",
+  "synced_at": "2026-12-31T08:15:03.948427+00:00",
   "source_database": "praetorian_multi_source_intel.db (SQLite3 STIX/MITRE Normalizer)",
   "cost_posture": "$0.00 (Same-Origin Static Snapshot + Local SQLite Aggregator)",
   "cloud_health": {
@@ -63,8 +63,8 @@
         "name": "CISA Known Exploited Vulnerabilities Catalog",
         "category": "Public US Gov / CVE Advisories",
         "license_tier": "Public Domain (CC0 / US Gov)",
-        "vectors_contributed": 1232,
-        "last_polled_at": "2026-12-31T02:15:01Z"
+        "vectors_contributed": 1237,
+        "last_polled_at": "2026-12-31T08:15:02Z"
       },
       {
         "feed_id": "GREYNOISE-COMMUNITY",
@@ -126,7 +126,7 @@
     }
   },
   "direct_enclave_intrusion_audit": {
-    "checked_at": "2026-12-31T02:15:03.667433+00:00",
+    "checked_at": "2026-12-31T08:15:03.797382+00:00",
     "direct_attacks_total": 0,
     "new_attacks_detected_this_run": 0,
     "enclave_status": "SECURE_ZERO_DIRECT_ATTACKS",
@@ -8792,7 +8792,7 @@
         "rag_profile_id": "praetorian-rag-ccedfaee98",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-30T20:15:01Z",
-        "last_seen_at": "2026-12-31T02:15:01Z"
+        "last_seen_at": "2026-12-31T08:15:02Z"
       },
       {
         "observation_id": "obs-4335301376",
@@ -8818,7 +8818,7 @@
         "rag_profile_id": "praetorian-rag-4335301376",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-30T20:15:01Z",
-        "last_seen_at": "2026-12-31T02:15:01Z"
+        "last_seen_at": "2026-12-31T08:15:02Z"
       },
       {
         "observation_id": "obs-2189f23ba4",
@@ -8844,7 +8844,7 @@
         "rag_profile_id": "praetorian-rag-2189f23ba4",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-30T20:15:01Z",
-        "last_seen_at": "2026-12-31T02:15:01Z"
+        "last_seen_at": "2026-12-31T08:15:02Z"
       },
       {
         "observation_id": "obs-2652cb91e8",
@@ -8870,7 +8870,7 @@
         "rag_profile_id": "praetorian-rag-2652cb91e8",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-30T20:15:01Z",
-        "last_seen_at": "2026-12-31T02:15:01Z"
+        "last_seen_at": "2026-12-31T08:15:02Z"
       },
       {
         "observation_id": "obs-8f81180c05",
@@ -8896,7 +8896,7 @@
         "rag_profile_id": "praetorian-rag-8f81180c05",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-30T20:15:01Z",
-        "last_seen_at": "2026-12-31T02:15:01Z"
+        "last_seen_at": "2026-12-31T08:15:02Z"
       }
     ]
   },
@@ -11187,7 +11187,7 @@
     },
     "autonomous_swarm_prevalence_pct": 96.2,
     "machine_vs_human_ratio": "329:1",
-    "last_classified_at": "2026-12-31T02:15:03.765558+00:00",
+    "last_classified_at": "2026-12-31T08:15:03.907105+00:00",
     "top_artex_fingerprints": [
       {
         "signature_hash": "ab190a5f1d8e2762dd50014df880ecd8077f9cb7527ff353a8837626ba04983b",
