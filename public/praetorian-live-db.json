@@ -1,5 +1,5 @@
 {
-  "synced_at": "2027-01-01T08:15:03.652686+00:00",
+  "synced_at": "2027-01-01T13:00:15.002302+00:00",
   "source_database": "praetorian_multi_source_intel.db (SQLite3 STIX/MITRE Normalizer)",
   "cost_posture": "$0.00 (Same-Origin Static Snapshot + Local SQLite Aggregator)",
   "cloud_health": {
@@ -63,8 +63,8 @@
         "name": "CISA Known Exploited Vulnerabilities Catalog",
         "category": "Public US Gov / CVE Advisories",
         "license_tier": "Public Domain (CC0 / US Gov)",
-        "vectors_contributed": 1263,
-        "last_polled_at": "2027-01-01T08:15:02Z"
+        "vectors_contributed": 1266,
+        "last_polled_at": "2027-01-01T13:00:02Z"
       },
       {
         "feed_id": "GREYNOISE-COMMUNITY",
@@ -95,8 +95,8 @@
         "name": "SANS Internet Storm Center DShield Sensor Grid",
         "category": "Global Honeypot Port & Protocol Telemetry",
         "license_tier": "Open Community Telemetry",
-        "vectors_contributed": 739,
-        "last_polled_at": "2027-01-01T08:15:02Z"
+        "vectors_contributed": 740,
+        "last_polled_at": "2027-01-01T13:00:03Z"
       },
       {
         "feed_id": "SURICATA-ET-OPEN",
@@ -109,7 +109,7 @@
     ]
   },
   "stack_vulnerability_audit": {
-    "last_scan_timestamp": "2027-01-01T01:00:01.354354+00:00",
+    "last_scan_timestamp": "2027-01-01T13:00:04.705000+00:00",
     "alpine_release": "3.22.7",
     "alpine_packages_scanned": 10,
     "alpine_unpatched_cves": 18,
@@ -126,7 +126,7 @@
     }
   },
   "direct_enclave_intrusion_audit": {
-    "checked_at": "2027-01-01T08:15:03.513276+00:00",
+    "checked_at": "2027-01-01T13:00:14.892201+00:00",
     "direct_attacks_total": 0,
     "new_attacks_detected_this_run": 0,
     "enclave_status": "SECURE_ZERO_DIRECT_ATTACKS",
@@ -8795,58 +8795,6 @@
         "last_seen_at": "2027-01-01T01:00:11Z"
       },
       {
-        "observation_id": "obs-ccedfaee98",
-        "signature_name": "KEV-ACTIVE: Trellix Trellix HX Console \u2014 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-107105)",
-        "attack_type": "exploit",
-        "signature_hash": "ccedfaee983b1064ce3329734e3ea692a120241ac468ce806bb1365885379d3a",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Trellix Trellix HX Console)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-trellix-trellix-hx-console-cve-2026-10-ccedfa",
-        "synthesized_tool_sha256": "ccedfaee983b1064ce3329734e3ea692a120241ac468ce806bb1365885379d3a",
-        "rag_profile_id": "praetorian-rag-ccedfaee98",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-30T20:15:01Z",
-        "last_seen_at": "2027-01-01T08:15:02Z"
-      },
-      {
-        "observation_id": "obs-4335301376",
-        "signature_name": "KEV-ACTIVE: Broadcom VMware vCenter \u2014 Broadcom VMware vCenter OS Command Injection Vulnerability (CVE-2026-149566)",
-        "attack_type": "exploit",
-        "signature_hash": "43353013766ff1e9185642be949eaffdaf5af9bd674a5ad00228bf81b336ae0b",
-        "source_country": "SECTOR-INGRESS",
-        "dest_country": "TENTACLE-I",
-        "severity": "CRITICAL",
-        "domain": "CISA KEV Zero-Trust Perimeter (Broadcom VMware vCenter)",
-        "mitre_ttps": [
-          "T1190 - Exploit Public-Facing Application"
-        ],
-        "corroborated_feeds": [
-          "CISA-KEV",
-          "SANS-ISC-DSHIELD",
-          "GREYNOISE-COMMUNITY",
-          "SURICATA-ET-OPEN"
-        ],
-        "corroboration_count": 4,
-        "synthesized_tool_id": "sentinel-auto-kev-broadcom-vmware-vcenter-cve-2026-14956-433530",
-        "synthesized_tool_sha256": "43353013766ff1e9185642be949eaffdaf5af9bd674a5ad00228bf81b336ae0b",
-        "rag_profile_id": "praetorian-rag-4335301376",
-        "repeat_hits": 4,
-        "first_seen_at": "2026-12-30T20:15:01Z",
-        "last_seen_at": "2027-01-01T08:15:02Z"
-      },
-      {
         "observation_id": "obs-2189f23ba4",
         "signature_name": "KEV-ACTIVE: Trellix Trellix HX Console \u2014 Trellix HX Console Server-Side Request Forgery Vulnerability (CVE-2026-13403)",
         "attack_type": "exploit",
@@ -8899,6 +8847,58 @@
         "last_seen_at": "2027-01-01T08:15:02Z"
       },
       {
+        "observation_id": "obs-ccedfaee98",
+        "signature_name": "KEV-ACTIVE: Trellix Trellix HX Console \u2014 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-107105)",
+        "attack_type": "exploit",
+        "signature_hash": "ccedfaee983b1064ce3329734e3ea692a120241ac468ce806bb1365885379d3a",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Trellix Trellix HX Console)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-trellix-trellix-hx-console-cve-2026-10-ccedfa",
+        "synthesized_tool_sha256": "ccedfaee983b1064ce3329734e3ea692a120241ac468ce806bb1365885379d3a",
+        "rag_profile_id": "praetorian-rag-ccedfaee98",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-30T20:15:01Z",
+        "last_seen_at": "2027-01-01T13:00:02Z"
+      },
+      {
+        "observation_id": "obs-4335301376",
+        "signature_name": "KEV-ACTIVE: Broadcom VMware vCenter \u2014 Broadcom VMware vCenter OS Command Injection Vulnerability (CVE-2026-149566)",
+        "attack_type": "exploit",
+        "signature_hash": "43353013766ff1e9185642be949eaffdaf5af9bd674a5ad00228bf81b336ae0b",
+        "source_country": "SECTOR-INGRESS",
+        "dest_country": "TENTACLE-I",
+        "severity": "CRITICAL",
+        "domain": "CISA KEV Zero-Trust Perimeter (Broadcom VMware vCenter)",
+        "mitre_ttps": [
+          "T1190 - Exploit Public-Facing Application"
+        ],
+        "corroborated_feeds": [
+          "CISA-KEV",
+          "SANS-ISC-DSHIELD",
+          "GREYNOISE-COMMUNITY",
+          "SURICATA-ET-OPEN"
+        ],
+        "corroboration_count": 4,
+        "synthesized_tool_id": "sentinel-auto-kev-broadcom-vmware-vcenter-cve-2026-14956-433530",
+        "synthesized_tool_sha256": "43353013766ff1e9185642be949eaffdaf5af9bd674a5ad00228bf81b336ae0b",
+        "rag_profile_id": "praetorian-rag-4335301376",
+        "repeat_hits": 4,
+        "first_seen_at": "2026-12-30T20:15:01Z",
+        "last_seen_at": "2027-01-01T13:00:02Z"
+      },
+      {
         "observation_id": "obs-d361f98cf0",
         "signature_name": "KEV-ACTIVE: Halo Service Solutions HaloPSA \u2014 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-160777)",
         "attack_type": "exploit",
@@ -8922,7 +8922,7 @@
         "rag_profile_id": "praetorian-rag-d361f98cf0",
         "repeat_hits": 4,
         "first_seen_at": "2026-12-31T20:15:02Z",
-        "last_seen_at": "2027-01-01T08:15:02Z"
+        "last_seen_at": "2027-01-01T13:00:02Z"
       },
       {
         "observation_id": "obs-a1c3029b55",
@@ -8947,7 +8947,7 @@
         "rag_profile_id": "praetorian-rag-a1c3029b55",
         "repeat_hits": 3,
         "first_seen_at": "2027-01-01T08:15:02Z",
-        "last_seen_at": "2027-01-01T08:15:02Z"
+        "last_seen_at": "2027-01-01T13:00:03Z"
       }
     ]
   },
@@ -11256,7 +11256,7 @@
     },
     "autonomous_swarm_prevalence_pct": 96.2,
     "machine_vs_human_ratio": "331:1",
-    "last_classified_at": "2027-01-01T08:15:03.617468+00:00",
+    "last_classified_at": "2027-01-01T13:00:14.965560+00:00",
     "top_artex_fingerprints": [
       {
         "signature_hash": "ab190a5f1d8e2762dd50014df880ecd8077f9cb7527ff353a8837626ba04983b",
@@ -16646,14 +16646,14 @@
         "canonical_name": "DSHIELD-SENSOR: Global Volumetric Probe on Port 43/TCP-UDP (1385 hits / 2 sources)",
         "attack_type": "exploit",
         "attribution_category": "AUTONOMOUS_SWARM_ARTEX",
-        "confidence_score": 93.3,
-        "artex_swarm_prob": 0.9333,
-        "human_apt_prob": 0.0333,
-        "commodity_botnet_prob": 0.0333,
-        "machine_velocity_index": 1.0,
+        "confidence_score": 52.6,
+        "artex_swarm_prob": 0.5263,
+        "human_apt_prob": 0.4211,
+        "commodity_botnet_prob": 0.0526,
+        "machine_velocity_index": 0.0,
         "swarm_collision_metric": 0.0,
         "key_indicators": [
-          "High-frequency execution burst (10800.0 hits/hr)"
+          "Low-cadence cognitive pacing"
         ]
       }
     ]
